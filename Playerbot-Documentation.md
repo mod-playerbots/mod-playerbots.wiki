@@ -28,6 +28,7 @@ command | action
 ``stay`` | stay in place
 ``runaway`` | kite mob
 ``grind`` | attack anything
+``disperse set x`` | force bots to maintain a distance of x yards from each other
 ``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
 
 
