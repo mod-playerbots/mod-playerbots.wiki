@@ -59,13 +59,17 @@ strategy | description
 ``assist`` | target one mob at a time
 ``aoe`` | target many mobs at a time
 ``grind`` | attack any visible target, then switch to another one and so on.
-``heal`` | focus on party healing (shaman, priest, druid)
+``heal`` | focus on party healing (shaman, priest, druid, paladin)
+``focus`` | stop casting aoe spell or debuff spells on multiple attackers (focus on the single target)
+``aaoe`` | automatically avoid the majority of harmful aoe spells
+``smana`` | healers save mana by prioritizing high-efficiency spells when mana falls below a threshold
 ``frost``, ``fire`` | mage only
 ``bear``, ``cat``, ``caster`` | druid only
 ``bdps`` | buff dps (paladin will use seal of might)
 ``bspeed`` | buff movement speed (hunter only)
 ``bhealth``, ``bmana`` | buff health or mana (paladin will use seal of light vs seal of wisdom)
 ``rfire``, ``rfrost``, ``rshadow``, ``rnature`` | resistance stragegies (paladin auras and hunter aspects)
+
 
 ### Non-Combat Strategies
 
@@ -77,8 +81,11 @@ strategy | description
 
 strategy | description
 :---|:---
-naxx | enable naxx strats - can type in chat as shorthand for "co +naxx nc +naxx" (Note: only some bosses currently coded for at this stage)
+mc | enable mc strats (Note: Baron Geddon only)
 bwl | enable bwl strats - can type in chat as shorthand for "co +bwl nc +bwl" (currently grants Onyxia Scale Cloak buff to all bots and enables automatic disabling of suppression devices)
+aq20 | enable aq20 strats (Note: Ossirian only)
+naxx | enable naxx strats - can type in chat as shorthand for "co +naxx nc +naxx" (Note: only some bosses currently coded for at this stage)
+uld | enable uld strats (Note: Flame Leviathan only)
 
 
 
