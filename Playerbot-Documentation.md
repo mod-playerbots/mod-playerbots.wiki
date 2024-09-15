@@ -31,6 +31,10 @@ command | action
 ``disperse set x`` | force bots to maintain a distance of x yards from each other
 ``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
 
+Furthermore, you can specify by group for some commands like "attack" and "follow", such as:
+
+"@group1 follow"
+"@group3 attack"
 
 ## Strategies
 
@@ -68,7 +72,7 @@ strategy | description
 ``bdps`` | buff dps (paladin will use seal of might)
 ``bspeed`` | buff movement speed (hunter only)
 ``bhealth``, ``bmana`` | buff health or mana (paladin will use seal of light vs seal of wisdom)
-``rfire``, ``rfrost``, ``rshadow``, ``rnature`` | resistance stragegies (paladin auras and hunter aspects)
+``rfire``, ``rfrost``, ``rshadow``, ``rnature`` | resistance strategies (paladin auras and hunter aspects)
 
 
 ### Non-Combat Strategies
