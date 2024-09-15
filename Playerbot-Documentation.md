@@ -32,7 +32,6 @@ command | action
 ``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
 
 Furthermore, you can specify by group for some commands like "attack" and "follow", such as:
-
 "@group1 follow"
 "@group3 attack"
 
