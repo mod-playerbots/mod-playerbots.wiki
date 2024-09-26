@@ -66,8 +66,10 @@ strategy | description
 ``grind`` | attack any visible target, then switch to another one and so on.
 ``heal`` | focus on party healing (shaman, priest, druid, paladin)
 ``focus`` | stop casting aoe spell or debuff spells on multiple attackers (focus on the single target)
-``aaoe`` | automatically avoid the majority of harmful aoe spells
-``smana`` | healers save mana by prioritizing high-efficiency spells when mana falls below a threshold
+``avoid aoe`` | automatically avoid the majority of harmful aoe spells
+``save mana`` | healers save mana by prioritizing high-efficiency spells when mana falls below a threshold
+``tank face`` | ensure the current target does not face ranged players in the group (to counter breath and cleave-like spells)
+``behind`` | move to the target's back (rear flank) when they are not positioned behind the target
 ``frost``, ``fire`` | mage only
 ``bear``, ``cat``, ``caster`` | druid only
 ``bdps`` | buff dps (paladin will use seal of might)
