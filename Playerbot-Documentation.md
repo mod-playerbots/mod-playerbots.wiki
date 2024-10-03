@@ -131,6 +131,7 @@ command | action
 ``ue [item]`` | unequip item
 ``u [item]`` | use item
 ``u [item] [target]`` | use item on target (use gem on item)
+``open items`` | open items in inventory that have loot, ie Satchel of Spoils
 ``destroy [item]`` | destroy item
 ``s [item]`` | sell item
 ``s *`` | sell all grey items
