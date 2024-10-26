@@ -1,5 +1,9 @@
 Todo...
 
+## Recommended hardware
+```
+```
+
 ## Recommended config
 worldserver.conf
 ```bash
@@ -13,7 +17,10 @@ MapUpdate.Threads = 6
 PlayerLimit = 0
 ```
 
-playerbot.conf
+playerbots.conf
 ```bash
 #
 ```
+
+## Recommended restart time
+..
