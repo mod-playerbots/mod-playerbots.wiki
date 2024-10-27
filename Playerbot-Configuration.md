@@ -10,8 +10,8 @@ worldserver.conf
 # otherwise bots wont accept quests
 Quests.IgnoreAutoAccept = 1
 
-# performance (minimal 4)
-MapUpdate.Threads = 6
+# performance
+MapUpdate.Threads = 4
 
 # no player limit for the bots
 PlayerLimit = 0
