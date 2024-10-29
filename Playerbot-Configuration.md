@@ -18,7 +18,7 @@ worldserver.conf
 Quests.IgnoreAutoAccept = 1
 
 # performance
-MapUpdate.Threads = 6
+MapUpdate.Threads = 4 or 6
 MapUpdateInterval = 10
 MinWorldUpdateTime = 1
 
