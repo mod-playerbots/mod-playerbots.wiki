@@ -14,7 +14,7 @@ CPU speed:
 ## Recommended config
 worldserver.conf
 ```bash
-# otherwise bots wont accept quests
+# bots might not pickup quests in certain condidations
 Quests.IgnoreAutoAccept = 1
 
 # performance
