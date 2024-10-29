@@ -43,4 +43,4 @@ DELETE FROM `petition_sign` WHERE `ownerguid` NOT IN (SELECT `guid` FROM `charac
 USE `acore_auth`;
 DELETE FROM `account` WHERE `username` LIKE 'RNDBOT%';
 ```
-[Source](https://github.com/noisiver/codebase/blob/master/SQL%2FAzerothCore%2Fdelete_playerbots.sql)
+[Thanks to noisiver@Revision](https://github.com/noisiver/codebase/blob/master/SQL%2FAzerothCore%2Fdelete_playerbots.sql)
