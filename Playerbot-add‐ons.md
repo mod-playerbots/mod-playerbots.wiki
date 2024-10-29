@@ -4,4 +4,4 @@
 
 ## Multibot
 Newly developed and still work in progress.
-* [MultiBot](ttps://github.com/Macx-Lio/MultiBot) 
+* [MultiBot](https://github.com/Macx-Lio/MultiBot) 
