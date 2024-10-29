@@ -8,7 +8,7 @@ Newly developed and still work in progress.
 
 
 
-## Not related to bots
+## Unrelated but worth mentioning
 
 * https://gitlab.com/Tsoukie/compactraidframe-3.3.5
 * https://github.com/Zidras/DBM-Warmane
