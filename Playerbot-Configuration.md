@@ -130,12 +130,11 @@ AiPlayerbot.RandomBotSayWithoutMaster = 0
 ```
 
 ## Memory footprint
-With to many bots the memory footprint wil grow rather quickly, even with good latency numbers
-the bots can get out of sync with the world. Find good balance for your hardware and the amount
-of bots.
+With too many bots the memory footprint wil grow rather quickly, even with good latency numbers
+the bots can get out of sync with the world. Find good balance between your hardware and the 
+configured amount of (random/alt) bots.
 
 Until fixed if ever, restart your server every x hours depending on your configuration, hardware, player base/usage. 
 
 e.g. with a cronjob
-
 ..
