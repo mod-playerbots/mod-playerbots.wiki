@@ -76,7 +76,7 @@ AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
 #-------------------------------------------------------------------
 # intervals
 #-------------------------------------------------------------------
-AiPlayerbot.RandomBotUpdateInterval = 5
+AiPlayerbot.RandomBotUpdateInterval = 1
 AiPlayerbot.RandomBotCountChangeMinInterval = 1800
 AiPlayerbot.RandomBotCountChangeMaxInterval = 7200
 AiPlayerbot.MinRandomBotInWorldTime = 3600
