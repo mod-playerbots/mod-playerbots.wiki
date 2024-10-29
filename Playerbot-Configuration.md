@@ -1,5 +1,3 @@
-Todo...
-
 ## Recommended hardware
 ```
 Memory
