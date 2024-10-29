@@ -114,7 +114,7 @@ AiPlayerbot.AggroDistance = 22
 
 
 #-------------------------------------------------------------------
-# chat and broadcast (default; RepeatDelay = 2000)
+# chat and broadcast (chat is faulty atm, so disable for now)
 #-------------------------------------------------------------------
 #AiPlayerbot.RepeatDelay = 2000
 AiPlayerbot.EnableBroadcasts = 0
