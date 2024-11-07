@@ -136,6 +136,7 @@ command | action
 ``destroy [item]`` | destroy item
 ``s [item]`` | sell item
 ``s *`` | sell all grey items
+``s vendor`` | sell all items that can be sold
 ``b [item]`` | buy item
 ``2g 3s 5c`` | give you gold
 ``bank [item]`` | deposit item in bank
