@@ -129,7 +129,7 @@ AiPlayerbot.AggroDistance = 22
 #-------------------------------------------------------------------
 # performance related
 #-------------------------------------------------------------------
-AiPlayerbot.BotActiveAlone = 10
+AiPlayerbot.BotActiveAlone = 10 (either use 10% or 100% anything is between is kinda useless)
 AiPlayerbot.botActiveAloneSmartScale = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMinLevel = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
