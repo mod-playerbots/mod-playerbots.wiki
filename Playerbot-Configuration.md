@@ -67,7 +67,7 @@ AiPlayerbot.AllowGuildBots = 1
 #-------------------------------------------------------------------
 # botActiveAlone & autoscale 
 #-------------------------------------------------------------------
-AiPlayerbot.BotActiveAlone = 100
+AiPlayerbot.BotActiveAlone = 10
 AiPlayerbot.botActiveAloneSmartScale = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMinLevel = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
