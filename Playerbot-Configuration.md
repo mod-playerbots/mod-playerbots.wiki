@@ -51,6 +51,7 @@ AiPlayerbot.RandomBotMinLevel = 1
 AiPlayerbot.RandomBotMaxLevel = 80
 AiPlayerbot.AutoTeleportForLevel = 1
 AiPlayerbot.RandomBotMaps = 0,1,530,571
+AiPlayerbot.ProbTeleToBankers = 5
 AiPlayerbot.RandomBotMaxLevelChance = 0.01
 AiPlayerbot.RandomBotFixedLevel = 0
 AiPlayerbot.DisableRandomLevels = 0
