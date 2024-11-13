@@ -73,7 +73,6 @@ AiPlayerbot.botActiveAloneSmartScale = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMinLevel = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
 
-
 #-------------------------------------------------------------------
 # intervals
 #-------------------------------------------------------------------
