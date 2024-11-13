@@ -17,7 +17,10 @@ worldserver.conf
 # bots might not pickup quests in certain condidations
 Quests.IgnoreAutoAccept = 1
 
-# performance
+# performance 
+PreloadAllNonInstancedMapGrids = 0
+SetAllCreaturesWithWaypointMovementActive = 0
+DontCacheRandomMovementPaths = 0
 MapUpdate.Threads = 4 or 6
 MapUpdateInterval = 10
 MinWorldUpdateTime = 1
