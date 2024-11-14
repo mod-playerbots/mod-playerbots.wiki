@@ -43,7 +43,7 @@ AiPlayerbot.botActiveAloneSmartScaleWhenMinLevel = 1
 AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
 ```
 
-#### 2. Default; best effort to enforce 100% acitivity but auto adjust when needed.
+#### 2. Default; best effort to enforce 100% acitivity but auto adjust when needed (prolly best with a server with more real players allover the map).
 When you want all bots active in all situations but you want to server to compensate the bot 
 acitivity based on your latency then use (basically best effort for 100%) : 
 ```
