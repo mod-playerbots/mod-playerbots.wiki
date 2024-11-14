@@ -5,7 +5,7 @@ or can't be active. An active bots takes and eats alot more resources then an id
 The following logic is applied to determine whether a bot is active or not, applied in the explained order.
 
 ```
-1. NOT ACTIVE: When server just started and the server update is smaller then (max amount of bots * 0.12 seconds) 
+1. NOT ACTIVE: When server just started and the server uptime smaller then (max amount of bots * 0.12 seconds) 
 2. ALWAYS ACTIVE: When bot is in battleground, instance or raid.
 3. ALWAYS ACTIVE: When in combat and not in party (defend urself)
 4. ALWAYS ACTIVE: If bot zone has a real players
