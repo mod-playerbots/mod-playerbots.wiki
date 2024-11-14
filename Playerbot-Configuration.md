@@ -231,11 +231,8 @@ PlayerbotsDatabase.SynchThreads = 2
 ```
 
 ## Memory footprint
-With too many bots the memory footprint wil grow rather quickly, even with good latency numbers
-the bots can get out of sync with the world. Find good balance between your hardware and the 
-configured amount of (random/alt) bots.
-
-Until fixed if ever, restart your server every x hours depending on your configuration, hardware, player base/usage. 
+The memory footprint does grow in most cases. Consider restarting your server every x hours depending on your 
+configuration, hardware, player base/usage. 
 
 e.g. with a cronjob
 ..
