@@ -23,7 +23,7 @@ These rules will always be applied regardless what value you have configured 'Ai
 All remaining situations e.g. bots in maps with no real-players, empty server etc will be configured
 based on the 'AiPlayerbot.BotActiveAlone' value. That value basically means that the bot has about
 % chance to get active for only a few seconds. Unless in those few seconds one of the above rules
-is triggered.
+is triggered it may remain active longer.
 
 Then 'AiPlayerbot.botActiveAloneSmartScale' basically only adds to determine the activity percentages
 based on the latency relative to the configured value of 'AiPlayerbot.BotActiveAlone' and only when in
