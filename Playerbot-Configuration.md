@@ -75,7 +75,7 @@ AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
 
 ***
 
-#### Check profile and performance
+#### Verify bot performance
 Use the command '.server info' to see your latencies. The general latenciesshould be under 70-80 and the percentiles maxed out around 
 100, 120, 150. And verify how quick a bot executes your command. It should be pretty much instant. If not to should choose a different profile 
 and/or lower your bot amount.
