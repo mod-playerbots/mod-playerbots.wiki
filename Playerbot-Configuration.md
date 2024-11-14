@@ -8,7 +8,7 @@ The following logic is applied to determine whether a bot is active or not, appl
 1. NOT ACTIVE: When server uptime smaller then (max amount of bots * 0.12 seconds) 
 2. ALWAYS ACTIVE: When bot is in battleground, instance or raid.
 3. ALWAYS ACTIVE: When in combat and not in party (defend urself)
-4. ALWAYS ACTIVE: If the zone where the bot is has real players
+4. ALWAYS ACTIVE: If the zone where the bot is located has real players
 5. ALWAYS ACTIVE: When the bots is a member of a guild with real players
 6. ALWAYS ACTIVE: Has real player as master
 7. ALWAYS ACTIVE: if grouped and the leader is a real player
