@@ -71,12 +71,14 @@ AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
 ```
 
 #### How to determine whether your config/hardware are good or not
-Use the command '.server info' to see your latencies. The general latencites should be under 70-80 or lower and the percentiles maxed out around 100, 120, 150. If higher change profile or bot count. 
+Use the command '.server info' to see your latencies. The general latenciesshould be under 70-80 and the percentiles maxed out around 
+100, 120, 150. If higher change profile or lower your bot count. 
 
-Another way is to verify how quick a how executes your command. It should be pretty much instant if not to should choose a different profile 
+Another way; verify how quick a bot executes your command. It should be pretty much instant if not to should choose a different profile 
 or lower your bot amount.
 
-If you use the approve performance checks it might lead into strange and incorrect behaviours and huge amount of memory footprint growth in a short time.
+If dont use the performance checks it might result into strange and incorrect behaviours and/or huge amount of memory footprint growth in 
+a short time of your server.
 
 ##### example
 I use profile 1 with 5000 bots on amd 5700x (6 cores), linux, 20GB with the following result:
