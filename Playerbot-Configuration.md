@@ -1,5 +1,5 @@
 ## Random bots activity profiles.
-Before going into the configuration options we need explain the logic around it first. Every update tick of the server its calculated whether a bot can
+Before going into the configuration options we need explain the logic abit. Every update tick of the server its calculated whether a bot can
 or can't be active. An active bots takes and eats alot more resources then an idle bot.
 
 The following logic is applied to determine whether a bot is active or not, applied in the explained order.
