@@ -28,8 +28,7 @@ based on the **'AiPlayerbot.BotActiveAlone'** value. That value basically means 
 is triggered then it might result staying active longer.
 
 Then **'AiPlayerbot.botActiveAloneSmartScale'** basically auto scale the activity percentages
-based on the latency, relative to the configured value of **'AiPlayerbot.BotActiveAlone'**. And only when in
-the bots is the level scope of the configured values of:
+based on the latency, relative to the configured value of **'AiPlayerbot.BotActiveAlone'**. And only when the bots are in level scope of the configured values of:
 * **'AiPlayerbot.botActiveAloneSmartScaleWhenMinLevel'**
 * **'AiPlayerbot.botActiveAloneSmartScaleWhenMinLevel'**
 
