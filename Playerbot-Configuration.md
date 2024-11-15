@@ -82,7 +82,7 @@ and/or lower your bot amount.
 If you dont use these performance checks it might result into strange and incorrect bot behaviours and/or huge amount of memory footprint growth in a relative short time (OOM)
 
 ##### Reference
-I use profile 1 with 5000 bots on amd 5700x (6 cores), linux, 20GB with the following result:
+I use 'profile 1' with 5000 bots with an AMD 5700x (4.6ghz, 6 cores), linux, 20GB mem with the following result:
 
 ![image](https://github.com/user-attachments/assets/6760feaf-3dc7-4d7a-9534-d4183ff43284)
 
