@@ -75,12 +75,11 @@ AiPlayerbot.botActiveAloneSmartScaleWhenMaxLevel = 80
 ***
 
 #### Verify bot performance
-Use the command '.server info' to see your latencies. The general latenciesshould be under 70-80 and the percentiles maxed out around 
-100, 120, 150. And verify how quick a bot executes your command. It should be pretty much instant. If not to should choose a different profile 
+Use the command '.server info' to see your server latency. The general latency should be under 70-80 and the percentiles maxed out around 
+100, 120, 150. Next to that verify how quick a bot executes your command. It should be pretty much instant. If not to should choose a different profile 
 and/or lower your bot amount.
 
-If dont use the performance checks it might result into strange and incorrect bot behaviours and/or huge amount of memory footprint growth in 
-a relative short time (OOM)
+If you dont use these performance checks it might result into strange and incorrect bot behaviours and/or huge amount of memory footprint growth in a relative short time (OOM)
 
 ##### Reference
 I use profile 1 with 5000 bots on amd 5700x (6 cores), linux, 20GB with the following result:
