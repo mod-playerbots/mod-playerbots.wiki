@@ -155,6 +155,7 @@ AiPlayerbot.AutoDoQuests = 1
 # command (gear: 1 = normal, 2 = uncommon, 3 = rare, 4 = epic, 5 = legendary)
 #-------------------------------------------------------------------
 AiPlayerbot.AutoGearQualityLimit = 4
+AiPlayerbot.AutoGearScoreLimit = 0
 AiPlayerbot.AutoGearCommand = 1
 AiPlayerbot.MaintenanceCommand = 1
 AiPlayerbot.AllowPlayerBots = 1
