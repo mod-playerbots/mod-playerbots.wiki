@@ -14,3 +14,5 @@ Original Playerbot addon, not actively maintained.
 ## Recommended modules
 * https://github.com/noisiver/mod-junk-to-gold (by Revision)
 Enables autosell of gray items providing QOL for players and reducing inventory buildup for bots.
+* https://github.com/noisiver/mod-groupquests (by Revision)
+Enables quest items to drop for all party members providing QOL for players questing with altbots.
