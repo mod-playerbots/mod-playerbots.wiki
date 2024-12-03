@@ -29,13 +29,20 @@ command | action
 ``runaway`` | kite mob
 ``grind`` | attack anything
 ``disperse set x`` | force bots to maintain a distance of x yards from each other
-``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
 
 Furthermore, you can specify by group or type for some commands like "attack" and "follow", such as:
 - "@group1 follow"
 - "@group2 attack"
 - "@tank follow"
 - "@ranged attack"
+
+## Party/Raid Target Selection
+
+command | action
+:---|:---
+``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon).
+``attack rti`` | commands bots to attack their rti target
+``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
 
 ## Strategies
 
