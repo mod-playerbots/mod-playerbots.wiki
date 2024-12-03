@@ -42,7 +42,11 @@ command | action
 :---|:---
 ``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon).
 ``attack rti`` | commands bots to attack their rti target
-``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
+``<name/group> rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
+``rtsc go save`` | command bots to move back into saved rtsc position
+``rtsc cancel`` | cancel rtsc toggle
+
+Video demonstration: https://www.youtube.com/watch?v=RxzaCmTxkvw&t=45s&ab_channel=Mostlikely
 
 ## Strategies
 
