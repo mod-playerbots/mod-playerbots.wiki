@@ -103,12 +103,12 @@ Note: These raid strategies are now automatically applied upon entering the inst
 
 strategy | description
 :---|:---
-mc | enable mc strats (Note: Baron Geddon only)
-bwl | enable bwl strats - can type in chat as shorthand for "co +bwl nc +bwl" (currently grants Onyxia Scale Cloak buff to all bots and enables automatic disabling of suppression devices)
-aq20 | enable aq20 strats (Note: Ossirian only)
-naxx | enable naxx strats - can type in chat as shorthand for "co +naxx nc +naxx" (Note: only some bosses currently coded for at this stage)
-uld | enable uld strats (Note: Flame Leviathan only)
-
+mc | enable mc strats (Note: Baron Geddon only, rest are beatable without strats)
+bwl | enable bwl strats (Note: only grants Onyxia Scale Cloak buff to all bots and enables automatic disabling of suppression devices)
+aq20 | enable aq20 strats (Note: Ossirian only, rest are beatable without strats)
+naxx | enable naxx strats (Note: only some bosses currently coded for at this stage, WIP on future bosses)
+os | enable os strats (Note: strat is only functional up to OS+2, need to kill Vesperon first)
+uld | enable uld strats (Note: Flame Leviathan only, WIP on future bosses)
 
 
 
