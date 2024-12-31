@@ -179,6 +179,8 @@ command | action
 ``trainer learn`` | learn from the selected trainer
 ``spells`` | show bot's spells
 ``cast [spell]`` | cast the spell
+``ss +[spell id]`` | add spell to ignored spells list
+``ss -[spell id]`` | remove spell from ignored spells list
 ``home`` | set home at the selected innkeeper
 ``playerbot bot initself`` | CAREFUL WITH THIS - re-rolls YOUR character
 ``playerbot bot list`` | lists your altbots (and your other characters you can add as bots if you have that enabled, but I'd be very careful if you do that as you can then re-roll your other characters using the init command)
