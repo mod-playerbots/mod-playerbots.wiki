@@ -1,4 +1,4 @@
-Playerbots are programmed to respond to chat commands. The Unbot addon is designed to handle most of the common chat commands for the player, but you may still have need for manual chat commands as you play. It is important to distinguish between "Altbots" and "Rndbots": Altbots are manually player-created bots on a normal account, whereas "Rndbots" and their accounts are automatically generated based on .conf settings. Rndbots will automatically gear themselves, apply talents, and roam the world whereas Altbots will not.
+Playerbots are programmed to respond to chat commands. The Multibot or Unbot (not actively maintained) addon is designed to handle most of the common chat commands for the player, but you may still have need for manual chat commands as you play. It is important to distinguish between "Altbots" and "Rndbots": Altbots are manually player-created bots on a normal account, whereas "Rndbots" and their accounts are automatically generated based on .conf settings. Rndbots will automatically gear themselves, apply talents, and roam the world whereas Altbots will not.
 
 ## Altbot Setup Commands
 
@@ -53,11 +53,12 @@ command | action
 
 command | action
 :---|:---
-``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon).
+``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon)
 ``attack rti`` | commands bots to attack their rti target
 ``<name/group> rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
 ``rtsc go save`` | command bots to move back into saved rtsc position
 ``rtsc cancel`` | cancel rtsc toggle
+``rti cc <icon>`` | sets a specific icon as the cc target (the default is moon) 
 
 Video demonstration: https://www.youtube.com/watch?v=RxzaCmTxkvw&t=45s&ab_channel=Mostlikely
 
@@ -84,6 +85,7 @@ strategy | description
 :---|:---|
 ``tank`` | use threat-generating abilities (warrior, paladin, druid will use ``bear``)
 ``dps`` |  use dps abilities (rogue, hunter, shaman, priest, druid will use ``cat``)
+``cc`` |  use cc abilities (requires cc rti target, default is moon icon)
 ``caster`` | wasn't in docs but is in game
 ``assist`` | target one mob at a time
 ``aoe`` | target many mobs at a time
