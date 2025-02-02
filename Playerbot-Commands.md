@@ -54,7 +54,7 @@ command | action
 command | action
 :---|:---
 ``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon)
-``attack rti`` | commands bots to attack their rti target
+``attack rti target`` | commands bots to attack their rti target
 ``<name/group> rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
 ``rtsc go save`` | command bots to move back into saved rtsc position
 ``rtsc cancel`` | cancel rtsc toggle
