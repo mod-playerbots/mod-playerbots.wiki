@@ -13,6 +13,8 @@ Original Playerbot addon used to control your playerbots, not actively maintaine
 
 ## Recommended modules
 * https://github.com/DustinHendrickson/mod-player-bot-level-brackets (by DustinHendrickson)
+
 Allows you to set the distribution of rndbots by level bracket.
 * https://github.com/noisiver/mod-junk-to-gold (by Revision)
+
 Enables autosell of gray items providing QOL for players and reducing inventory buildup for bots.
