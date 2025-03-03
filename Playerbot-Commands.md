@@ -126,7 +126,7 @@ bwl | enable bwl strats (Note: only grants Onyxia Scale Cloak buff to all bots a
 aq20 | enable aq20 strats (Note: Ossirian only, rest are beatable without strats)
 naxx | enable naxx strats (Note: only some bosses currently coded for at this stage, WIP on future bosses)
 os | enable os strats (Note: strat is only functional up to OS+2, need to kill Vesperon first)
-uld | enable uld strats (Note: Flame Leviathan only, WIP on future bosses)
+uld | enable uld strats (Note: Flame Leviathan and Razorscale only, WIP on future bosses)
 icc | enable icc strats (Note: all normal mode currently doable, HC is WIP)
 
 
