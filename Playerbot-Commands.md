@@ -92,6 +92,8 @@ strategy | description
 ``caster`` | wasn't in docs but is in game
 ``assist`` | target one mob at a time
 ``aoe`` | target many mobs at a time
+``boost`` | bots will use big cds (useful to use -boost and +boost on macros to control when to burst on bosses)
+``threat`` | dps will actively avoid grabbing threat (useful for bosses that wipe aggro or if tanks are struggling to hold aggro)
 ``grind`` | attack any visible target, then switch to another one and so on.
 ``heal`` | focus on party healing (shaman, priest, druid, paladin)
 ``focus`` | stop casting aoe spell or debuff spells on multiple attackers (focus on the single target)
