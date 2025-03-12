@@ -10,8 +10,8 @@ Raid | Completion Status
 ``Molten Core`` | Completable. Raid strategy implemented for: Baron Geddon. Otherwise every boss is defeatable with minimal knowledge and planning. 
 ``Blackwing Lair`` | Completable. Raid strategy implemented for: added automatic Onyxia Scale Cloak buff to playerbots and automatic disabling of suppression devices. Otherwise every boss is defeatable with minimal to moderate knowledge and planning. 
 ``Zul’Gurub`` | Completable. No raid strategies implemented. Every boss is defeatable with minimal to moderate knowledge and planning. 
-``AQ20`` | Completable. Raid strategy implemented for: Ossirian. Otherwise every boss is defeatable with basic knowledge and planning. 
-``AQ40`` | WIP. Needs strategies. No strategies implemented at this time. Every boss up to Twin Emperors and C’thun is completable
+``Ruins of Ahn'Qiraj`` | Completable. Raid strategy implemented for: Ossirian. Otherwise every boss is defeatable with basic knowledge and planning. 
+``Ahn'Qiraj`` | WIP. Needs strategies. No strategies implemented at this time. Every boss up to Twin Emperors and C’thun is completable
 
 ## Burning Crusade
 
