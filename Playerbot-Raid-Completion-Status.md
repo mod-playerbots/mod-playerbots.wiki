@@ -31,7 +31,7 @@ Raid | Completion Status
 Raid | Completion Status
 :---|:---
 ``Naxxramas`` | Completable. Raid strategy implemented for: most bosses. Otherwise every boss is defeatable with moderate knowledge and planning. 
-``Vault of Archavon`` | ?? 
+``Vault of Archavon`` | WIP. Needs strategies. Archavon the Stone Watcher is defeatable with minimal knowledge and planning.
 ``Obsidian Sanctum`` | Completable. Raid strategy implemented for: Sartharion up to two drakes. Must kill Vesperon first. 
 ``Eye of Eternity`` | WIP. Needs strategies. 
 ``Ulduar`` | WIP. Raid strategy implemented for: Flame Leviation and Razorscale. A few additional bosses are defeatable with significant knowledge and planning.
