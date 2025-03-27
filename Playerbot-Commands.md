@@ -269,9 +269,9 @@ mount/unmount | mount/unmount as well
 go through a dungeon portal | follow into the dungeon
 
 
-## Rndbot Console Commands
+## Rndbot Console Only Commands
 
-your action | bot reaction
+command | action
 :---|:---
 ``playerbot pmon toggle`` | enables/disables the performance monitor
 ``playerbot pmon stack`` | displays the performance monitor, useful to show which actions/triggers cost the most performance
