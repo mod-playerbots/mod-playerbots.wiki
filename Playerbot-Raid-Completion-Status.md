@@ -21,6 +21,7 @@ Raid | Completion Status | Notes
 ``Magtheridon`` | Completable | No strategies implemented, but they are not needed. Boss is defeatable with moderate knowledge and planning.
 ``Gruul’s Lair`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
 ``Serpentshrine Cavern`` | Unknown | Unknown
+``Hyjal Summit`` | Unknown | Unknown
 ``Tempest Keep`` | Unknown | Unknown
 ``Black Temple`` | Unknown | Unknown
 ``Zul’Aman`` | Unknown | Unknown
