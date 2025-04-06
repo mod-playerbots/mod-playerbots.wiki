@@ -64,7 +64,9 @@ command | action
 ``rtsc cancel`` | cancel rtsc toggle
 ``rti cc <icon>`` | sets a specific icon as the cc target (the default is moon) 
 
-Video demonstration: https://www.youtube.com/watch?v=RxzaCmTxkvw&t=45s&ab_channel=Mostlikely
+Video demonstration:
+
+https://www.youtube.com/watch?v=Pwt7schIC08
 
 ## Strategies
 
