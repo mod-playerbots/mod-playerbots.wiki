@@ -5,7 +5,7 @@ Playerbots are programmed to respond to chat commands. The Multibot or Unbot (no
 command | action
 :---|:---
 ``.playerbots bot add [name1,name2,name3]`` | login altbots. Note that you are also able to login altbots from other accounts depending on your configurations.
-``.playerbots bot add account [accountname]`` | login an entire account of altbots. Depending on your configurations you can login other accounts.
+``.playerbots bot addaccount [accountname]`` | login an entire account of altbots. Depending on your configurations you can login other accounts.
 ``.playerbots bot remove name1,name2,name3`` | logout altbots
 ``.playerbots bot add *`` |  login all altbots
 ``.playerbots bot remove *`` | logout all altbots
