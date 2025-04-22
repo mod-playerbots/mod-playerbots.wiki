@@ -18,3 +18,7 @@ Allows you to set the distribution of rndbots by level bracket.
 * https://github.com/noisiver/mod-junk-to-gold (by Revision)
 
 Enables autosell of gray items providing QOL for players and reducing inventory buildup for bots.
+
+*  https://github.com/DustinHendrickson/mod-ollama-chat
+
+Ollama LLM - Playerbot integration (warning - in early stages of development)
