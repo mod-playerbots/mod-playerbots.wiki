@@ -35,7 +35,7 @@ Raid | Completion Status | Notes
 ``Vault of Archavon`` | WIP | Raid strategy implemented for: Emalon. Needs more strategies. Archavon is defeatable with minimal knowledge and planning.
 ``Obsidian Sanctum`` | Completable | Raid strategy implemented for: Sartharion up to two drakes. Must kill Vesperon first. 
 ``Eye of Eternity`` | Completable | Raid strategy implemented for: Malygos. 
-``Ulduar`` | WIP | Raid strategy implemented for: Up to Freya and Thorim.
+``Ulduar`` | WIP | Raid strategy implemented for: Up to Freya, Thorim, Mimiron and Hodir.
 ``Trial of the Crusader`` | WIP | Needs strategies.
 ``Onyxia’s Lair`` | Completable | Raid strategy implemented for: Onyxia.
 ``Icecrown Citadel`` | Completable | All necessary raid bosses have implemented raid strategies. Heroic mode is still WIP.
