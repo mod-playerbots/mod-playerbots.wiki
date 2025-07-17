@@ -83,7 +83,6 @@ co ?
 nc ?
 ```
 
-
 ### Combat Strategies
 
 strategy | description
@@ -194,6 +193,14 @@ command | action
 ``talk`` | talk to the selected npc (to complete a quest)
 ``u [game object]`` | use game object (use "los" command to obtain the game object link)
 
+## Hunter Pet Commands
+
+command | action
+:---|:---
+``pet name "name"`` | summon a tameable pet by name
+``pet id "id"`` | summon a tameable pet by database creature ID
+``pet family "family"`` | randomly summon a tameable pet of the given family
+``pet rename "new name"`` | rename the current pet and refresh its name in the client UI
 
 ## Miscellaneous Commands
 
