@@ -109,14 +109,34 @@ strategy | description
 ``bspeed`` | buff movement speed (hunter only)
 ``bhealth``, ``bmana`` | buff health or mana (paladin will use seal of light vs seal of wisdom)
 ``rfire``, ``rfrost``, ``rshadow``, ``rnature`` | resistance strategies (paladin auras and hunter aspects)
+``meta melee`` | default strategy for demonology warlocks, makes warlock go melee while using metamorphosis and immolation aura (demonology only)
+``trap weave`` | enables hunter trap weave, dropping an explosive trap as part of their rotation (hunter only)
 
 
 ### Non-Combat Strategies
 
+General (WIP)
 strategy | description
 :---|:---
 ``food`` | initiate or stop eating/drinking
 ``pvp`` |  turn on or off pvp mode
+
+Warlock Pet Strategies (Note that defaults are as follows: Affliction uses felhunter, Demonology uses felguard, and Destruction uses imp)
+strategy | description
+:---|:---
+``imp`` | force warlock to use imp
+``voidwalker`` |  force warlock to use voidwalker
+``succubus`` | force warlock to use succubus
+``felhunter`` |  force warlock to use felhunter
+``felguard`` |  force warlock to use felguard
+
+Warlock Soulstone Strategies
+strategy | description
+:---|:---
+``ss master`` | force warlock to use soulstone on master
+``ss self`` | force warlock to use soulstone on self
+``ss tank`` | force warlock to use soulstone on tank
+``ss healer`` | force warlock to use soulstone on healer
 
 ### Raid-Specific Strategies
 
