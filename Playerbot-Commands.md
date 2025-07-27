@@ -1,6 +1,7 @@
 Playerbots are programmed to respond to chat commands. The Multibot and Unbot addons are designed to handle most of the common chat commands for the player, but you may still have need for manual chat commands as you play. It is important to distinguish between "Altbots" and "Rndbots": Altbots are manually player-created bots on a normal account, whereas "Rndbots" and their accounts are automatically generated based on .conf settings. Rndbots will automatically gear themselves, apply talents, and roam the world whereas Altbots will not.
 
 ## Altbot Setup Commands
+Altbots are characters that you create on your account (or others) first, and then get assigned bot control via the commands below.
 
 command | action
 :---|:---
@@ -16,6 +17,13 @@ command | action
 ``talents spec [spec name]`` | force bot to change their talents to the chosen spec, see the .conf for list of spec names or whisper your bot "talents spec list"
 ``talents apply <link>`` | apply talents link to bot
 ``reset botAI`` | reset bot settings
+
+## AddClass Setup Command
+AddClass bots utilize unused Rndbots in your system. They are currently recommended only to be used for testing purposes i.e. quickly forming a raid group to test certain bots in a given raid, whereas Altbots are strongly recommended for long-term progression playthroughs.
+
+command | action
+:---|:---
+``.playerbots bot addclass [className]`` | summon a new Rndbot of the desired class (note: death knight syntax is dk, otherwise the rest are standard)
 
 ## Party/Raid General Commands
 
