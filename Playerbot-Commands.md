@@ -109,8 +109,9 @@ strategy | description
 ``bspeed`` | buff movement speed (hunter only)
 ``bhealth``, ``bmana`` | buff health or mana (paladin will use seal of light vs seal of wisdom)
 ``rfire``, ``rfrost``, ``rshadow``, ``rnature`` | resistance strategies (paladin auras and hunter aspects)
-``meta melee`` | default strategy for demonology warlocks, makes warlock go melee while using metamorphosis and immolation aura (demonology only)
-``trap weave`` | enables hunter trap weave, dropping an explosive trap as part of their rotation (hunter only)
+``meta melee`` | default strategy for demonology warlocks, makes warlock go melee while using metamorphosis and immolation aura (demonology warlock only)
+``trap weave`` | enables trap weave strat for hunters, dropping an explosive trap as part of their rotation (hunter only)
+``trap weave`` | enables firestarter strat for fire mages, resulting in the mage going into melee to utilize the instant cast flamestrike from the firestarter talent (fire mage only)
 
 
 ### Non-Combat Strategies
