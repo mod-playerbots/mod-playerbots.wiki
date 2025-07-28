@@ -96,6 +96,7 @@ nc ?
 strategy | description
 :---|:---|
 ``tank`` | use threat-generating abilities (warrior, paladin, druid will use ``bear``)
+``tank assist`` | make tank pull mobs off of others
 ``dps`` |  use dps abilities (rogue, hunter, shaman, priest, druid will use ``cat``)
 ``cc`` |  use cc abilities (requires cc rti target, default is moon icon; it is useful to know that bots will not attack rti target and will not try to use cc if target is not stunnable)
 ``caster`` | wasn't in docs but is in game
