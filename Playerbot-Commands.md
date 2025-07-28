@@ -40,6 +40,7 @@ command | action
 ``runaway`` | kite mob
 ``grind`` | attack anything
 ``disperse set x`` | force bots to maintain a distance of x yards from each other
+``disperse disable`` | resets disperse distance to default value
 ``give leader`` | if bot is party/raid leader it will pass it to their master
 
 Furthermore, you can specify by group or type for some commands like "attack" and "follow", such as:
