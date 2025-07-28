@@ -17,6 +17,7 @@ command | action
 ``talents spec [spec name]`` | force bot to change their talents to the chosen spec, see the .conf for list of spec names or whisper your bot "talents spec list"
 ``talents apply <link>`` | apply talents link to bot
 ``reset botAI`` | reset bot settings
+``reset`` | reset current bot actions like casting spell, moving etc.
 
 ## AddClass Setup Command
 AddClass bots utilize unused Rndbots in your system. They are currently recommended only to be used for testing purposes i.e. quickly forming a raid group to test certain bots in a given raid, whereas Altbots are strongly recommended for long-term progression playthroughs.
