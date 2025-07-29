@@ -16,6 +16,8 @@ command | action
 ``talents spec list`` | check specs available for the class
 ``talents spec [spec name]`` | force bot to change their talents to the chosen spec, see the .conf for list of spec names or whisper your bot "talents spec list"
 ``talents apply <link>`` | apply talents link to bot
+``glyphs`` | lists the bot’s currently equipped glyphs in the client locale, using item links for proper translations
+``glyph equip [GlyphID1 GlyphID2 GlyphID3 GlyphID4 GlyphID5 GlyphID6]`` | bot applies given glyphs
 ``reset botAI`` | reset bot settings
 ``reset`` | reset current bot actions like casting spell, moving etc.
 
