@@ -134,6 +134,7 @@ strategy | description
 :---|:---
 ``food`` | initiate or stop eating/drinking
 ``pvp`` |  turn on or off pvp mode
+``loot`` |  enable looting everything by bots. For add or remove that strategy for randombots is required GM level > 1
 
 Warlock Pet Strategies (Note that defaults are as follows: Affliction uses felhunter, Demonology uses felguard, and Destruction uses imp)
 strategy | description
