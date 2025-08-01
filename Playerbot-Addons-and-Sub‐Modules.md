@@ -12,17 +12,13 @@ Original Playerbot addon used to control your playerbots, not actively maintaine
 * https://github.com/Zidras/DBM-Warmane
 
 ## Recommended Modules
-Mod Playerbot Level Brackets
+Mod Playerbot Level Brackets: Allows you to set the distribution of rndbots by level bracket.
 * https://github.com/DustinHendrickson/mod-player-bot-level-brackets (by DustinHendrickson)
 
-Allows you to set the distribution of rndbots by level bracket.
-
-Mod Junk To Gold
+Mod Junk To Gold: Enables autosell of gray items providing QOL for players and reducing inventory buildup for bots.
 * https://github.com/noisiver/mod-junk-to-gold (by Revision)
 
-Enables autosell of gray items providing QOL for players and reducing inventory buildup for bots.
-
-Mod Ollama Chat
+Mod Ollama Chat: Ollama LLM - Playerbot integration (warning - in early stages of development and very cpu intensive) (by DustinHendrickson)
 *  https://github.com/DustinHendrickson/mod-ollama-chat
 
-Ollama LLM - Playerbot integration (warning - in early stages of development)
+
