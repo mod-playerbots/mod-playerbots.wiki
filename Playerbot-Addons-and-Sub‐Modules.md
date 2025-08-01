@@ -18,7 +18,7 @@ Mod Playerbot Level Brackets: Allows you to set the distribution of rndbots by l
 Mod Junk To Gold: Enables autosell of gray items providing QOL for players and reducing inventory buildup for bots.
 * https://github.com/noisiver/mod-junk-to-gold (by Revision)
 
-Mod Ollama Chat: Ollama LLM - Playerbot integration (warning - in early stages of development and very cpu intensive) (by DustinHendrickson)
-*  https://github.com/DustinHendrickson/mod-ollama-chat
+Mod Ollama Chat: Ollama LLM - Playerbot integration (warning - in early stages of development and very cpu intensive)
+*  https://github.com/DustinHendrickson/mod-ollama-chat (by DustinHendrickson)
 
 
