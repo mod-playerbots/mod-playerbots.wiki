@@ -51,7 +51,12 @@ Furthermore, you can specify by group or type for some commands like "attack" an
 - "@group2 attack"
 - "@tank follow"
 - "@ranged attack"
+- "@rangeddps attack"
+- "@meleedps attack"
 
+You can also command multiple groups at a time like below:
+- "@Group1,4"
+- "@group2-5,8"
 
 ## Playerbot Spell Commands
 
@@ -203,7 +208,9 @@ command | action
 ``u [item]`` | use item
 ``u [item] [target]`` | use item on target (use gem on item)
 ``open items`` | open items in inventory that have loot, ie Satchel of Spoils
-``destroy [item]`` | destroy item
+``destroy [item]`` | destroy item roll [item]
+``roll [item]`` | bots in party/raid will roll for the linked item if it is an upgrade for them
+``roll`` | bots in party/raid will all roll
 ``s [item]`` | sell item
 ``s *`` | sell all grey items
 ``s vendor`` | sell all items that can be sold
