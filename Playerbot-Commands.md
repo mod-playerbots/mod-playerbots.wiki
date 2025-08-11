@@ -80,8 +80,8 @@ command | action
 ``rtsc`` | toggles on rtsc and gives players the "aedm" spell which will appear in the general category of their spellbook 
 ``rtsc cancel`` | toggles off rtsc and removes the "aedm" spell from the spellbook
 ``rtsc save [#]`` | while rtsc is enabled, this command will save a location as the specified number when the player uses the aedm spell and clicks on a location
-`rtsc unsave [#]`` | clears the saved location
-`rtsc go [#]`` | command bots to go to the saved location, this command can be whispered to individual bots or filtered in party/raid chat with the same chat filters listed in Party/Raid General Commands (e.g., "@Tank rtsc go 5" will send all tanks to saved location 5)
+``rtsc unsave [#]`` | clears the saved location
+``rtsc go [#]`` | command bots to go to the saved location, this command can be whispered to individual bots or filtered in party/raid chat with the same chat filters listed in Party/Raid General Commands (e.g., "@Tank rtsc go 5" will send all tanks to saved location 5)
 ``[name/group] rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
 ``rtsc go save`` | command bots to move back into saved rtsc position
 ``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon)
