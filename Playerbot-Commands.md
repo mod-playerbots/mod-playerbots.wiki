@@ -71,14 +71,21 @@ command | action
 ``trainer learn`` | learn from the selected trainer
 
 ## Party/Raid Target Selection
+RTSC is a system that enables players to save locations for specified bots to go to using the "aedm" spell that is given when the "rtsc" command is used. Aedm is a spell you use to point and click a particular location that can be saved and used via some of the commands below.
+
+RTI is a system that enables players to focus bots on specified targets using standard WoW icons.
 
 command | action
 :---|:---
+``rtsc`` | toggles on rtsc and gives players the "aedm" spell which will appear in the general category of their spellbook 
+``rtsc cancel`` | toggles off rtsc and removes the "aedm" spell from the spellbook
+``rtsc save [#]`` | while rtsc is enabled, this command will save a location as the specified number when the player uses the aedm spell and clicks on a location
+`rtsc unsave [#]`` | clears the saved location
+`rtsc go [#]`` | command bots to go to the saved location, this command can be whispered to individual bots or filtered in party/raid chat with the same chat filters listed in Party/Raid General Commands (e.g., "@Tank rtsc go 5" will send all tanks to saved location 5)
+``[name/group] rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
+``rtsc go save`` | command bots to move back into saved rtsc position
 ``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon)
 ``attack rti target`` | commands bots to attack their rti target
-``<name/group> rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
-``rtsc go save`` | command bots to move back into saved rtsc position
-``rtsc cancel`` | cancel rtsc toggle
 ``rti cc <icon>`` | sets a specific icon as the cc target (the default is moon) 
 
 Video demonstration:
@@ -146,7 +153,7 @@ Paladin
 strategy | description
 :---|:---
 ``bdps``, ``bmana``, ``bstats``, ``bhealth`` | paladin blessing strategies (might, wisdom, kings, and kings/sanctuary depending on context, respectively)
-``rfire``, ``rfrost``, ``rshadow``, ``baoe``, ``barmor``, ``bcast``, `bspeed`` | paladin aura strategies (fire, frost, shadow, retribution, devotion, concentration, and crusader aura respectively)
+``rfire``, ``rfrost``, ``rshadow``, ``baoe``, ``barmor``, ``bcast``, ``bspeed`` | paladin aura strategies (fire, frost, shadow, retribution, devotion, concentration, and crusader aura respectively)
 
 Hunter
 strategy | description
@@ -186,14 +193,6 @@ wotlk-eoe | enable Eye of Eternity strats
 uld | enable Ulduar strats (Note: Strats implemented up to Hodir and Freya, WIP on future bosses)
 onyxia | enable Onyxia's Lair strats
 icc | enable Icecrown Citadel strats (Note: all normal mode currently doable, HC is WIP)
-
-
-### Defaults
-
-- Tank classes default w/ ``tank aoe``
-- Non-tank classes default w/ ``attack weak``
-- Strategies that are incompatible, such as ``stay`` and ``follow``, are ignored
-
 
 ## Loot
 
