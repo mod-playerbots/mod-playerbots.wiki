@@ -141,8 +141,7 @@ strategy | description
 :---|:---
 ``food`` | initiate or stop eating/drinking
 ``pvp`` |  turn on or off pvp mode
-``loot`` |  enable looting everything by bots. For add or remove that strategy for randombots is required GM level > 1
-``bdps`` | buff dps (paladin will use seal of might)
+``loot`` |  enable looting everything by bots. Note: adding or removing that strategy for randombots requires GM level
 
 Priest
 strategy | description
