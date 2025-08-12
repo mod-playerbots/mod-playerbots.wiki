@@ -88,7 +88,7 @@ command | action
 ``attack rti target`` | commands bots to attack their rti target
 ``rti cc <icon>`` | sets a specific icon as the cc target (the default is moon) 
 
-Video demonstration:
+Video guide:
 https://www.youtube.com/watch?v=Pwt7schIC08
 
 ## Strategies
