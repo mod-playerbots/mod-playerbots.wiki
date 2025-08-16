@@ -1,4 +1,4 @@
-## Pull macro
+## Pull
 
 To make bots engage target and let tank build aggro (requires Slashin or ElvUI (not all versions) addon)
 /in 8 determine delay before pull to other bots engage
@@ -11,7 +11,7 @@ To make bots engage target and let tank build aggro (requires Slashin or ElvUI (
 /in 8 /p @heal co -passive
 ```
 
-## Bloodlust/Heroism macro's
+## Bloodlust/Heroism
 
 Stop bots using bloodlust/heroism
 
