@@ -326,7 +326,7 @@ To make bots follow you and assist you in attack:
 To make bots stay in place and assist you in attack:
 
 ```
-/p nc -follow,+stay,+passive
+/p nc -follow,+stay,-passive
 /p co +passive
 /p do stay
 ```
