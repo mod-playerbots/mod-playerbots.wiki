@@ -6,7 +6,7 @@ To make bots engage target and let tank build aggro (requires Slashin or ElvUI (
 ```
 /p @dps co +passive
 /p @heal co +passive
-/p @tank do attack my target
+/p @tank attack
 /in 8 /p @dps co -passive
 /in 8 /p @heal co -passive
 ```
