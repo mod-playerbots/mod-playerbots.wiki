@@ -342,6 +342,18 @@ To make bots engage target and let tank build aggro (requires Slashin or ElvUI (
 /in 8 /p @heal co -passive
 ```
 
+Stop bots using bloodlust/heroism
+
+```
+/p @shaman ss +2825,32182
+```
+
+Start bots again using bloodlust/heroism
+
+```
+/p @shaman ss -2825,32182
+```
+
 ## Help
 
 The bot can tell you all available commands it will accept:
