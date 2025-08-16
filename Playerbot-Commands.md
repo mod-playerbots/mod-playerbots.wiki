@@ -245,14 +245,26 @@ command | action
 ``talk`` | talk to the selected npc (to complete a quest)
 ``u [game object]`` | use game object (use "los" command to obtain the game object link)
 
-## Hunter Pet Commands
-
+## General Pet Commands
 command | action
 :---|:---
-``pet name "name"`` | summon a tameable pet by name
-``pet id "id"`` | summon a tameable pet by database creature ID
-``pet family "family"`` | randomly summon a tameable pet of the given family
-``pet rename "new name"`` | rename the current pet and refresh its name in the client UI
+``pet aggressive`` | changing pet stance on aggresive
+``pet passive`` | changing pet stance on passive
+``pet defensive`` | changing pet stance on defensive
+``pet stance`` | display current pet stance
+``pet attack`` | pet attack selected target
+``pet follow`` | 
+``pet stay`` | pet stay in place
+
+## Hunter Tame Commands
+command | action
+:---|:---
+``tame`` | tame help
+``tame name "name"`` | summon a tameable pet by name
+``tame id "id"`` | summon a tameable pet by database creature ID
+``tame family`` | tame family help
+``tame family "family"`` | randomly summon a tameable pet of the given family
+``tame rename "new name"`` | rename the current pet and refresh its name in the client UI
 
 ## Account linking for Altbot control
 
