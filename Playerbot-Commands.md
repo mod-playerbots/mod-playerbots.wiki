@@ -109,6 +109,7 @@ nc ?
 
 ### Combat Strategies
 
+General
 strategy | description
 :---|:---|
 ``tank`` | use threat-generating abilities (warrior, paladin, druid will use ``bear``)
@@ -127,12 +128,32 @@ strategy | description
 ``healer dps`` | healers cast damage spells if they have enough mana
 ``tank face`` | ensure the current target does not face ranged players in the group (to counter breath and cleave-like spells)
 ``behind`` | move to the target's back (rear flank) when they are not positioned behind the target
-``frost``, ``fire`` | mage only
-``bear``, ``cat``, ``caster`` | druid only
-``meta melee`` | default strategy for demonology warlocks, makes warlock go melee while using metamorphosis and immolation aura (demonology warlock only)
+
+Druid
+strategy | description
+:---|:---
+``bear``, ``cat``, ``caster`` | dictates overall strategy for druids, note that these are already handled by their talent selection
+
+Hunter
+strategy | description
+:---|:---
 ``trap weave`` | enables the trap weave strat for hunters, dropping an explosive trap as part of their rotation (hunter only)
+
+Mage
+strategy | description
+:---|:---
+``frost``, ``fire`` | mage only, note that these are already handled by their talent selection
 ``firestarter`` | enables the firestarter strat for fire mages, resulting in the mage going into melee to utilize the instant cast flamestrike from the firestarter talent (fire mage only)
 
+Shaman
+strategy | description
+:---|:---
+``[totem name]`` | shaman will add totem into their call of the elements cast (ie "co +tremor" will add that totem for the shaman)
+
+Warlock
+strategy | description
+:---|:---
+``meta melee`` | default strategy for demonology warlocks, makes warlock go melee while using metamorphosis and immolation aura (demonology warlock only)
 
 ### Non-Combat Strategies
 
