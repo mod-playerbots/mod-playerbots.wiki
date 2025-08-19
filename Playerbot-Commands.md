@@ -274,7 +274,7 @@ command | action
 ``pet defensive`` | changing pet stance on defensive
 ``pet stance`` | display current pet stance
 ``pet attack`` | pet attack selected target
-``pet follow`` | 
+``pet follow`` | pet follow his master
 ``pet stay`` | pet stay in place
 
 ## Hunter Tame Commands
