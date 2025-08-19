@@ -18,7 +18,7 @@ Raid | Completion Status | Notes
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Karazhan`` | Completable | No strategies implemented, but bosses are doable with little to significant planning depending on the boss. Chess event not coded but is possible to solo.
+``Karazhan`` | Completable | No strategies implemented, but bosses are doable with little to significant planning depending on the boss. Chess event not coded but is possible to solo. Netherspite not possible to solo with bots.
 ``Magtheridon`` | Completable | No strategies implemented, but they are not needed. Boss is defeatable with moderate knowledge and planning.
 ``Gruul’s Lair`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
 ``Serpentshrine Cavern`` | Unknown | Unknown
