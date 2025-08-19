@@ -1,5 +1,5 @@
 ## Disclaimer
-It has been observed that having a lot of bots, or players for that matter, will put a strain on harddrives; even with a fairly low amount of bots or players. MySQL will continuously read and write to the disk and the amount quickly adds up. If you are concerned about the lifespan of your harddrive it's recommend to use as few bots as possible or limit yourself to only using altbots to minimize the amount of writes. You can also enable `AiPlayerbot.DisabledWithoutRealPlayer` in the playerbots config to make sure no bots are logged in while no players are.
+It has been observed that having a lot of bots, or players for that matter, will put a strain on hard drives; even with a fairly low amount of bots or players. MySQL will continuously read and write to the disk and the amount quickly adds up. If you are concerned about the lifespan of your hard drive it's recommend to use as few bots as possible or limit yourself to only using altbots to minimize the amount of writes. You can also enable `AiPlayerbot.DisabledWithoutRealPlayer` in the playerbots config to make sure no bots are logged in while no players are.
 
 The following write speeds have been noted based on the number of bots logged in.
 
