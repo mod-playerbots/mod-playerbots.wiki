@@ -6,16 +6,30 @@ This page is intended to work alongside https://github.com/liyunfan1223/mod-play
 ### Molten Core
 Boss | Has Strategy | Notes
 :---|:---|:---
-``Lucifron`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Magmadar`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Gehennas`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Garr`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Shazzrah`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Baron Geddon`` | Yes |  Bots are coded to run away from raid if they get the Living Bomb and will run away from boss during Inferno.
-``Golemagg the Incinerator`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Sulfuron Harbinger`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Majordomo Executus`` | No |  Not needed, boss is easily defeated without strategies or player micromanagement.
-``Ragnaros`` | No |  Not needed, boss can be defeated without strategies or significant player micromanagement. 
+``Lucifron`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Magmadar`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Gehennas`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Garr`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Shazzrah`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Baron Geddon`` | Yes |  Bots have strategy to run away from raid if they get the Living Bomb and will run away from boss during Inferno.
+``Golemagg the Incinerator`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Sulfuron Harbinger`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Majordomo Executus`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Ragnaros`` | No |  Boss can be defeated without strategies or significant player micromanagement. 
+
+### Blackwing Lair
+*Note that all Playerbots are automatically granted the Onyxia Scale Cloak buff and will automatically disable suppression devices
+
+Boss | Has Strategy | Notes
+:---|:---|:---
+``Razorgore the Untamed`` | No |  Boss is easily defeated without strategies or player micromanagement. Player will need to control Razorgore to destroy the eggs in Phase 1.
+``Vaelastrasz the Corrupt`` | No |  Boss can be defeated without strategies or player micromanagement, potential future strategy for Burning Adrenaline may be added.
+``Broodlord Lashlayer`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Firemaw`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Ebonroc`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Flamegor`` | No |  Boss is easily defeated without strategies or player micromanagement.
+``Chromaggus`` | Yes |  Bots will automatically clear Brood Affliction: Bronze. Currently some player micromanagement is necessary using RTSC to place Chromaggus by the door to LOS during certain breath attacks.
+``Nefarian`` | No |  Boss can be defeated without strategies using moderate player micromanagement.
 
 ## Burning Crusade
 
