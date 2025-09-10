@@ -1,5 +1,5 @@
 ## Raid Completion Status
-This page is intended to keep track of raids that are currently possible to complete with playerbots and note which raids have active strategies implemented. A pure list of implemented raid strategies can be found here: https://github.com/liyunfan1223/mod-playerbots/wiki/Playerbot-Commands#raid-specific-strategies
+This page maintains a brief overview of raids that are currently possible to complete with playerbots and note which raids and bosses have active strategies implemented. A more detailed list of implemented strategies can be found here: https://github.com/liyunfan1223/mod-playerbots/wiki/Playerbot-Raid-Strategy-Compendium
 
 "Unknown" denotes raids that have not been thoroughly tested and verified.
 
