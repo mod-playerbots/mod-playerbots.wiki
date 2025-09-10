@@ -163,10 +163,8 @@ AiPlayerbot.RandomBotFixedLevel = 0
 AiPlayerbot.DisableRandomLevels = 0
 AiPlayerbot.RandombotStartingLevel = 5
 AiPlayerbot.SyncLevelWithPlayers = 0
-AiPlayerbot.DisableDeathKnightLogin = 1
 AiPlayerbot.SyncQuestWithPlayer = 1
 AiPlayerbot.AutoDoQuests = 1
-
 
 #-------------------------------------------------------------------
 # command (gear: 1 = normal, 2 = uncommon, 3 = rare, 4 = epic, 5 = legendary)
