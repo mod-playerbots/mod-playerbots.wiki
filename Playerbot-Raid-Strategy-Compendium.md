@@ -28,14 +28,12 @@ Defeatable Solo with Bots | Yes, without coded strategies or manual control need
 Coded Strategies | None
 Tips & Tricks | None
 
-_example for boss with more information needed_
 **Attumen & Midnight** | Notes
 :---|:---|
 Defeatable Solo with Bots | Yes, with coded strategies, no manual control needed
 Coded Strategies | Bots (other than the active tank) will stack behind Attumen after he mounts Midnight to stay within the minimum range of Berserker Charge
 Tips & Tricks | None
 
-_example for boss with much more information needed_
 **Netherspite** | Notes
 :---|:---|
 Defeatable Solo with Bots | Yes, with coded strategies, no manual control needed
