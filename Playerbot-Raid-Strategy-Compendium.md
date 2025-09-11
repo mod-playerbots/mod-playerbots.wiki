@@ -29,7 +29,6 @@ Coded Strategies | None
 Tips & Tricks | None
 
 _example for boss with more information needed_
-
 **Attumen & Midnight** | Notes
 :---|:---|
 Defeatable Solo with Bots | Yes, with coded strategies, no manual control needed
@@ -37,7 +36,6 @@ Coded Strategies | Bots (other than the active tank) will stack behind Attumen a
 Tips & Tricks | None
 
 _example for boss with much more information needed_
-
 **Netherspite** | Notes
 :---|:---|
 Defeatable Solo with Bots | Yes, with coded strategies, no manual control needed
@@ -53,7 +51,6 @@ Tips & Tricks | For the Banish Phase, the only strategy implemented is for bots 
 * Tips & Tricks: None
 
 _example for boss with more information needed_
-
 **Attumen & Midnight**
 
 * Defeatable Solo with Bots: Yes, with coded strategies, no manual control needed
@@ -61,7 +58,6 @@ _example for boss with more information needed_
 * Tips & Tricks: None
 
 _example for boss with much more information needed_
-
 **Netherspite**
 
 * Defeatable Solo with Bots:
