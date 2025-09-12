@@ -153,10 +153,6 @@ Non-Blockers: They will stay at least 5 yards away from each beam until called t
 
 ### Naxxramas
 
-``Anub'Rekhan`` | Yes |  Strategy is implemented. For better ranged bot positioning use `/ra @ranged disperse set 20` to avoid [Impale](https://wowgaming.altervista.org/aowow/?spell=28783).
-``Grand Widow Faerlina`` | No | Because strategy is not implemented its DPS check. Focus all damage on boss using skull mark. Adds will die from aoe.
-``Maexxna`` | No | To command bot to free from [Web Wrap](https://wowgaming.altervista.org/aowow/?spell=28622) use [targeting macro](https://github.com/liyunfan1223/mod-playerbots/wiki/Playerbot-Macro-Collection#targeting-predefinied-creature). Use [bloodlust/heroism macro](https://github.com/liyunfan1223/mod-playerbots/wiki/Playerbot-Macro-Collection#bloodlustheroism) to focus damage when boss reach 30% HP and use [Frenzy](https://wowgaming.altervista.org/aowow/?spell=28747)
-
 **Anub'Rekhan**
 
 * Defeatable Solo with Bots: Yes, with coded strategies, with some manual control recommended.
