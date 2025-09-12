@@ -51,3 +51,13 @@ To make bots stay in place and assist you in attack:
 /p co +passive
 /p do stay
 ```
+
+## Targeting predefinied creature
+
+To focus bots on target for example Web Wrap:
+
+```
+/target Web Wrap
+/stopmacro [noharm][dead]
+/script SetRaidTarget("target", 8)
+```
