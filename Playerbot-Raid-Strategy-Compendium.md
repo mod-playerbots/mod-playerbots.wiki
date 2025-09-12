@@ -99,4 +99,6 @@ Boss | Has Strategy | Notes
 ### Naxxramas
 Boss | Has Strategy | Notes
 :---|:---|:---
-``Anub'Rekhan`` | ?? |  ??
+``Anub'Rekhan`` | Yes |  Strategy is implemented. For better ranged bot positioning use `/ra @ranged disperse set 20` to avoid [Impale].
+``Grand Widow Faerlina`` | No | Because strategy is not implemented its DPS check. Focus all damage on boss using skull mark. Adds will die from aoe.
+``Maexxna`` | No | To command bot to free from web use macro <br>/target Web Wrap<br>/stopmacro [noharm][dead]<br>/script SetRaidTarget("target", 8)<br>Use  [bloodlust/heroism macro](https://github.com/liyunfan1223/mod-playerbots/wiki/Playerbot-Macro-Collection#bloodlustheroism) to focus damage when boss reach 30%HP and use [Frenzy] 
