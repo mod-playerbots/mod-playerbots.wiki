@@ -188,5 +188,5 @@ To set proper faction which controls Wintergrasp use commands \
 
 * Defeatable Solo with Bots: Yes, with coded strategies, with some manual control recommended.
 * Coded Strategies: 
-- auto apply fire resistance aura
+    * auto apply fire resistance aura
 * Tips & Tricks: For better ranged bot positioning use `/ra @ranged disperse set 6` to avoid [Flaming Cinder](https://wowgaming.altervista.org/aowow/?spell=66684).
