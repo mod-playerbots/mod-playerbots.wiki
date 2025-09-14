@@ -179,11 +179,11 @@ Non-Blockers: They will stay at least 5 yards away from each beam until called t
 
 ### Vault of Archavon
 
-* Tips & Tricks:
-To set proper faction which controls Wintergrasp use commands
+* Tips & Tricks: \
+To set proper faction which controls Wintergrasp use commands \
 `
-.bf switch 1
-.bf timer 1 0h00m01s
+.bf switch 1 \
+.bf timer 1 0h00m01s \
 `
 
 **Koralon the Flame Watcher**
