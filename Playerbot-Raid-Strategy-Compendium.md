@@ -176,3 +176,19 @@ Non-Blockers: They will stay at least 5 yards away from each beam until called t
 * Defeatable Solo with Bots: Yes, with with some manual control needed.
 * Coded Strategies: None
 * Tips & Tricks: Melee bots will be targeted by [Hateful Strike](https://wowgaming.altervista.org/aowow/?spell=41926) then take more tanks or ranged. Use [bloodlust/heroism macro](https://github.com/liyunfan1223/mod-playerbots/wiki/Playerbot-Macro-Collection#bloodlustheroism) to focus damage when boss reach 5% HP and use [Frenzy](https://wowgaming.altervista.org/aowow/?spell=28131)
+
+### Vault of Archavon
+
+* Tips & Tricks:
+To set proper faction which controls Wintergrasp use commands
+`
+.bf switch 1
+.bf timer 1 0h00m01s
+`
+
+**Koralon the Flame Watcher**
+
+* Defeatable Solo with Bots: Yes, with coded strategies, with some manual control recommended.
+* Coded Strategies: 
+- auto apply fire resistance aura
+* Tips & Tricks: For better ranged bot positioning use `/ra @ranged disperse set 6` to avoid [Flaming Cinder](https://wowgaming.altervista.org/aowow/?spell=66684).
