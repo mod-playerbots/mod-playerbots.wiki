@@ -122,6 +122,7 @@ This page works alongside https://github.com/liyunfan1223/mod-playerbots/wiki/Pl
 ## Burning Crusade
 
 ### Karazhan
+*Note that all Karazhan strats are pending PR, this is a WIP
 
 **Attumen & Midnight**
 
