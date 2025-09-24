@@ -1,6 +1,8 @@
 ## Multibot (by Macx-Lio)
 Multifunctional tool designed to help control your playerbots. Actively maintained.
-* [MultiBot](https://github.com/Macx-Lio/MultiBot) 
+* [MultiBot](https://github.com/Macx-Lio/MultiBot)
+
+Note: The official version of MultiBot is currently inactive, it's recommend to use the one maintained by Wishmaster117 found [here](https://github.com/Wishmaster117/MultiBot) for now
 
 ## Unbot (by Liyunfan)
 Original Playerbot addon used to control your playerbots, not actively maintained.
