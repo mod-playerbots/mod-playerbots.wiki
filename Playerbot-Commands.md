@@ -8,8 +8,8 @@ command | action
 ``.playerbots bot add [name1,name2,name3]`` | login altbots. Note that you are also able to login altbots from other accounts depending on your configurations.
 ``.playerbots bot addaccount [accountname]`` | login an entire account of altbots. Depending on your configurations you can login other accounts.
 ``.playerbots bot remove name1,name2,name3`` | logout altbots
-``.playerbots bot add *`` |  login all altbots
-``.playerbots bot remove *`` | logout all altbots
+``.playerbots bot add *`` |  login all altbots that are in your party/raid
+``.playerbots bot remove *`` | logout all altbots that are in your party/raid
 ``maintenance`` | enable altbot to learn all available spells and skills, supplement consumables, enchant gear, and repair. Can also be used on rndbots, but they automatically do this. Whisper for an individual bot or use /p or /r to simultaneously target multiple bots.
 ``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do their own gear initilization upon level up.
 ``talents`` | check current spec of bot
