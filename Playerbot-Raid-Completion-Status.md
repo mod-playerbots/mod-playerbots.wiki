@@ -18,10 +18,10 @@ Raid | Completion Status | Notes
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Karazhan`` | Partially completable | No strategies implemented, but bosses are doable with little to significant planning depending on the boss. Chess event not coded but is possible to solo. Netherspite not possible to solo with bots.
-``Magtheridon`` | Completable | No strategies implemented, but they are not needed. Boss is defeatable with moderate knowledge and planning.
+``Karazhan`` | Completable | Raid strategies have been implemented for the majority of bosses. Note: Nightbane is extremely buggy (due to core issues and playerbot reactions; it is doable but very difficult)
+``Magtheridon`` | Unknown | Unknown
 ``Gruul’s Lair`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
-``Serpentshrine Cavern`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
+``Serpentshrine Cavern`` | Partially completable | No strategies implemented yet, but most bosses are defeatable with moderate knowledge and planning except for Lady Vashj who will require strats.
 ``Hyjal Summit`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
 ``Tempest Keep`` | Partially completable| Every boss is completable without strategy except Kael'thas.
 ``Black Temple`` | Partially completable | Every boss is completable without strategy except Council and Illidan. Council is hard and requires proper RTI marks. Illidan looks unkillable without strategy.
