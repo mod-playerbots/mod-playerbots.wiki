@@ -19,7 +19,7 @@ Raid | Completion Status | Notes
 Raid | Completion Status | Notes
 :---|:---|:---
 ``Karazhan`` | Completable | Raid strategies have been implemented for the majority of bosses. Note: Nightbane is extremely buggy (due to core issues and playerbot reactions; it is doable but very difficult)
-``Magtheridon`` | Completable | Raid strategies have been implemented for Magtheridon.
+``Magtheridon's Lair`` | Completable | Raid strategies have been implemented for Magtheridon.
 ``Gruul’s Lair`` | Completable | Raid strategies have been implemented for both bosses.
 ``Serpentshrine Cavern`` | Partially completable | No strategies implemented yet, but some bosses are defeatable with moderate knowledge and planning except for Lady Vashj who will require strats.
 ``Tempest Keep`` | Not completable| It is not possible to pass A'lar until strategies are implemented.
@@ -41,3 +41,13 @@ Raid | Completion Status | Notes
 ``Onyxia’s Lair`` | Completable | Raid strategy implemented for: Onyxia.
 ``Icecrown Citadel`` | Completable | All necessary raid bosses have implemented raid strategies. Heroic mode is still WIP.
 ``Ruby Sanctum`` | Unknown | Unknown
+
+## Special Thanks
+Special thanks to all of the contributors who designed these raid strategies:
+
+Bobblybook: Obsidian Sanctum, Eye of Eternity
+Crow: Karazhan, Gruul's Lair, Magtheridon's Lair
+Gromleq: Vault of Archavon, Ulduar
+Liyunfan: Naxxramas
+Noscopez: Icecrown Citadel
+Revision: Karazhan
