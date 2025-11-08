@@ -19,11 +19,11 @@ Raid | Completion Status | Notes
 Raid | Completion Status | Notes
 :---|:---|:---
 ``Karazhan`` | Completable | Raid strategies have been implemented for the majority of bosses. Note: Nightbane is extremely buggy (due to core issues and playerbot reactions; it is doable but very difficult)
-``Magtheridon`` | Unknown | Unknown
-``Gruul’s Lair`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
-``Serpentshrine Cavern`` | Partially completable | No strategies implemented yet, but most bosses are defeatable with moderate knowledge and planning except for Lady Vashj who will require strats.
-``Hyjal Summit`` | Completable | No strategies implemented, but they are not needed. Every boss is defeatable with moderate knowledge and planning.
-``Tempest Keep`` | Partially completable| Every boss is completable without strategy except Kael'thas.
+``Magtheridon`` | Completable | Raid strategies have been implemented for Magtheridon.
+``Gruul’s Lair`` | Completable | Raid strategies have been implemented for both bosses.
+``Serpentshrine Cavern`` | Partially completable | No strategies implemented yet, but some bosses are defeatable with moderate knowledge and planning except for Lady Vashj who will require strats.
+``Tempest Keep`` | Not completable| It is not possible to pass A'lar until strategies are implemented.
+``Hyjal Summit`` | Partially completable | No strategies implemented, but ever boss until Archimonde is defeatable with moderate knowledge and planning.
 ``Black Temple`` | Partially completable | Every boss is completable without strategy except Council and Illidan. Council is hard and requires proper RTI marks. Illidan looks unkillable without strategy.
 ``Zul’Aman`` | Unknown | Unknown
 ``Sunwell Plateau`` | Unknown | Unknown
