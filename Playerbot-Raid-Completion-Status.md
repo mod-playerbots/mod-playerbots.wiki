@@ -45,9 +45,9 @@ Raid | Completion Status | Notes
 ## Special Thanks
 Special thanks to all of the contributors who designed these raid strategies:
 
-Bobblybook: Obsidian Sanctum, Eye of Eternity
-Crow: Karazhan, Gruul's Lair, Magtheridon's Lair
-Gromleq: Vault of Archavon, Ulduar
-Liyunfan: Naxxramas
-Noscopez: Icecrown Citadel
-Revision: Karazhan
+Bobblybook: Obsidian Sanctum, Eye of Eternity  
+Crow: Karazhan, Gruul's Lair, Magtheridon's Lair  
+Gromleq: Vault of Archavon, Ulduar  
+Liyunfan: Naxxramas  
+Noscopez: Icecrown Citadel  
+Revision: Karazhan  
