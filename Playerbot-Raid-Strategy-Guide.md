@@ -163,12 +163,14 @@ Melee DPS will prioritize targets in the following order: Blindeye, Olm, Kiggler
 Pull the boss head-on and send your traditional tanks in to start the encounter.
 All tanks (except the Moonkin tank) have designated spots in the room—be careful not to stand too close to Krosh.
 If playing with IP nerfs, the fight will likely be difficult without a Mage tank with sufficient HP not to get one-shot by Krosh. At pre-raid gear levels, achieving enough HP will likely require some intentional stacking of stamina gear and/or enchants.
-Gruul the Dragonkiller
-Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-Coded Strategies: Two tanks are needed, a main tank and an offtank to absorb Hurtful Strike.
+
+**Gruul the Dragonkiller**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Two tanks are needed, a main tank and an offtank to absorb Hurtful Strike.
 The main tank will attempt to keep Gruul in the center of the room, and ranged bots will spread in a circle around the center point.
 Bots will attempt to spread out as much as possible after Ground Slam is used in advance of Shatter. 
-Tips & Tricks: In appropriate gear levels, the bots are likely to start dying to Shatter before 10 stacks of Growth, as they do not spread as well as coordinated players. This should be plenty of time to kill Gruul with IP nerfs and pre-raid gear (not even pre-raid BiS needed), but if you are struggling to get the kill before then, you may need to farm more gear or better optimize the composition of your raid.
+* Tips & Tricks: In appropriate gear levels, the bots are likely to start dying to Shatter before 10 stacks of Growth, as they do not spread as well as coordinated players. This should be plenty of time to kill Gruul with IP nerfs and pre-raid gear (not even pre-raid BiS needed), but if you are struggling to get the kill before then, you may need to farm more gear or better optimize the composition of your raid.
 
 
 ## Wrath of the Lich King
