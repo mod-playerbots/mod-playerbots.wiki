@@ -149,6 +149,27 @@ Green (Healer) Beam: This works the same way as the Blue Beam, except that eligi
 Non-Blockers: They will stay at least 5 yards away from each beam until called to be an assigned blocker. They will also avoid Void Zones.
 * Tips & Tricks: For the Banish Phase, the only strategy implemented is for bots to avoid residual Void Zones from the Portal Phase. It's up to you whether you want to run away or burn Netherspite. Currently the latter is recommended, as he can be cheesed during the Banish Phase because he fixates on a single player instead of turning and randomly blasting the raid like he is supposed to.
 
+### Gruul’s Lair
+*This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
+
+**High King Maulgar**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: The strategy is designed for a raid with three traditional tanks, a Mage tank with 9000+ buffed max HP, and a Moonkin Druid tank (special gearing not necessary).
+The main tank (determined by setting the client-side main tank flag) will tank Maulgar. The other two traditional tanks will tank Olm and Blindeye. The Mage tank (which the strategy selects as the Mage bot in the raid with the highest max HP) will tank Krosh by Spellstealing Krosh’s Spell Shield. The Moonkin tank (Moonkin bot in the raid with the highest max HP) will tank Kiggler, but it is not truly necessary, and the fight can be completed with no Moonkin Druid in the raid.
+Ranged DPS will prioritize targets in the following order: Blindeye, Olm, Krosh, Kiggler, Maulgar
+Melee DPS will prioritize targets in the following order: Blindeye, Olm, Kiggler, Maulgar
+* Tips & Tricks: 
+Pull the boss head-on and send your traditional tanks in to start the encounter.
+All tanks (except the Moonkin tank) have designated spots in the room—be careful not to stand too close to Krosh.
+If playing with IP nerfs, the fight will likely be difficult without a Mage tank with sufficient HP not to get one-shot by Krosh. At pre-raid gear levels, achieving enough HP will likely require some intentional stacking of stamina gear and/or enchants.
+Gruul the Dragonkiller
+Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+Coded Strategies: Two tanks are needed, a main tank and an offtank to absorb Hurtful Strike.
+The main tank will attempt to keep Gruul in the center of the room, and ranged bots will spread in a circle around the center point.
+Bots will attempt to spread out as much as possible after Ground Slam is used in advance of Shatter. 
+Tips & Tricks: In appropriate gear levels, the bots are likely to start dying to Shatter before 10 stacks of Growth, as they do not spread as well as coordinated players. This should be plenty of time to kill Gruul with IP nerfs and pre-raid gear (not even pre-raid BiS needed), but if you are struggling to get the kill before then, you may need to farm more gear or better optimize the composition of your raid.
+
 
 ## Wrath of the Lich King
 
