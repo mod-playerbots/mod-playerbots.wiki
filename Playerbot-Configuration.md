@@ -10,7 +10,6 @@ You should add/change the below config options, in your MySQL configuration wher
 
 # INNODB
 innodb_buffer_pool_size = 32G
-innodb_redo_log_capacity = 8G
 innodb_io_capacity = 500
 innodb_io_capacity_max = 2500
 innodb_use_fdatasync = ON
