@@ -18,7 +18,7 @@ Raid | Completion Status | Notes
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Karazhan`` | Completable | Raid strategies have been implemented for the majority of bosses. Note: Nightbane is extremely buggy (due to core issues and playerbot reactions; it is doable but very difficult)
+``Karazhan`` | Completable | Raid strategy implemented for all bosses except the Chess Event, which is soloable without any bot involvement.
 ``Magtheridon's Lair`` | Completable | Raid strategies have been implemented for Magtheridon.
 ``Gruul’s Lair`` | Completable | Raid strategies have been implemented for both bosses.
 ``Serpentshrine Cavern`` | Partially completable | No strategies implemented yet, but some bosses are defeatable with moderate knowledge and planning except for Lady Vashj who will require strats.
