@@ -9,62 +9,62 @@ This guide works alongside https://github.com/liyunfan1223/mod-playerbots/wiki/P
 
 **Lucifron**
 
-* Defeatable Solo with Bots: Yes, without coded strategies or manual control needed.
-* Coded Strategies: None
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Shadow resistance aura will be automatically applied.
 * Tips & Tricks: None
 
 **Magmadar**
 
-* Defeatable Solo with Bots: Yes, without coded strategies or manual control needed.
-* Coded Strategies: None
-* Tips & Tricks: None
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Fire resistance aura will be automatically applied.
+* Tips & Tricks: Use Bots to place fear ward on tank, and have shamans use tremor totems to help with fear; may be added as a strat in the future.
 
 **Gehennas**
 
-* Defeatable Solo with Bots: Yes, without coded strategies or manual control needed.
-* Coded Strategies: None
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Shadow resistance aura will be automatically applied.
 * Tips & Tricks: None
 
 **Garr**
 
-* Defeatable Solo with Bots: Yes, without coded strategies or manual control needed.
-* Coded Strategies: None
-* Tips & Tricks: None
-
-**Shazzrah**
-
-* Defeatable Solo with Bots: Yes, without coded strategies or manual control needed.
-* Coded Strategies: None
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Fire resistance aura will be automatically applied. Disabled aoe dps abilities via multiplier to help prevent multiple simultaneous explosions.
 * Tips & Tricks: None
 
 **Baron Geddon**
 
-* Defeatable Solo with Bots: Yes, with coded strategies and no manual control needed.
-* Coded Strategies: Yes, Bots have strategy to run away from raid if they get the Living Bomb and will run away from boss during Inferno.
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Fire resistance aura will be automatically applied. Bots will run away from the raid if they get Living Bomb and will run away from boss during Inferno.
+* Tips & Tricks: None
+
+**Shazzrah**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Ranged bots will position themselves at maximum distance in order to avoid the arcane explosion while still being able to dps and heal.
 * Tips & Tricks: None
 
 **Sulfuron Harbinger**
 
-* Defeatable Solo with Bots: Yes, with some degree of manual control needed.
-* Coded Strategies: None
-* Tips & Tricks: Use Skull icon to focus target down individual boss mobs.
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Fire resistance aura will be automatically applied.
+* Tips & Tricks: Use Skull icon to focus target down individual boss adds.
 
 **Golemagg the Incinerator**
 
-* Defeatable Solo with Bots: Yes, with some degree of manual control needed. 
-* Coded Strategies: None
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed. 
+* Coded Strategies: Fire resistance aura will be automatically applied. Disabled aoe dps via multiplier. Offtanks pull Core Ragers away from Golemagg to remove their buff.
 * Tips & Tricks: None
 
 **Majordomo Executus**
 
-* Defeatable Solo with Bots: Yes, with some degree of manual control needed. 
-* Coded Strategies: None
-* Tips & Tricks: Use Skull icon to focus target down individual boss mobs.
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Shadow resistance aura will be automatically applied.
+* Tips & Tricks: Use Skull icon to focus target down individual boss adds.
 
 **Ragnaros**
 
-* Defeatable Solo with Bots: Yes, without coded strategies or manual control needed.
-* Coded Strategies: None
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: Fire resistance aura will be automatically applied.
 * Tips & Tricks: None
 
 ### Blackwing Lair
