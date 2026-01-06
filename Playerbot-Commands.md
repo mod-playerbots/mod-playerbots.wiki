@@ -298,6 +298,12 @@ command | action
 ``.playerbots account linkedAccounts`` | Shows a list of accounts, which are currently linked with this account
 ``.playerbots account unlink ACCOUNTNAME`` | Remove a linked account (this will remove the link for both sides, ensuring that access to the characters can be canceled from both sides anytime)
 
+## Professions
+
+strategy | description
+:---|:---
+``master fishing`` | The strategy is automatically added when ``EnableFishingWithMaster`` is enabled in the config. Strategy can be added manually. Strategy is automatically removed if further than ``EndFishingWithMaster`` from water. Strategy also overrides the follow distance to `FishingDistanceFromMaster`.
+
 ## Miscellaneous Commands
 
 command | action
