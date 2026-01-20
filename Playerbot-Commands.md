@@ -203,16 +203,16 @@ Note: These raid strategies are now automatically applied upon entering the inst
 
 strategy | description
 :---|:---
-mc | enable Molten Core strats (Note: Baron Geddon only, rest are beatable without strats)
+moltencore | enable Molten Core strats 
 bwl | enable Blackwing Lair strats (Note: grants Onyxia Scale Cloak buff to all bots, bots automatic disabling of suppression devices, and bots automatically clear Brood Affliction: Bronze on Chromaggus)
 aq20 | enable Ruins of Ahn'Qiraj strats (Note: Ossirian only, rest are beatable without strats)
 voa | enable Vault of Archavon strats (Note: up to Emalon)
-naxx | enable Naxxramas strats (Note: only certain bosses, rest are beatable without strats)
+naxx | enable Naxxramas strats 
 wotlk-os | enable Obsidian Sanctum strats (Note: strat is only functional up to OS+2, need to kill Vesperon first)
 wotlk-eoe | enable Eye of Eternity strats
-uld | enable Ulduar strats (Note: Strats implemented up to Hodir and Freya, WIP on future bosses)
+uld | enable Ulduar strats (Note: all bosses except for Algalon are doable)
 onyxia | enable Onyxia's Lair strats
-icc | enable Icecrown Citadel strats (Note: all normal mode currently doable, HC is WIP)
+icc | enable Icecrown Citadel strats 
 
 ## Loot
 
