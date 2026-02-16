@@ -206,11 +206,15 @@ strategy | description
 moltencore | enable Molten Core strats 
 bwl | enable Blackwing Lair strats (Note: grants Onyxia Scale Cloak buff to all bots, bots automatic disabling of suppression devices, and bots automatically clear Brood Affliction: Bronze on Chromaggus)
 aq20 | enable Ruins of Ahn'Qiraj strats (Note: Ossirian only, rest are beatable without strats)
+karazhan | enable Karazhan strats 
+gruulslair | enable Gruul's Lair strats 
+magtheridon | enable Magtheridon's Lair strats 
+ssc | enable ssc strats 
 voa | enable Vault of Archavon strats (Note: up to Emalon)
 naxx | enable Naxxramas strats 
 wotlk-os | enable Obsidian Sanctum strats (Note: strat is only functional up to OS+2, need to kill Vesperon first)
 wotlk-eoe | enable Eye of Eternity strats
-uld | enable Ulduar strats (Note: all bosses except for Algalon are doable)
+ulduar | enable Ulduar strats (Note: all bosses except for Algalon are doable)
 onyxia | enable Onyxia's Lair strats
 icc | enable Icecrown Citadel strats 
 
