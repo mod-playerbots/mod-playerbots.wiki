@@ -374,6 +374,7 @@ Bots will attempt to spread out as much as possible after Ground Slam is used in
 ## Wrath of the Lich King
 
 ### Naxxramas
+NOTE: STRATS ARE TEMPORARILY DISABLED
 
 **Anub'Rekhan**
 
