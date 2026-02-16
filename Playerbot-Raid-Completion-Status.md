@@ -21,7 +21,7 @@ Raid | Completion Status | Notes
 ``Karazhan`` | Completable | Raid strategy implemented for all bosses except the Chess Event, which is soloable without any bot involvement.
 ``Magtheridon's Lair`` | Completable | Raid strategies have been implemented for Magtheridon.
 ``Gruul’s Lair`` | Completable | Raid strategies have been implemented for both bosses.
-``Serpentshrine Cavern`` | Partially completable | Strategy is currently in PR, but some bosses are defeatable with moderate knowledge and planning except for Lady Vashj who will require strats.
+``Serpentshrine Cavern`` | Completable | Raid strategies have been implemented for all bosses
 ``Tempest Keep`` | Not completable| It is not possible to pass A'lar until strategies are implemented.
 ``Hyjal Summit`` | Completable | No strategies implemented, but every boss is defeatable with moderate knowledge and planning.
 ``Black Temple`` | Partially completable | Every boss is completable without strategy except Council and Illidan. Council is hard and requires proper RTI marks. Illidan looks unkillable without strategy.
@@ -46,7 +46,7 @@ Raid | Completion Status | Notes
 Special thanks to all of the contributors who designed these raid strategies:
 
 Bobblybook: Obsidian Sanctum, Eye of Eternity  
-Crow: Karazhan, Gruul's Lair, Magtheridon's Lair  
+Crow: Karazhan, Gruul's Lair, Magtheridon's Lair, Serpentshrine Cavern  
 Gromleq: Vault of Archavon, Ulduar  
 Liyunfan: Naxxramas  
 Noscopez: Icecrown Citadel  
