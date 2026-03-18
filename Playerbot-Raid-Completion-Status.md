@@ -32,7 +32,7 @@ Raid | Completion Status | Notes
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Naxxramas`` | Completable | NOTE: NAXX STRATS ARE TEMPORARILY INACTIVE. Raid strategy implemented for most bosses. Otherwise every boss is defeatable. Not applicable for 40 man.
+``Naxxramas`` | Completable | NOTE: Raid strategy implemented for most bosses. Otherwise every boss is defeatable except Heigan. Not applicable for 40 man.
 ``Vault of Archavon`` | WIP | Raid strategy implemented for: Emalon.
 ``Obsidian Sanctum`` | Completable | Raid strategy implemented for: Sartharion up to two drakes. Must kill Vesperon first. 
 ``Eye of Eternity`` | Completable | Raid strategy implemented for: Malygos. 
