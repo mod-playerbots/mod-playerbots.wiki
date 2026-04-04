@@ -128,6 +128,7 @@ strategy | description
 ``healer dps`` | healers cast damage spells if they have enough mana
 ``tank face`` | ensure the current target does not face ranged players in the group (to counter breath and cleave-like spells)
 ``behind`` | move to the target's back (rear flank) when they are not positioned behind the target
+``wait for attack`` | bots will wait setted time before they start attack/heal in combat. Time is set via command `wait for attack time 5` where 5 is time which they wait in seconds
 
 Druid
 strategy | description
