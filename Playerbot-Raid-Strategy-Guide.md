@@ -448,6 +448,79 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
   * The best tank combination is Paladin or Warrior main tank (so they can equip the Shield to absorb Pyroblast if needed) and Druid first assist tank (so it can equip the Staff to protect itself and the main tank in phase 3).
   * It is helpful for Shamans to have co +tremor enabled for at least phase 1 and 3 because Sanguinar fears.
 
+### Zul'Aman
+*This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
+
+**Trash Mobs**
+
+* Aman’ishi Medicine Man: Bots will mark and destroy (1) Protective Wards and then (2) Healing Wards.
+
+**Akil'zon**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks position the boss in the middle of the platform.
+  * Ranged spread 13 yards from raid members to avoid chaining Static Disruption.
+  * About 5 seconds before Electrical Storm is cast, the entire raid will collapse onto the main tank and wait for the storm to dissipate before spreading back out.
+* Tips & Tricks: 
+  * If you are attempting a timed run for the bear mount from mod-individual-progression, Akil’zon should be killed first.
+
+**Nalorakk**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks position the boss toward the back of the platform (down the stairs from Nalorakk’s starting position).
+  * The main tank will tank the boss in troll form, and the first assist tank will tank the boss in bear form.
+  * Ranged spread 11 yards from raid members to avoid multiple bots getting caught in Surge.
+* Tips & Tricks: 
+  * None.
+
+**Jan’alai**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed, though some manual marking and targeting of adds can be very helpful.
+* Coded Strategies: 
+  * Tanks position the boss in the middle of the platform.
+  * Ranged spread in a circle around the boss, 15 yards away, to avoid clumping for the Flame Breath cone.
+  * When Fire Bombs appear, bots will find a safe spot to wait out the explosion.
+  * When Hatchers spawn, bots will mark one with Skull and kill it. They will mark the other with Moon and ignore it (and also will not cc it). See Tips & Tricks below for more information regarding this strategy.
+  * Bots will save Bloodlust/Heroism until eggs hatch.
+* Tips & Tricks: 
+  * The Skull/Moon marking is to allow one Hatcher to hatch all of the eggs on one side. All unhatched eggs immediately hatch when the boss reaches 35% HP, which will overwhelm the raid, so it is necessary to allow some to hatch earlier.
+  * After one side is hatched, the Moon-marked Hatcher will run to the other side. At that point, you can just let them hatch the other side as well, or you can override the Moon mark and kill the Hatcher if you are not ready for more eggs to hatch.
+  * The fight can get very hectic if eggs hatch during a Fire Bomb sequence. The assist tank is the most important role for this fight, so if you are tanking, you may wish to let the bot tank handle main tanking duties.
+
+**Halazzi**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks position the boss toward the back of the room.
+  * The first assist tank will pick up the Lynx whenever it spawns.
+  * Bots will focus DPS on Corrupted Lightning Totems and then the boss (they will ignore the Lynx).
+* Tips & Tricks: 
+  * If you are tanking, make sure to move with the bot tank—stacking splits the damage of Saber Lash, which hits extremely hard (47,500 base).
+
+**Hex Lord Malacrass**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Malacrass comes with 4 adds from a list of 10 possible adds; bots have a fixed priority list for adds based on the recommended kill order and will mark the current target with Skull.
+  * If the boss siphons a Warrior soul and channels Whirlwind, bots (other than the tank) will run out.
+  * If the boss siphons a Warrior soul and puts up Spell Reflection, casters will stop attacking.
+  * If the boss siphons a Hunter soul and lays a Freezing Trap, bots will move away.
+  * If the boss siphons a Warlock soul and casts Unstable Affliction, bots will not dispel it.
+* Tips & Tricks: 
+  * Make sure to buff the party with Shadow Protection/Prayer of Shadow Protection or have Shadow Resistance Aura active.
+
+**Zul’jin**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks position the boss in the middle of the platform, except for during Phase 3 (Eagle) when the boss is rooted and Phase 5 (Dragonhawk) when it is best for tanks to have flexibility to move/turn the boss.
+  * Bots will avoid Whirlwind in Phase 1 (Troll) and Cyclones in Phase 3.
+  * Bloodlust/Heroism will be saved until Phase 3.
+  * Ranged spread 6 yards from raid members in Phase 5 to avoid clumping due to the Flame Breath cone.
+* Tips & Tricks: 
+  * None.
 
 ## Wrath of the Lich King
 
