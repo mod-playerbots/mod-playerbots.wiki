@@ -25,7 +25,7 @@ Raid | Completion Status | Notes
 ``Tempest Keep`` | Completable| Raid strategies have been implemented for all bosses.
 ``Hyjal Summit`` | Completable | No strategies implemented, but every boss is defeatable with moderate knowledge and planning.
 ``Black Temple`` | Partially completable | Every boss is completable without strategy except Council and Illidan. Council is hard and requires proper RTI marks. Illidan looks unkillable without strategy.
-``Zul’Aman`` | Unknown | Unknown
+``Zul’Aman`` | Completable | Raid strategy implemented for all bosses.
 ``Sunwell Plateau`` | Unknown | Unknown
 
 ## Wrath of the Lich King
@@ -46,7 +46,7 @@ Raid | Completion Status | Notes
 Special thanks to all of the contributors who designed these raid strategies:
 
 Bobblybook: Obsidian Sanctum, Eye of Eternity  
-Crow: Karazhan, Gruul's Lair, Magtheridon's Lair, Serpentshrine Cavern, Tempest Keep  
+Crow: Karazhan, Gruul's Lair, Magtheridon's Lair, Serpentshrine Cavern, Tempest Keep, Zul'Aman  
 Gromleq: Vault of Archavon, Ulduar  
 Liyunfan: Naxxramas  
 Noscopez: Icecrown Citadel  
