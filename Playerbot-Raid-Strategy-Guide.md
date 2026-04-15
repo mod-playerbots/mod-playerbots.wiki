@@ -525,7 +525,6 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 ## Wrath of the Lich King
 
 ### Naxxramas
-NOTE: STRATS ARE TEMPORARILY DISABLED
 
 **Anub'Rekhan**
 
