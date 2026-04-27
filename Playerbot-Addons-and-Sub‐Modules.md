@@ -1,6 +1,6 @@
 ## Addons
 
-[MultiBot](https://github.com/Wishmaster117/MultiBot) (Originally by Macx-Lio, maintained by Wishmaster)  
+[MultiBot](https://github.com/Wishmaster117/MultiBot-Chatless) (Originally by Macx-Lio, maintained by Wishmaster)  
 * Multifunctional tool designed to help control your playerbots.
 
 [Lichborne Tracker](https://github.com/Lichborne-AC/LichborneTracker) (by Jared)   
