@@ -129,6 +129,8 @@ strategy | description
 ``tank face`` | ensure the current target does not face ranged players in the group (to counter breath and cleave-like spells)
 ``behind`` | move to the target's back (rear flank) when they are not positioned behind the target
 ``wait for attack`` | bots will wait setted time before they start attack/heal in combat. Time is set via command `wait for attack time 5` where 5 is time which they wait in seconds
+``pull`` | tank bot will pull mob using range skill. Commands `pull my target` or `pull rti target`
+``pull back`` | together with pull strategy bot will pull mob using range skill and back to point here he started pull
 
 Druid
 strategy | description
