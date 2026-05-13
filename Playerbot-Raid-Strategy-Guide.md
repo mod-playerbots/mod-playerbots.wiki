@@ -116,7 +116,7 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 
 * Defeatable Solo with Bots: Yes, with some degree of manual control needed.
 * Coded Strategies: None
-* Tips & Tricks: In Phase 2, use RTSC to place main tank for Nefarian by the stairs facing away from the raid. Use commands for shamans to use tremor totem, and remove tank assist (co -tank assist) from main tank to avoid him moving Nefarian around when the skeleton adds spawn in Phase 3.
+* Tips & Tricks: In Phase 2, use RTSC to place main tank for Nefarian by the stairs facing away from the raid. Use the "co +tremor" strategy for shamans to use tremor totem, and remove tank assist ("co -tank assist") from main tank to avoid him moving Nefarian around when the skeleton adds spawn in Phase 3.
 
 ## Burning Crusade
 
