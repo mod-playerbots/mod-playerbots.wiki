@@ -107,6 +107,13 @@ co ?
 nc ?
 ```
 
+You can reset specific strategy type:
+
+```
+co !
+nc !
+```
+
 ### Combat Strategies
 
 General
