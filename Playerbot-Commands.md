@@ -87,6 +87,13 @@ command | action
 ``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon)
 ``attack rti target`` | commands bots to attack their rti target
 ``rti cc <icon>`` | sets a specific icon as the cc target (the default is moon) 
+`focus heal +[PlayerName]` | add a party/raid member to the bot's focus heal target list. While focus heal targets are set, healer bots and bots using `offheal` will prioritize healing only the listed players.
+`focus heal -[PlayerName]` | remove a player from the focus heal target list
+`focus heal +[Player1],+[Player2],-[Player3]` | add or remove multiple players in one command. Names must be members of the bot's current group or raid.
+`focus heal ?` | show the bot's current focus heal target list
+`focus heal clear` | clear all focus heal targets
+`focus heal none` | clear all focus heal targets
+`focus heal unset` | clear all focus heal targets
 
 Video guide:
 https://www.youtube.com/watch?v=Pwt7schIC08
