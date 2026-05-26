@@ -24,7 +24,7 @@ Raid | Completion Status | Notes
 ``Serpentshrine Cavern`` | Completable | Raid strategies have been implemented for all bosses.
 ``Tempest Keep`` | Completable| Raid strategies have been implemented for all bosses.
 ``Hyjal Summit`` | Completable | Raid strategies have been implemented for all bosses.
-``Black Temple`` | Partially completable | Every boss is completable without strategy except Council and Illidan. Council is hard and requires proper RTI marks. Illidan looks unkillable without strategy.
+``Black Temple`` | Completable | Raid strategies have been implemented for all bosses.
 ``Zul’Aman`` | Completable | Raid strategies have been implemented for all bosses.
 ``Sunwell Plateau`` | Not Completable | Cannot pass first boss without strategies.
 
