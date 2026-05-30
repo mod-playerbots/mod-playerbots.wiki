@@ -153,6 +153,10 @@ Druid
 strategy | description
 :---|:---
 ``bear``, ``cat``, ``caster`` | dictates overall strategy for druids, note that these are already handled by their talent selection
+``feral charge`` | enables Feral Charge in the cat/bear rotation (feral only, enabled by default; disable with ``co -feral charge`` to keep the druid out of dangerous melee zones like Anub'arak's locust swarm or Iron Council's overload)
+``tranquility`` | enables Tranquility in the resto healing rotation (resto only, enabled by default; disable to suppress the cast on raid-wide damage or heavy-movement phases where it underperforms — in 25-man it only heals the druid's own party)
+``blanketing`` | resto druid pre-hots tanks, then melee, then ranged with Wild Growth and Rejuvenation regardless of current health to maximize Revitalize uptime (resto only, enabled by default)
+```
 
 Hunter
 strategy | description
