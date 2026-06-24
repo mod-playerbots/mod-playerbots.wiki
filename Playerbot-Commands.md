@@ -10,6 +10,7 @@ command | action
 ``.playerbots bot remove name1,name2,name3`` | logout altbots
 ``.playerbots bot add *`` |  login all altbots that are in your party/raid
 ``.playerbots bot remove *`` | logout all altbots that are in your party/raid
+``.playerbots bot refresh=raid *`` | unbind all saved instances from all altbots that are in your party/raid. WARNING: This function is not perfect yet. If you are already in a raid, after the command is executed, the AI ​​needs to go back online or exit the raid and re-enter.
 ``maintenance`` | enable altbot to learn all available spells and skills, supplement consumables, enchant gear, and repair. Can also be used on rndbots, but they automatically do this. Whisper for an individual bot or use /p or /r to simultaneously target multiple bots.
 ``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do their own gear initilization upon level up.
 ``talents`` | check current spec of bot
