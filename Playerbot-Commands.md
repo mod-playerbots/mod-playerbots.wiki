@@ -180,10 +180,15 @@ strategy | description
 ``meta melee`` | default strategy for demonology warlocks, makes warlock go melee while using metamorphosis and immolation aura (demonology warlock only)
 
 ### Non-Combat Strategies
+Note: Altbots do not autonomously grind and quest like Rndbots do. However, you can currently somewhat achieve this by inviting your Altbots into party/raid (or whispering outside of party if only 1 Altbot) and using the command below and then you can disband the party/raid.
+"/p nc +new rpg,+grind,-follow"
 
 General
 strategy | description
 :---|:---
+``new rpg`` | bot will follow the new rpg strategy which includes questing and works in conjunction with the grind strategy
+``grind`` | bot will seek nearby level appropriate targets to grind
+``follow`` | bot will follow master
 ``food`` | initiate or stop eating/drinking
 ``pvp`` |  turn on or off pvp mode
 ``loot`` |  enable looting everything by bots. Note: adding or removing that strategy for randombots requires GM level
