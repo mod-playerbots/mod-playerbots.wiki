@@ -7,8 +7,8 @@ This page maintains a brief overview of raids that are currently possible to com
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Molten Core`` | Completable | Raid strategy implemented for all bosses. 
-``Blackwing Lair`` | Completable | Raid strategy implemented for: added automatic Onyxia Scale Cloak buff to playerbots, bots automatically disable suppression devices, and bots automatically clear Brood Affliction: Bronze on Chromaggus. Otherwise every boss is defeatable with moderate knowledge and planning. 
+``Molten Core`` | Completable | Raid strategies have been implemented for all bosses. 
+``Blackwing Lair`` | Completable | Raid strategies implemented for: added automatic Onyxia Scale Cloak buff to playerbots, bots automatically disable suppression devices, and bots automatically clear Brood Affliction: Bronze on Chromaggus. Otherwise every boss is defeatable with moderate knowledge and planning. 
 ``Zul'Gurub`` | Completable | No raid strategies implemented. Every boss is defeatable with moderate knowledge and planning. 
 ``Ruins of Ahn'Qiraj`` | Completable | Raid strategy implemented for: Ossirian. Otherwise every boss is defeatable with some knowledge and planning. 
 ``Ahn'Qiraj`` | WIP | Needs strategies. No strategies implemented at this time. Every boss up to Twin Emperors and C’thun is completable
@@ -26,21 +26,21 @@ Raid | Completion Status | Notes
 ``Hyjal Summit`` | Completable | Raid strategies have been implemented for all bosses.
 ``Black Temple`` | Completable | Raid strategies have been implemented for all bosses.
 ``Zul’Aman`` | Completable | Raid strategies have been implemented for all bosses.
-``Sunwell Plateau`` | Not Completable | Cannot pass first boss without strategies.
+``Sunwell Plateau`` | WIP | Cannot pass first boss without strategies.
 
 ## Wrath of the Lich King
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Naxxramas`` | Completable | Raid strategy implemented for most bosses. Otherwise every boss is defeatable except Heigan. Not applicable for 40 man.
+``Naxxramas`` | Completable | Raid strategies implemented for most bosses. Otherwise every boss is defeatable except Heigan. Not applicable for 40 man.
 ``Vault of Archavon`` | WIP | Raid strategy implemented for: Emalon.
 ``Obsidian Sanctum`` | Completable | Raid strategy implemented for Sartharion up to two drakes. Must kill Vesperon first. 
 ``Eye of Eternity`` | Completable | Raid strategy implemented for Malygos. 
 ``Ulduar`` | WIP | Raid strategy implemented for all bosses except for Algalon. Please note that recent AC updates may have broken some strategies at this time as many boss scripts were changed and strategies have not been updated yet.
 ``Trial of the Crusader`` | WIP | Needs strategies.
 ``Onyxia’s Lair`` | Completable | Raid strategy implemented for Onyxia.
-``Icecrown Citadel`` | Completable | Raid strategy implemented for all bosses.
-``Ruby Sanctum`` | Unknown | Unknown
+``Icecrown Citadel`` | Completable | Raid strategies implemented for all bosses.
+``Ruby Sanctum`` | WIP | Needs strategies.
 
 ## Special Thanks
 Special thanks to all of the contributors who designed these raid strategies:
