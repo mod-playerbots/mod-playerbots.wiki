@@ -593,6 +593,133 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
   * Bots are coded to “remember” each Doomfire trail for its maximum duration. Sometimes, Doomfires will expire early (unclear why); bots will however continue to stay away from the Doomfire trail’s prior path until the expiration time is reached, even if no Doomfire in fact remains. This issue is unavoidable because there is no available method from Azerothcore that can be used for bots to actively observe the entire Doomfire trail.
   * The main hazard of the fight is getting feared into Doomfires. If you are having trouble, try bringing a Shaman in every group.\
 
+### Black Temple
+*This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
+Note: On almost all bosses, Misdirection is used to assist with the pull and phase transitions.
+
+**High Warlord Naj’entus**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * The active tank has a designated spot not too far away from the boss's spawn point.
+  * Ranged attempts to maintain at least 10 yards from the boss and 7 yards from other players to avoid chaining Needle Spines.
+  * When a bot is impaled, the nearest non-tank bot will remove the Impaling Spine.
+  * When Tidal Shield goes up, after a short delay, bots will throw any Impaling Spines in their inventory to break the shield.
+* Tips & Tricks: 
+  * Frost resistance from a Paladin aura or Shaman totem can be helpful for surviving Tidal Burst when the Tidal Shield breaks, as it can deal up to 8,500 damage on each player.
+
+**Supremus**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * During the tanking phase, ranged will attempt to maintain at least 8 yards from other players to mitigate the disruptive impact of the Molten Flame trails (which actually chase players).
+  * During the kite phase, the fixated bot kites Supremus by running straight away from it.
+  * Bots will avoid Volcanos during the kite phase.
+* Tips & Tricks: 
+  * Since bots are not able to take sophisticated paths when kiting, make sure to clear the entire courtyard before pulling the boss.
+
+**Shade of Akama**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Melee dps will move onto the platform with the Channelers at the beginning of the encounter and then will mark the Channelers with skull and prioritize them in turn.
+* Tips & Tricks: 
+  * This boss is very easy, but the trash packs in the room have a very high aggro radius. It is recommended to pull them out of the room to clear until your gear is good enough to essentially pull the whole room.
+
+**Reliquary of Souls**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies (Essence of Suffering):
+  * Tanks attempt to be the closest to the boss since it targets the closest player; meanwhile, ranged and melee dps try to maintain distance from the boss.
+  * Normal healing is disabled by multiplier since it does not work; instead, healers are directed to dps the boss. Priests are still allowed to use Power Word: Shield.
+* Coded Strategies (Essence of Desire):
+  * Mages are directed to Spellsteal the boss’s Rune Shield, but in practice this may not happen because another bot may dispel the buff first.
+  * If the tank is a Warrior, it will attempt to use Spell Reflection on Deaden, but in practice, it is very likely that Deaden will be interrupted first.
+* Coded Strategies (Essence of Anger): None
+* Tips & Tricks: 
+  * While it was common in retail for Reliquary to be the 6th boss attempted, it is highly recommended that Reliquary be killed before Teron Gorefiend because Reliquary has a tendency to pull through the floor on the way to Gorefiend.
+
+**Gurtogg Bloodboil**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks will attempt to tank the boss up against the statues behind where the boss spawns.
+  * Ranged bots split into 3 groups of 5 bots each. Every 10 seconds, a different group moves to be the farthest from the boss to take the next Bloodboil.
+  * When a player gets Fel Rage, bots will move 20 yards away from the targeted player.
+* Tips & Tricks: 
+  * None.
+
+**Teron Gorefiend**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks will position the boss near where he spawns.
+  * Ranged line up in an arc with their backs up against the balcony.
+  * Bots targeted with Shadow of Death will try to escape the spell during the cast if they have an ability that can do so (Vanish, Ice Block, Divine Shield, Feign Death).
+  * Bots with Shadow of Death will, when the aura is about to expire, run to the corner of the room left of the entrance to die.
+  * Bots killed by Shadow of Death will play the Vengeful Spirit game by using the Spirit's abilities to slow and kill the Shadowy Constructs; they should be able to get all the Constructs down before they reach the raid.
+  * Once a bot's Constructs are dead, it will go cast Spirit Strike on the boss and also help any subsequent bot kill Constructs.
+* Tips & Tricks: 
+  * None.
+
+**Mother Shahraz**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks will pull the boss to about under the statue to the left of her starting position (when facing her).
+  * Ranged will position under the statue to the right of her starting position; melee dps will also position there until tanks get the boss into position, after which melee dps will attack.
+  * Bots with Fatal Attraction will run away from each other to break their chains.
+* Tips & Tricks: 
+  * In original TBC, a considerable amount of shadow resistance was considered mandatory for this fight, but now, none at all is needed.
+  * The coded positioning is technically to stop fall damage from Sinister Beam by putting a vertical barrier in the way; this doesn't actually work in practice due to the collision being wonky on AC and bots not really obeying regular collision rules anyway. Plus, bots don't take fall damage so this part of the strategy is just to try to make things look more realistic.
+
+**Illidari Council**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * When the Mage tank grabs aggro on Zerevor, it will drag Zerevor over to near the ramp on the left side of the room (facing into the room from the entry). One healer will go over to be the designated healer for the Mage tank.
+  * Gathios will be kited by the main tank in a rectangle-ish pattern with four points. Whenever an AoE (Gathios's Consecration or Zerevor's Blizzard or Flamestrike) hits the main tank, it will pull Gathios to the next point. This will continue through the fight.
+  * Malande is a caster who does not properly chase, so she is just tanked by the first assist tank wherever she ends up, which in practice is near where she starts.
+  * The second assist tank picks up Darkshadow whenever he emerges from Vanish. Darkshadow is moved to Gathios to stack them up for cleave damage.
+  * DPS generally targets Darkshadow when he is up; otherwise they target Gathios. Exception: Warriors and Rogues will attack Malande when she doesn't have physical immunity, and Shamans will attack Malande when she doesn't have magic immunity. This is to ensure somebody is available to interrupt her Circle of Healing.
+* Tips & Tricks: 
+  * The Mage tank can have trouble picking up aggro. It can be helpful to have the remainder of the raid stay out of aggro range with nc +stay before the pull, and then to bring the Mage tank into spell range and command the Mage to start the pull with Arcane Blast or Pyroblast. 
+
+**Illidan Stormrage**
+
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed, but fire resistance gear for two tanks is nearly mandatory if playing at an appropriate gear level.
+* Coded Strategies (Phase 1 – Humanoid): 
+  * Major cooldowns, including Bloodlust/Heroism, are saved until Phase 3
+  * Bots briefly hold DPS at the start of the phase to give the main tank time to establish aggro.
+  * The main tank will step back to get out of Flame Crashes.
+  * If a bot gets Parasitic Shadowfiend, it will move away from nearby players, and ranged dps will prioritize Parasitic Shadowfiends, along with melee dps but only if Shadowfiends are nearby and low on HP.
+* Coded Strategies (Phase 2 – Flames of Azzinoth):
+  * The first and second assist tanks handle the Flames of Azzinoth. Before the Flames spawn, the assist tanks move to waiting positions by the glaives. While tanking the Flames, the assist tanks reposition to avoid Blaze patches (moving through set kite paths) and will also sidestep Eye Blast if it is about to pass through them.
+  * All other bots move to one of 3 spread positions on the grate, which are set up to be far enough apart not to chain Fireball and also are positioned in a way not to be in range of any (1) Blaze dropped on the standard tank kiting paths or (2) Demon Fire left from an Eye Blast.
+  * Melee will stay at the grate positions and will attack Flames only if they come into range.
+  * Pets are forced passive so they do not instantly pull aggro or die in the fire.
+  * Mages, Paladins, and Rogues will try to remove Dark Barrage with Ice Block, Divine Shield, or Cloak of Shadows.
+* Coded Strategies (Phase 3 – Humanoid):
+  * As Illidan prepares to land, bots other than the main tank will move away from the landing point. The main tank will follow you, and it is suggested that you bring the main tank to between Illidan’s landing spot and where the rest of the raid is waiting, which will allow bots to already be close to their assigned positions as soon as the phase starts.
+  * Ranged fan out behind Illidan.
+  * If a bot is infected with Parasitic Shadowfiend, it will run behind the ranged group and a designated Hunter will go there to drop a Frost Trap to slow the spawned Shadowfiends.
+  * Ranged dps will prioritize Shadowfiends over Illidan.
+  * The main tank will continue to move Illidan away from Flame Crashes in the same manner as Phase 1.
+* Coded Strategies (Phase 4 – Demon):
+  * The Warlock tank stays at range, uses Shadow Ward, and spams Searing Pain to hold Illidan.
+  * Ranged forms a wide circle around Illidan, leaving sufficient space around the Warlock tank to avoid taking damage from Shadow Blast.
+  * Ranged dps prioritizes Shadow Demons first, then Shadowfiends, then Illidan.
+  * Melee back away and wait at a farther distance than ranged, but they will move in to attack a Shadow Demon or low-health Shadowfiend.
+* Coded Strategies (Phase 5 – Humanoid & Maiev):
+  * This is mostly the same as Phase 3, except the main tank will move Illidan to Maeiv’s Shadow Trap if it is close enough to reasonably reach (if too far away, the trap will be ignored). Then, the closest bot to the trap will trigger it when Illidan is in range.
+* Tips & Tricks: 
+  * If you are playing with significant IP nerfs (probably <70% damage), you will not be able to burn Illidan fast enough to skip Phase 4. In that case, you will need a Warlock tank with significant shadow resistance. When starting out, consider wearing the Medallion of Karabor and the 5-piece crafted set from Ashtongue Deathsworn reputation.
+  * Try not to bring Illidan down to 30% health during Phase 4. The Maiev scene does not reset Illidan’s aggro table (unlike a normal phase transition), and therefore as soon as the scene ends and Phase 5 starts, Illidan will immediately kill your Warlock tank and then start taking out your ranged DPS one-by-one since your tanks likely had no aggro on him during Phase 4.
+* Cheats
+  * Bots will clear residual hazards between Phases (Flame Crashes, Blazes, Demon Fires). This is not gated behind the cheat config option; the strategy simply cannot work without this being done.
+  * Bots will autokill residual Shadowfiends in Phase 2. It is otherwise extremely difficult for bots to prevent Shadowfiends from spreading during Phase 2 while they are stacked. This is gated behind the cheat config (AiPlayerbot.BotCheats = “raid”).
+  * Shadow Demons will have their HP nerfed to 25% of max in Phase 4. It is otherwise extremely difficult for bots to kill Shadow Demons in time due to a lack of a coordinated preemptive AoE strategy. This is gated behind the cheat config.
+
 ## Wrath of the Lich King
 
 ### Naxxramas
