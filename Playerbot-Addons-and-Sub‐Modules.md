@@ -11,13 +11,10 @@
 * https://github.com/Zidras/DBM-Warmane
 
 ## Sub-Modules
-[Mod Playerbot Level Brackets](https://github.com/DustinHendrickson/mod-player-bot-level-brackets)  (by DustinHendrickson)  
-* Allows you to set the distribution of rndbots by level bracket.
-
 [Mod Ollama Chat](https://github.com/DustinHendrickson/mod-ollama-chat) (by DustinHendrickson)  
 * Playerbot-LLM chat integration (warning: very cpu/gpu intensive)
 
-[Mod Dungeon Clear](https://github.com/jrad7/mod-dungeon-clear) (by jrad7) **EXPERIMENTAL**
+[Mod Dungeon Clear](https://github.com/jrad7/mod-dungeon-clear) (by jrad7) **WORK IN PROGRESS**
 * Enables autonomous dungeon-clearing mode with a tank bot handling a run from beginning to end.
 
 [Mod Junk To Gold](https://github.com/noisiver/mod-junk-to-gold)  (by Revision)  
