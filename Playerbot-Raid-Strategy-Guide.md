@@ -760,6 +760,164 @@ To set proper faction which controls Wintergrasp use commands \
     * auto apply fire resistance aura
 * Tips & Tricks: For better ranged bot positioning use `/ra @ranged disperse set 6` to avoid [Flaming Cinder](https://wowgaming.altervista.org/aowow/?spell=66684).
 
+### Icecrown Citadel
+
+**General**
+
+* **Tips & Tricks**
+* ICC encounter strategies use raid target icons for assignments and priority targets.
+* Avoid changing raid target icons during scripted encounters.
+
+**Trash Mobs**
+
+**Rotting Frost Giant**
+
+* **Coded Strategies**
+* Bots remove their own Death Plague aura.
+* **Tips & Tricks**
+* Keep the raid clear of the giant while bots resolve the mechanic.
+
+**Stinky and Precious**
+
+* **Coded Strategies**
+* Tanks stop attacking at 8 stacks of Mortal Wound.
+* The other tank taunts to take over.
+* Tanks also taunt nearby loose enemies.
+* **Tips & Tricks**
+* Bring two tanks and allow the automatic swap to occur.
+
+**Sister Svalna**
+
+* **Coded Strategies**
+* Bots click the Spear of the Val'kyr when it appears.
+* A bot carrying the spear uses it on Sister Svalna to remove Aether Shield.
+* **Tips & Tricks**
+* Leave the spear accessible for bots to collect and use.
+
+**Lord Marrowgar**
+
+* **Coded Strategies**
+* Bots mark Bone Spikes and split DPS between them.
+* Melee avoid spikes in Coldflame.
+* Tanks maintain boss positioning.
+* **Tips & Tricks**
+* Do not overwrite Skull, Cross, or Star while spikes are active.
+
+**Lady Deathwhisper**
+
+* **Coded Strategies**
+* The assist tank collects adds.
+* Bots crowd-control adds, spread at range, and avoid Vengeful Shades.
+* Dominated group members are Cycloned.
+* **Tips & Tricks**
+* Let the assist tank establish add control.
+* Players must still handle their own encounter mechanics.
+
+**Gunship Battle**
+
+* **Coded Strategies**
+* DPS bots acquire rocket packs, use cannons, and jump to the enemy ship to kill the battle mage.
+* The main tank handles the enemy captain.
+* The assist tank holds adds on the friendly ship.
+* **Tips & Tricks**
+* Give bots time to acquire rocket packs before engaging.
+* Do not interfere with the main tank's travel between ships.
+
+**Deathbringer Saurfang**
+
+* **Coded Strategies**
+* Tanks swap for Rune of Blood.
+* Tanks collect loose Blood Beasts.
+* Ranged bots spread, evade Blood Beasts, and use available crowd control.
+* **Tips & Tricks**
+* Do not overwrite Skull while Blood Beasts are active.
+
+**Festergut**
+
+* **Coded Strategies**
+* Tanks swap at 6 stacks of Gastric Bloat.
+* Bots spread for Gas Spores and move to assigned spore positions.
+* Bots avoid heroic Malleable Goo.
+* **Tips & Tricks**
+* Allow bots to complete their spore movement before repositioning the raid.
+
+**Rotface**
+
+* **Coded Strategies**
+* The assist tank kites the Big Ooze.
+* Bots with Mutated Infection move Small Oozes for merging.
+* Bots spread in heroic mode and avoid Vile Gas, floods, and Unstable Ooze Explosion.
+* **Tips & Tricks**
+* Avoid manually repositioning the raid after the pull.
+
+**Professor Putricide**
+
+* **Coded Strategies**
+* Bots prioritize Volatile Oozes and Gas Clouds.
+* Bots stack on the Volatile Ooze target and kite Gaseous Bloat.
+* Bots avoid growing ooze puddles and Malleable Goo.
+* Tanks swap in phase three based on Mutated Plague stacks.
+* The assist tank becomes the Mutated Abomination when a puddle needs to be handled.
+* **Tips & Tricks**
+* Be ready to help with missed adds or movement in heroic mode.
+
+**Blood Prince Council**
+
+* **Coded Strategies**
+* The assist tank handles Keleseth and collects Dark Nuclei.
+* The main tank holds Valanar and Taldaram.
+* Bots mark the empowered prince with Skull.
+* Ranged DPS are assigned to Kinetic Bombs.
+* Bots spread for Shock Vortex and move away with Ball of Flame.
+* **Tips & Tricks**
+* Do not interfere with the assist tank while it is assigned to Keleseth.
+* Do not overwrite Skull while a prince is empowered.
+
+**Blood-Queen Lana'thel**
+
+* **Coded Strategies**
+* Bots spread for Swarming Shadows.
+* Bots collapse for Pact of the Darkfallen.
+* Bots execute bot-to-bot Vampiric Bites.
+* Bots use assigned spread positions during the air phase.
+* **Tips & Tricks**
+* Players must handle their own bite and shadow mechanics.
+* Do not force bots to stack during the air phase.
+
+**Valithria Dreamwalker**
+
+* **Coded Strategies**
+* Healer bots enter portals, collect Dream Clouds, and heal Valithria.
+* Tanks collect Abominations and Rot Worms.
+* Bots prioritize Blazing Skeletons, Suppressors, Archmages, Blistering Zombies, Abominations, then Rot Worms.
+* Melee bots avoid Blistering Zombies; ranged DPS handle them.
+* In 25-player mode, bots split into Skull and Cross groups.
+* **Tips & Tricks**
+* Do not change Skull or Cross while the encounter is active.
+
+**Sindragosa**
+
+* **Coded Strategies**
+* Bots mark tomb positions during air phase and phase three.
+* Bots hide behind tombs to reset Mystic Buffet in phase three.
+* Ranged DPS kill the assigned tomb when required.
+* Bots move out for Blistering Cold and limit casts for Unchained Magic.
+* **Tips & Tricks**
+* Players with Frost Beacon should follow the bot-marked tomb locations.
+* Players must handle their own debuffs.
+
+**The Lich King**
+
+* **Coded Strategies**
+* Bots avoid Shadow Traps and Defile.
+* Bots with Necrotic Plague move to a Shambling Horror for dispel.
+* Bots manage adds during Remorseless Winter.
+* Bots handle Valkyrs, Ice Spheres, Raging Spirits, Vile Spirits, and Wicked Spirits.
+* **Tips & Tricks**
+* Players must immediately move their own Defile away from the raid.
+* If bots get stuck during transitions, use reset, follow, or summon commands.
+* Do not alter raid markers during the encounter.
+
 ### Ruby Sanctum
 
 **General**
