@@ -49,5 +49,5 @@ Bobblybook: Obsidian Sanctum, Eye of Eternity
 Crow: Karazhan, Gruul's Lair, Magtheridon's Lair, Serpentshrine Cavern, Tempest Keep, Zul'Aman, Mount Hyjal, Black Temple  
 Gromleq: Vault of Archavon, Ulduar  
 Liyunfan: Naxxramas  
-Noscopez: Icecrown Citadel  
+Noscopez: Icecrown Citadel, Ruby Sanctum
 Revision: Karazhan  
