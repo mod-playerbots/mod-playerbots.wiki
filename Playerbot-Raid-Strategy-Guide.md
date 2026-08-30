@@ -759,3 +759,59 @@ To set proper faction which controls Wintergrasp use commands \
 * Coded Strategies: 
     * auto apply fire resistance aura
 * Tips & Tricks: For better ranged bot positioning use `/ra @ranged disperse set 6` to avoid [Flaming Cinder](https://wowgaming.altervista.org/aowow/?spell=66684).
+
+### Ruby Sanctum
+
+**General**
+
+- Defeatable Solo with Bots: Yes, with proper raid composition, gear, and player awareness of encounter mechanics.
+- Recommended composition:
+  - 10-player: 2 tanks, 2 healers, 3 melee DPS, 3 ranged DPS.
+  - 25-player: 2 tanks, 6 healers, 8 melee DPS, 9 ranged DPS.
+- Both tanks must be bots and must be assigned as the raid's main tank and assist tank. Halion's realm mechanics depend on bot tanks handling both versions of the boss.
+- Ruby Sanctum is post-ICC content. Appropriate endgame gear is required, especially on Heroic difficulty.
+
+**Trash Mobs**
+
+- Coded Strategies: Tanks split and control dangerous trash; bots prioritize Charscale Commanders, then Charscale Invokers and Flamecallers.
+- Tips & Tricks: Let tanks establish control before using large AoE damage.
+
+**Baltharus the Warborn**
+
+- Coded Strategies:
+  - The main tank holds Baltharus while the assist tank picks up his clones.
+  - Bots avoid the frontal area of Baltharus and his clones.
+  - Healers use a fixed safe position.
+  - Bots with Enervating Brand move away from the raid.
+- Tips & Tricks: If the player receives Enervating Brand, immediately move away from other players until it is safe. Do not stand in front of Baltharus or his clones.
+
+**Saviana Ragefire**
+
+- Coded Strategies:
+  - The main tank holds Saviana in a fixed position.
+  - Bots avoid her frontal attacks while she is on the ground.
+  - Bots with Flame Beacon spread into separate positions.
+  - During Saviana's air phase, melee DPS and healers spread to reduce Conflagration damage.
+- Tips & Tricks: If the player receives Flame Beacon, move away from the raid. Stay away from bots with the debuff and avoid standing in front of Saviana.
+
+**General Zarithrian**
+
+- Coded Strategies:
+  - The main and assist tanks swap Zarithrian when Cleave Armor reaches five stacks.
+  - The tank not holding Zarithrian gathers the Onyx Flamecaller adds.
+  - DPS bots mark and prioritize Onyx Flamecallers with the skull icon.
+- Tips & Tricks: Kill Flamecallers promptly. Do not interfere with the tanks' swap or pull adds away from the off-tank.
+
+**Halion**
+
+- Coded Strategies:
+  - Phase 1: the main tank holds physical Halion while bots stack at designated Meteor Strike positions. Bots with Fiery Combustion run out of the raid before being cleared.
+  - Phase 2: the assist tank enters the Twilight Realm first and tanks Twilight Halion. The main tank remains in the physical realm. Bots avoid Twilight Cutters and move out with Soul Consumption.
+  - Phase 3: the raid splits between realms. The main tank and ranged DPS remain in the physical realm; the assist tank and melee DPS move to the Twilight Realm. Healers are split between both realms. Bots reduce damage in the realm that is ahead to keep Halion's health synchronized.
+  - Bots do not heal or buff players in the other realm.
+- Tips & Tricks:
+  - The player must handle their own mechanics. A player who remains in the raid with Fiery Combustion or Soul Consumption can wipe the group.
+  - With Fiery Combustion, run well away from the physical-realm raid before being dispelled.
+  - With Soul Consumption, run to the outer edge of the Twilight Realm before being dispelled, avoiding Twilight Cutters and existing void zones.
+  - During Phase 3, choose the appropriate realm for your role and help maintain balanced damage. If one realm pushes Halion too far ahead, he gains Corporeality and heals.
+  - Move out of Twilight Cutter beams yourself; do not rely on bots to make room for you.
