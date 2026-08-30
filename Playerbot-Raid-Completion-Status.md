@@ -40,7 +40,7 @@ Raid | Completion Status | Notes
 ``Trial of the Crusader`` | WIP | Needs strategies.
 ``Onyxia’s Lair`` | Completable | Raid strategy implemented for Onyxia.
 ``Icecrown Citadel`` | Completable | Raid strategies implemented for all bosses.
-``Ruby Sanctum`` | WIP | Needs strategies.
+``Ruby Sanctum`` | Completable | Raid strategies implemented for all bosses.
 
 ## Special Thanks
 Special thanks to all of the contributors who designed these raid strategies:
