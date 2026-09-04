@@ -37,7 +37,8 @@ command | action
 ``release`` | release spirit when dead
 ``revive`` | revive when near a spirit healer
 ``leave`` | leave party
-``attack`` | attack selected target
+``attack`` | attack selected target; no action override and no error message if it fails
+``do attack my target`` | overrides current actions and attack selected target, will tell you if it fails
 ``follow`` | run toward player (/w for individual or /p or /r for party/raid)
 ``flee`` | run toward player ignoring everything else (/w for individual or /p or /r for party/raid)
 ``stay`` | stay in place
@@ -48,6 +49,8 @@ command | action
 ``give leader`` | if bot is party/raid leader it will pass it to their master
 ``lfg`` | Bot joins the requester's group/raid, filling an open tank/healer/dps slot.
 ``lfg x `` | Same as above but targets a specific group/raid size [5,10, 20, 25, 40].
+``help`` | the bot will tell you all available commands it will accept
+
 
 Furthermore, you can specify by group or type for some commands like "attack" and "follow", such as:
 - "@group1 follow"
@@ -88,7 +91,7 @@ command | action
 ``[name/group] rtsc toggle`` | toggles the ability to point and click with mouse button to save a location for specified bots to move to, can specify by group or class (ie "@druid rtsc toggle" or "@group1 rtsc toggle")
 ``rtsc go save`` | command bots to move back into saved rtsc position
 ``rti <icon>`` | sets the target icon for the bot to prioritize (icons: skull, cross, circle, star, square, triangle, diamond, and moon)
-``attack rti target`` | commands bots to attack their rti target
+``do attack rti target`` | overrides current actions and commands bots to attack their assigned rti target, will tell you if it fails
 ``rti cc <icon>`` | sets a specific icon as the cc target (the default is moon) 
 `focus heal +[PlayerName]` | add a party/raid member to the bot's focus heal target list. While focus heal targets are set, healer bots and bots using `offheal` will prioritize healing only the listed players.
 `focus heal -[PlayerName]` | remove a player from the focus heal target list
@@ -434,25 +437,6 @@ command | action
 ``rpg status do quest`` | switch to the do quest state, picking the first quest in the bot's log that has usable objective locations. Whispers back if it cannot find one
 ``rpg status do quest [id]`` | switch to the do quest state on a specific quest id (a plain number, not a link). The bot must already be on that quest and it must be incomplete or complete, otherwise it whispers back "Invalid quest"
 ``rpg do quest [id]`` | switch to the do quest state on any valid quest, given as an id or a quest link. Unlike ``rpg status do quest``, the bot does not have to already be on the quest, and this command is not restricted to the master or a GM
-
-## Overrides
-
-You can override everything and instruct the bot to do something specific:
-
-command | description
-:---|:---|
-``do attack`` | attack target
-``do attack my target`` | attack my target
-``do loot`` | loot target // note: currently non-functional
-``do add all loot`` | check every corpse and game object for loot // note: currently non-functional
-
-## Help
-
-The bot can tell you all available commands it will accept:
-
-```
-/w help
-```
 
 ## Reactions
 
