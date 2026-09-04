@@ -34,21 +34,21 @@ command | action
 command | action
 :---|:---
 ``summon`` | summon bot to you (see .conf for different options to configure this command)
-``release`` | release spirit when dead
-``revive`` | revive when near a spirit healer
-``leave`` | leave party
+``release`` | bot will release spirit when dead
+``revive`` | revive bot when near a spirit healer
+``leave`` | bot will leave party
 ``attack`` | attack selected target; no action override and no error message if it fails
 ``do attack my target`` | overrides current actions and attack selected target, will tell you if it fails
-``follow`` | run toward player (/w for individual or /p or /r for party/raid)
-``flee`` | run toward player ignoring everything else (/w for individual or /p or /r for party/raid)
-``stay`` | stay in place
-``runaway`` | kite mob // note: currently non-functional
-``grind`` | attack anything
+``follow`` | bot will run toward player (/w for individual or /p or /r for party/raid)
+``flee`` | bot will run toward player ignoring everything else (/w for individual or /p or /r for party/raid)
+``stay`` | bot will stay in place
+``runaway`` | bot will kite mob // note: currently non-functional
+``grind`` | bot will attack anything
 ``disperse set x`` | force bots to maintain a distance of x yards from each other
 ``disperse disable`` | resets disperse distance to default value
 ``give leader`` | if bot is party/raid leader it will pass it to their master
-``lfg`` | Bot joins the requester's group/raid, filling an open tank/healer/dps slot.
-``lfg x `` | Same as above but targets a specific group/raid size [5,10, 20, 25, 40].
+``lfg`` | bot joins the requester's group/raid, filling an open tank/healer/dps slot
+``lfg x `` | same as above but targets a specific group/raid size [5,10, 20, 25, 40]
 ``help`` | the bot will tell you all available commands it will accept
 
 
