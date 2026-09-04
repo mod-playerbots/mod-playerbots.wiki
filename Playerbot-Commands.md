@@ -12,7 +12,7 @@ command | action
 ``.playerbots bot remove *`` | logout all altbots that are in your party/raid
 ``.playerbots bot refresh=raid *`` | unbind all saved instances from all altbots that are in your party/raid. WARNING: This function is not perfect yet. If you are already in a raid, after the command is executed, the AI ​​needs to go back online or exit the raid and re-enter.
 ``maintenance`` | enable altbot to learn all available spells and skills, supplement consumables, enchant gear, and repair. Can also be used on rndbots, but they automatically do this. Whisper for an individual bot or use /p or /r to simultaneously target multiple bots.
-``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do their own gear initilization upon level up.
+``autogear [option]`` | automatically gear your altbot, Quality based on AutoGearQualityLimit and AutoGearScoreLimit. Options: a quality color/level (eg. green/uncommon, artifact, heirloom), ``match`` to match the master average item level, an item level such as ``autogear 200``, ``reset`` to strip all gear and regear from scratch (combinable, e.g. ``autogear reset green``), or ``bis``/``bis 245`` to pull from the playerbots_bis_gear table (requires ``AiPlayerbot.AutoGearBisCommand = 1`` and AutoGearQualityLimit = 4, falls back to plain autogear when no tier matches).
 ``talents`` | check current spec of bot
 ``talents spec list`` | check specs available for the class
 ``talents spec [spec name]`` | force bot to change their talents to the chosen spec, see the .conf for list of spec names or whisper your bot "talents spec list"
@@ -230,22 +230,62 @@ strategy | description
 
 Note: These raid strategies are now automatically applied upon entering the instance. You should receive a whisper from your bots confirming activation.
 
+Classic
+
 strategy | description
 :---|:---
 moltencore | enable Molten Core strats 
+onyxia | enable Onyxia's Lair strats
 bwl | enable Blackwing Lair strats (Note: grants Onyxia Scale Cloak buff to all bots, bots automatic disabling of suppression devices, and bots automatically clear Brood Affliction: Bronze on Chromaggus)
 aq20 | enable Ruins of Ahn'Qiraj strats (Note: Ossirian only, rest are beatable without strats)
+
+The Burning Crusade
+
+strategy | description
+:---|:---
 karazhan | enable Karazhan strats 
 gruulslair | enable Gruul's Lair strats 
 magtheridon | enable Magtheridon's Lair strats 
 ssc | enable ssc strats 
-voa | enable Vault of Archavon strats (Note: up to Emalon)
+tempestkeep | enable Tempest Keep: The Eye strats
+hyjal | enable The Battle for Mount Hyjal strats
+blacktemple | enable Black Temple strats
+zulaman | enable Zul'Aman strats
+tbc-mech | enable Tempest Keep: The Mechanar strats
+tbc-seth | enable Auchindoun: Sethekk Halls strats
+tbc-ac | enable Auchindoun: Auchenai Crypts strats
+
+Wrath of the Lich King raids
+
+strategy | description
+:---|:---
 naxx | enable Naxxramas strats 
 wotlk-os | enable Obsidian Sanctum strats (Note: strat is only functional up to OS+2, need to kill Vesperon first)
 wotlk-eoe | enable Eye of Eternity strats
 ulduar | enable Ulduar strats (Note: all bosses except for Algalon are doable)
-onyxia | enable Onyxia's Lair strats
+voa | enable Vault of Archavon strats (Note: up to Emalon)
 icc | enable Icecrown Citadel strats 
+rs | enable Ruby Sanctum strats
+
+Wrath of the Lich King dungeons
+
+strategy | description
+:---|:---
+wotlk-uk | enable Utgarde Keep strats
+wotlk-up | enable Utgarde Pinnacle strats
+wotlk-nex | enable The Nexus strats
+wotlk-occ | enable The Oculus strats
+wotlk-an | enable Azjol-Nerub strats
+wotlk-ok | enable Ahn'kahet: The Old Kingdom strats
+wotlk-dtk | enable Drak'Tharon Keep strats
+wotlk-cos | enable The Culling of Stratholme strats
+wotlk-gd | enable Gundrak strats
+wotlk-hos | enable Halls of Stone strats
+wotlk-hol | enable Halls of Lightning strats
+wotlk-vh | enable Violet Hold strats
+wotlk-toc | enable Trial of the Champion strats
+wotlk-fos | enable The Forge of Souls strats
+wotlk-pos | enable Pit of Saron strats
 
 ## Loot
 
@@ -292,6 +332,23 @@ command | action
 ``outfit <name> update`` | Overwrite outfit <name> with the bot's currently equipped items.
 ``outfit <name> reset`` | Clear all items from outfit <name>.
 
+
+### Item Keywords
+
+Anywhere a command takes ``[item]`` you can use a category keyword instead of an item link. These are handled by the shared item parser, so they work with ``gb``, ``bank``, ``s``, ``b``, ``e``, ``destroy``, ``mail`` and the loot list, not just one command.
+
+category | keywords
+:---|:---
+quality | ``poor``/``gray``/``grey``, ``normal``/``common``/``white``, ``uncommon``/``green``, ``rare``/``blue``, ``epic``/``violet``/``purple``, ``legendary``/``yellow``/``orange``, ``artifact``, ``heirloom``
+trade goods | ``cloth``, ``leather``, ``metal``/``stone``/``ore``, ``meat``, ``herb``, ``elemental``, ``enchanting``/``disenchants``
+consumables | ``potion``, ``elixir``, ``flask``, ``scroll``, ``food``, ``bandage``, ``enchant``
+projectiles | ``arrows``, ``bullets``
+equipment slots | ``head``, ``neck``, ``shoulder``, ``shirt``, ``chest``, ``waist``, ``legs``, ``feet``, ``wrist``, ``hands``, ``finger 1``, ``finger 2``, ``trinket 1``, ``trinket 2``, ``back``, ``main hand``, ``off hand``, ``ranged``, ``tabard``
+recipes | ``recipe`` matches only recipes the bot can actually use, ``recipe all`` matches every recipe in the bags for moving or trading them in bulk
+
+Examples: ``gb herb`` deposits all herbs into the guild bank, ``gb recipe all`` deposits every recipe, ``s gray`` sells all grey items.
+
+Note: gems and jewels are not keywords. Gems are their own item class rather than a trade goods subclass, so there is no trade goods match that would catch them.
 
 ## Quests
 
@@ -360,6 +417,23 @@ command | action
 ``.playerbots bot init=rare name1,name2,name3`` | respawn bot at your level with talents & rare gear (gearing currently bugged, recommend autogear instead)
 ``who`` | show bot race, spec, talents, class, level, average item level, current zone 
 ``who [profession name]`` | show bot profession skill level
+
+## RPG Commands
+
+command | action
+:---|:---
+``rpg status`` | report the bot's current rpg state
+``rpg status idle`` | put the bot into the idle state
+``rpg status rest`` | put the bot into the rest state
+``rpg status wander random`` | send the bot wandering to a random destination
+``rpg status wander npc`` | send the bot wandering toward nearby npcs
+``rpg status go grind`` | send the bot to a grind position. Whispers back if no grind position is available
+``rpg status go camp`` | send the bot to a camp position. Whispers back if no camp position is available
+``rpg status travel flight`` | send the bot to travel by flight path. Whispers back if no flight path is available
+``rpg status outdoor pvp`` | put the bot into the outdoor pvp state
+``rpg status do quest`` | switch to the do quest state, picking the first quest in the bot's log that has usable objective locations. Whispers back if it cannot find one
+``rpg status do quest [id]`` | switch to the do quest state on a specific quest id (a plain number, not a link). The bot must already be on that quest and it must be incomplete or complete, otherwise it whispers back "Invalid quest"
+``rpg do quest [id]`` | switch to the do quest state on any valid quest, given as an id or a quest link. Unlike ``rpg status do quest``, the bot does not have to already be on the quest, and this command is not restricted to the master or a GM
 
 ## Overrides
 
