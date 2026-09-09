@@ -129,24 +129,23 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 * Coded Strategies: 
   * The main tank will tank Midnight, and bots will focus DPS on Midnight.
   * When Attumen spawns, the assist tank will pick him up and move him away from the raid because he cleaves.
-  * When Midnight reaches 25% health and Attumen mounts Midnight, the main tank will pick up Attumen, and other bots will briefly pause DPS. All bots other than the tank will stack up behind Attumen, inside the minimum range of his Berserker Charge.
-* Tips & Tricks: Although not required, the easiest way to pull Midnight is to have bots stay out of line-of-sight behind the haycart and pull Midnight yourself (and then take bots off of stay once Midnight gets around the haycart).
+  * When Midnight reaches 25% health and Attumen mounts Midnight, starting phase 2, the main tank will pick up Attumen and drag him to the middle of the stable, and other bots will briefly pause DPS.
+  * In phase 2, all bots other than the tank will stack up behind Attumen, inside the minimum range of his Berserker Charge.
+* Tips & Tricks: Since bots are not aware of their surroundings, you may want to clear the trash past Midnight (by Koren) before pulling.
 
 **Moroes**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * The main tank will target Moroes for the duration of the encounter.
-  * Other bots will mark adds with the skull icon and prioritize accordingly based on the standard kill order (Millstipe first, Von’indi second, etc.), taking into account which four adds were randomly chosen.
-* Tips & Tricks: In practice, the adds will likely be grouped up, and bots will AoE them down (with classes without AoE capabilities targeting the add marked with a skull). If you want bots to only single-target prioritize adds, you will need to disable their standard AoE DPS strategies. However, it is likely (even when playing with IP nerfs) that AoEing down the adds will be fast and effective.
+  * Bots will mark adds with the skull icon and prioritize accordingly based on the standard kill order (Millstipe first, Von’indi second, etc.), taking into account which four adds were randomly chosen. But in practice, the adds will likely be grouped up, and bots will AoE them down.
 
 **Maiden of Virtue**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * The main tank will position Maiden in the middle of the room, and ranged bots will fan out around the center, between the pillars. 
+  * The main tank will position Maiden in the middle of the room, and ranged bots will fan out around the center, between the pillars.
   * When Maiden casts Repentance, the tank will move her to a healer to use the Holy Ground to break the healer’s stun.
-* Tips & Tricks: Each ranged bot has an assigned position between pillars—if you are also playing a ranged class, make sure to find an open spot so you do not chain Holy Wrath.  
+  * Shamans use Grounding Totem to absorb Holy Wrath.
 
 **Opera Event**
 
@@ -165,13 +164,11 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
   * Ranged bots will spread out, and all bots will mark and prioritize destroying Astral Flares. 
   * The assist tank will stay on Curator (instead of picking up Flares) to try to stay second on aggro to absorb Hateful Bolts.
   * Bots will save Bloodlust/Heroism until Curator uses Evocation and is vulnerable to double damage.
-* Tips & Tricks: Set bots to “co -boost” before the fight to prevent them from using other major cooldowns and activate “co +boost” when Curator uses Evocation.
 
 **Terestian Illhoof**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: Bots will mark and prioritize targets with the skull icon in the following order: (1) Demon Chains, (2) Kil’rek, and (3) Terestian Illhoof.
-* Tips & Tricks: If you are playing DPS, consider using a /target macro for the Demon Chains.
 
 **Shade of Aran**
 
@@ -179,26 +176,24 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 * Coded Strategies: 
   * Ranged bots will attempt to maintain spread positions outside of Aran’s Counterspell range.
   * When Aran casts Massive Magnetic Pull, bots will run to the edge of the room to escape the Arcane Explosion. 
-* When Aran casts Flame Wreath, and for the duration of the Flame Wreath aura being active, bots will stop moving.
-* When Aran summons Conjured Elementals, bots will mark and prioritize them with the skull icon.
+  * When Aran casts Flame Wreath, and for the duration of the Flame Wreath aura being active, bots will stop moving.
+  * When Aran summons Conjured Elementals, bots will mark and prioritize them with the skull icon.
 * Tips & Tricks: 
   * Coded strategies do not persist after Aran dies so if Flame Wreath is active when he dies, make sure to manually command bots to stay or they will blow up the raid. 
-  * An Azerothcore bug exists that sometimes causes Flame Wreath to persist long beyond its correct duration. If Aran casts Arcane Explosion while Flame Wreath is still active, there is not much you can do, and it is probably a wipe.
+
 
 **Netherspite**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: Bots are assigned to block beams during the Portal Phase, and proper raid composition is important to ensure sufficient beam coverage. 
-  * Tank bots are assigned to block the red beam. Each tank will block the red beam for an entire Portal Phase and will dance in and out of the beam to avoid taking too many stacks of the debuff. 
-  * DPS bots (excluding Rogues and Warriors) are assigned to block the blue beam. They will transition at 24 stacks of the debuff, and therefore two such bots are required for each Portal Phase. 
-  * Healer, Rogue, and DPS Warrior bots are assigned to block the green beam. Rogues and DPS Warriors will be prioritized, and if they are assigned, they will remain in the beam for the duration of the Portal Phase (since there is no disadvantage to them from the debuff). Only if there are not enough eligible Rogues and DPS Warriors will healers block the green beam, and they will transition at 24 stacks of the debuff.
-  * Bots are coded to avoid Void Zones and to avoid beams that they are not assigned to block.
+  * Tank bots are assigned to block the red beam. Each tank will block the red beam for an entire Portal Phase and will dance in and out of the beam to avoid taking too many stacks of the debuff.
+  * Mana-user DPS bots are assigned to block the blue beam. They will transition at 25 stacks of the debuff, and therefore two such bots are required for each Portal Phase.
+  * Healer and non-mana-user DPS bots are assigned to block the green beam. Non-mana-user DPS will be prioritized, and if they are assigned, they will remain in the beam for the duration of the Portal Phase (since there is no disadvantage to them from the debuff). Only if there are not enough eligible non-mana-user DPS bots will healers block the green beam, and they will transition at 25 stacks of the debuff.
   * Bots will briefly pause DPS when Netherspite is pulled and again upon each transition into the Portal Phase.
 * Tips & Tricks: 
-  * Netherspite is bugged in Azerothcore in that the beams cannot be blocked inside of Netherspite’s hitbox (18 yards from his center), even though they visually continue to his center (and were blockable inside his hitbox in retail). The bots are coded to account for this, but the player should also be aware in the event that the player needs to block a beam. Additionally, this makes it important to pull the boss in the middle of the room since if the boss is too close to a portal, it will be impossible to block the beam.
-  * The player’s primary role during the Portal Phase (other than filling in for a bot that dies without replacement) should be to back up the bots on beams. Bots may not transition blocking duties as quickly as competent players (who would be prepared next to a beam when they are about to take over blocking to ensure an instant transition—for various reasons, trying to code this for bots is problematic). In particular, any gap in blocking of the Green Beam can be disastrous. Accordingly, if a healer bot is blocking the Green Beam, players should be prepared to block the Green Beam temporarily then the transition occurs.
-  * Bot tanks are coded not to attempt to avoid Void Zones while moving in and out of the Red Beam. The ability to control their movement is not sufficiently precise or dynamic to allow for their avoidance without ensuring that the boss does not move (and cause all beam blockers to get out of position). Therefore, tanks will need to be healed through the extra damage.
-  * The only strategy coded for the Banish phase is for bots to avoid Void Zones, and therefore it is the player’s choice whether to continue to DPS the boss or to bring the raid out of range of Netherbreath and wait for the next Portal Phase to reengage.
+  * Netherspite is bugged in AzerothCore in that the beams cannot be blocked inside of Netherspite’s hitbox, even though they visually continue to his center (and were blockable inside his hitbox in retail). The bots will account for this, but the player should also be aware in the event that the player needs to block a beam. Additionally, this makes it important to pull the boss in the middle of the room since if the boss is too close to a portal, it will be impossible to block the beam.
+  * The player’s primary role during the Portal Phase (other than filling in for a bot that dies without replacement) should be to back up the bots on beams. Bots may not transition blocking duties as quickly as competent players. In particular, any gap in blocking of the Green Beam can be disastrous. Accordingly, if a healer bot is blocking the Green Beam, players should be prepared to step in temporarily when the transition occurs.
+  * During the Banish Phase, it is your choice whether to continue to DPS the boss or to bring the raid out of range of Netherbreath and wait for the next Portal Phase to reengage.
 
 **Chess Event**
 
@@ -213,24 +208,20 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
   * Bots that are Enfeebled will run out of Shadow Nova range and should select escape vectors that do not come in range of any Netherspite Infernal’s Hellfire.
   * All bots will attempt to avoid Infernals. The tank will attempt to stay a bit further from the Infernals than other bots to try to give players and other bots (particularly melee DPS) some room to maneuver.
   * Bots will save Bloodlust/Heroism until phase 3 (Malchezaar at 30% HP), when the Infernal spawn rate increases drastically.
-* Tips & Tricks: Bots may get “stuck” behind an Infernal that lands between them and Malchezaar, as they will refuse to run into the Hellfire and are unable to move around Infernals. If this happens, briefly activate “flee” and lead the bots slightly off to the side of the Hellfire (or even into or through the Hellfire if they are able to survive) so that they can reach the boss by moving in a straight line after the flee strategy is removed.
 
 **Nightbane**
 
 * Defeatable Solo with Bots: Yes. During phase changes, the player will be responsible for leading bots to the correct positions in anticipation of combat (discussed below). No RTSC is needed; just make sure to run to the general area called for by the strategies at the right time.
 * Coded Strategies: 
-  * The tank and ranged bots have fixed positions near the Northeastern door to the Master’s Terrace. After summoning the boss, players should lead the bots to that general area to wait for combat to begin.
-  * The tank will attempt to move Nightbane in a manner that results in him being positioned perpendicularly from the raid, facing the edge of the balcony (though this is imperfect, and he may end up at a slight angle).
-  * Priest bots will cast Fear Ward on the tank.
-  * There are three fixed positions coded for ranged bots. The ranged bots will stack and cycle through the positions if Charred Earth spawns underneath them. It is a known issue that bots will sometimes arrive at a safe position but continue to cycle—this is due to the fact that the bots determine whether they are in an unsafe position by the presence of the Charred Earth aura on themselves. It is possible for the aura not to have faded before the bot arrives at the next position, even if the next position is safe, resulting in the bot thinking it is not safe and continuing to cycle. However, they should eventually settle into a safe position.
-  * When the flight phase starts, bots will mark Nightbane with a moon and stop attacking. They will stack at a position near Nightbane’s flight phase position so he does not use Fireball Barrage. When Rain of Bones is cast and Restless Skeletons spawn, all bots will move away and stack in a new position that is outside of the Rain of Bones AoE before killing the Skeletons.
+  * The tank will pick up Nightbane during each ground phase and back up against the balcony so that Nightbane is positioned perpendicularly from the raid. AoE avoidance is intentionally disabled for the tank. This is necessary to prevent the tank from spinning Nightbane and causing him to face the raid.
+  * Priest bots will cast Fear Ward on the tank, and Shaman bots will drop Tremor Totems.
+  * Ranged bots will move in a single coordinated stack to avoid Charred Earths. Melee bots rely on the standard bot “avoid aoe” strategy.
+  * When the flight phase starts, bots will mark Nightbane with a moon and stop attacking. They will stack at a position near Nightbane’s flight phase position so he does not use Fireball Barrage. When Rain of Bones is cast and Restless Skeletons spawn, all bots will move away and stack in a new position that is outside of Rain of Bones before killing the Skeletons.
   * Hunter and Warlock pets are set to passive during the flight phase. Players should make sure to do this as well. The maps on the Master’s Terrace are extremely buggy, and pets will chase Nightbane into midair and may even run out of the tower grounds, which can cause Restless Skeletons to spawn in odd places and even aggro mobs from other parts of the instance. Because of this, bots are disabled from using any temporary pets (e.g., Spirit Wolves, Water Elementals, Treants) during the encounter.
-  * The flight phase lasts for 45 seconds, but Nightbane is not aggressive during the final 10 seconds (when he is preparing to land). Nightbane will yell that he is landing, at which point the player will need to lead the bots back to the ground phase combat area.
-  * Bots will pause DPS after the pull and after each transition into the ground phase to allow the tank to get aggro. 
+  * The flight phase lasts for 45 seconds, but Nightbane is not aggressive during the final 10 seconds (when he is preparing to land). Nightbane will yell that he is landing, and at that point bots will follow the player as usual so feel free to position however you would like before Nightbane lands.
+  * Bots will pause DPS after the pull and after each transition into the ground phase to allow the tank to get aggro.
 * Tips & Tricks: 
-  * Because of the buggy maps, there is a tendency for mobs to pull through the floor, and it is suggested that prior to the encounter, you clear all mobs from the Livery Stables, including the upper level, and the Scullery.
-  * AoE avoidance is intentionally disabled for the tank. This is necessary to prevent the tank from spinning Nightbane and causing him to face the raid, as bot movement is not sufficiently precise or dynamic to avoid the Charred Earth while still keeping Nightbane properly positioned. As a result, the tank will need to be healed through Charred Earth.
-  * Ultimately, Nightbane may be the most challenging boss in T4 content. At appropriate gear levels with IP nerfs, it is likely that three healers will be needed (even though two is likely sufficient for the rest of Karazhan).
+  * There is a tendency for mobs to pull through the floor of the Master’s Terrace, and it is suggested that prior to the encounter, you clear all mobs from the Livery Stables, including the upper level, and the Scullery.
 
 ### Magtheridon's Lair
 *This raid is completable with IP module nerfs. Strategies were written and tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
