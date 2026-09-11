@@ -32,13 +32,13 @@ Raid | Completion Status | Notes
 
 Raid | Completion Status | Notes
 :---|:---|:---
-``Naxxramas`` | Completable | Raid strategies implemented for most bosses. Otherwise every boss is defeatable except Heigan. Not applicable for 40 man.
+``Naxxramas`` | Completable | Raid strategies implemented for most bosses. Every boss is defeatable. Not applicable for 40 man.
 ``Vault of Archavon`` | WIP | Raid strategy implemented for: Emalon.
 ``Obsidian Sanctum`` | Completable | Raid strategy implemented for Sartharion up to two drakes. Must kill Vesperon first. 
 ``Eye of Eternity`` | Completable | Raid strategy implemented for Malygos. 
 ``Ulduar`` | WIP | Raid strategy implemented for all bosses except for Algalon. Please note that recent AC updates may have broken some strategies at this time as many boss scripts were changed and strategies have not been updated yet.
 ``Trial of the Crusader`` | WIP | Needs strategies.
-``Onyxia’s Lair`` | Completable | Raid strategy implemented for Onyxia.
+``Onyxia’s Lair`` | WIP | Completable for Vanilla version. Wotlk version is not implemented
 ``Icecrown Citadel`` | Completable | Raid strategies implemented for all bosses.
 ``Ruby Sanctum`` | Completable | Raid strategies implemented for all bosses.
 
