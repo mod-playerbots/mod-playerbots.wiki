@@ -237,7 +237,6 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
   * Shortly before Magtheridon casts Blast Nova, each bot that is assigned to a Cube will move to their Cube and wait in position a short distance away. They will move in to use the Cube as soon as the Blast Nova cast begins. Once Blast Nova is interrupted, they will return to the fight and will repeat the cycle until the boss is down.
 * Tips & Tricks: 
   * It is helpful (though not required) for Warriors and/or Druids to tank the fourth and fifth Channelers because they will be able to keep the Channelers consistently interrupted (particularly their Dark Mending heals).
-  * Blast Nova is scheduled to be cast about every 55 seconds. Each Quake delays the next Blast Nova by 7 seconds, and the ceiling collapse at 30% HP reduces the next Blast Nova by 18 seconds. Cube handling code is based on these times. However, as of the time of this guide, there is an unexplained bug that results in Magtheridon, at low HP, casting Blast Nova on a much shorter timer. This can be as short as ~20 seconds since the prior cast (which is too soon for the Mind Exhaustion debuff to even fade from the clickers). 
 
 ### Gruul’s Lair
 *This raid is completable with IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
