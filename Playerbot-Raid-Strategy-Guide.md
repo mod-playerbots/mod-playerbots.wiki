@@ -229,14 +229,16 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 **Magtheridon**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies: The strategy is designed for a raid with three traditional tanks, but having that many is not critical.
-  * During phase one, the main tank (determined by setting the client-side main tank flag) will tank three of the Hellfire Channelers, and the second and third off tanks will each tank one Channeler, dragging them away from the raid out of Shadow Bot Volley range. DPS bots will prioritize Channelers by RTI marks (in order, Square, Star, Circle, Diamond, and Triangle).
-  * Also during phase one, Warlocks will be assigned to Banish the Burning Abyssals (and Fear any in excess of the number of Warlocks in the raid).
-  * After the first three Channelers are down, the main tank will wait by Magtheridon to pick him up when he activates, while the remainder of the raid finishes the final two Channelers. When Magtheridon is released, the main tank will pull him to the East side of the room. DPS will wait a few seconds before attacking Magtheridon to prevent them from pulling aggro while the tank gets positioned.
-  * To handle the Manticron Cubes, one ranged DPS bot (excluding Warlocks) will be assigned to click each Cube. Warlocks are excluded for initial assignments so they can keep residual Abyssals crowd controlled and focus their high DPS on the boss. The strategy will automatically reassign a Cube clicker if the previously assigned bot dies, and if there are not five living non-Warlock ranged DPS alive, then any living non-tank bot can be selected.
-  * Shortly before Magtheridon casts Blast Nova, each bot that is assigned to a Cube will move to their Cube and wait in position a short distance away. They will move in to use the Cube as soon as the Blast Nova cast begins. Once Blast Nova is interrupted, they will return to the fight and will repeat the cycle until the boss is down.
+* Coded Strategies: The strategy is designed for a raid with three traditional tanks, but having two should suffice.
+  * The main tank will tank three of the Hellfire Channelers, and the second and third assist tanks will each tank one Channeler, dragging them away from the raid. Bots will mark Channelers with Skull and prioritize them one-by-one, with the three held by the main tank killed first.
+  * Warlocks will be assigned to Banish the Burning Abyssals (and Fear any in excess of the number of Warlocks in the raid).
+  * After the first three Channelers are down, the main tank will wait by Magtheridon to pick him up when he activates, while the remainder of the raid finishes the final two Channelers. 
+  * When Magtheridon is released, the main tank will pull him to the East side of the room. DPS will wait a few seconds before attacking Magtheridon to prevent them from pulling aggro while the tank gets positioned.
+  * To handle the Manticron Cubes, one ranged DPS bot will be assigned to click each Cube. Warlocks are excluded for initial assignments so they can keep residual Abyssals crowd controlled. The strategy will automatically reassign a Cube clicker if the previously assigned bot dies.
+  * Shortly before Magtheridon casts Blast Nova, each bot that is assigned to a Cube will move to their Cube and wait nearby. They will move in to use the Cube as soon as the Blast Nova cast begins. Once Blast Nova is interrupted, they will return to the fight and will repeat the cycle until the boss is down.
+  * Bots will avoid Conflagrations and the falling Debris in Phase 3.
 * Tips & Tricks: 
-  * It is helpful (though not required) for Warriors and/or Druids to tank the fourth and fifth Channelers because they will be able to keep the Channelers consistently interrupted (particularly their Dark Mending heals).
+  * None.
 
 ### Gruul’s Lair
 *This raid is completable with IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
@@ -244,22 +246,26 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 **High King Maulgar**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies: The strategy is designed for a raid with three traditional tanks, a Mage tank with 9000+ buffed max HP, and a Moonkin Druid tank (special gearing not necessary).
-  * The main tank (determined by setting the client-side main tank flag) will tank Maulgar. The other two traditional tanks will tank Olm and Blindeye. The Mage tank (which the strategy selects as the Mage bot in the raid with the highest max HP) will tank Krosh by Spellstealing Krosh’s Spell Shield. The Moonkin tank (Moonkin bot in the raid with the highest max HP) will tank Kiggler, but it is not truly necessary, and the fight can be completed with no Moonkin Druid in the raid.
-  * Ranged DPS will prioritize targets in the following order: Blindeye, Olm, Krosh, Kiggler, Maulgar
-  * Melee DPS will prioritize targets in the following order: Blindeye, Olm, Kiggler, Maulgar
-* Tips & Tricks: 
-  * Pull the boss head-on and send your traditional tanks in to start the encounter.
-  * All tanks (except the Moonkin tank) have designated spots in the room—be careful not to stand too close to Krosh.
+* Coded Strategies: The strategy is designed for a raid with three traditional tanks, a Mage tank, and a Moonkin Druid tank.
+  * The main tank will tank Maulgar, the first assist tank will tank Olm, and the second assist tank will tank Blindeye. 
+  * The Mage tank will tank Krosh, by Spellstealing Krosh’s Spell Shield, and can be selected by setting the assistant flag on a Mage. If no Mage is an assistant, then the bot Mage with highest max HP will be chosen.
+  * The Moonkin Druid tank will tank Kiggler and can be selected by setting the assistant flag on a Moonkin Druid. If no Moonkin Druid is an assistant, then the bot Moonkin Druid with highest max HP will be chosen.
+  * Targets will be killed in the following order: Blindeye, Olm, Krosh (ranged only), Kiggler, and Maulgar.
+  * Warlocks are assigned to Banish the Fel Stalkers.
+  * Bots will position in a manner to avoid Maulgar’s Whirlwind and Krosh’s Blast Wave.
+* Tips & Tricks:
+  * The ideal pull position is across from Blindeye or Olm (so a bit off center). That prevents the main tank from dragging Maulgar through the raid on the way to the tank position.
   * If playing with IP nerfs, the fight will likely be difficult without a Mage tank with sufficient HP not to get one-shot by Krosh. At pre-raid gear levels, achieving enough HP will likely require some intentional stacking of stamina gear and/or enchants.
 
 **Gruul the Dragonkiller**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies: Two tanks are needed, a main tank and an offtank to absorb Hurtful Strike.
-The main tank will attempt to keep Gruul in the center of the room, and ranged bots will spread in a circle around the center point.
-Bots will attempt to spread out as much as possible after Ground Slam is used in advance of Shatter. 
-* Tips & Tricks: In appropriate gear levels, the bots are likely to start dying to Shatter before 10 stacks of Growth, as they do not spread as well as coordinated players. This should be plenty of time to kill Gruul with IP nerfs and pre-raid gear (not even pre-raid BiS needed), but if you are struggling to get the kill before then, you may need to farm more gear or better optimize the composition of your raid.
+* Coded Strategies: 
+ * Two tanks are needed, a main tank and an assist tank to absorb Hurtful Strike. The tanks will attempt to keep Gruul in the center of the room.
+ * Ranged bots will spread around the room.
+ * Bots will avoid Cave Ins, except for tanks, who will just eat the damage to keep Gruul positioned.
+ * When Gruul casts Ground Slam, bots will attempt to distance from each other to reduce Shatter damage.
+* Tips & Tricks: None.
 
 ### Serpentshrine Cavern
 *This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
@@ -372,15 +378,14 @@ Bots will attempt to spread out as much as possible after Ground Slam is used in
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed, but proper pre-pull positioning is important (see Tips & Tricks below).
 * Coded Strategies for Phase 1: 
   * The main tank and first assist tank will rotate platforms to tank the boss. The main tank will start at the West platform to pick up Al’ar on the pull, and the first assist tank will start at the Northwest platform. When Al’ar moves to the Northwest platform, the main tank will move to the Northeast platform, and so on, to ensure there is always a tank at the next platform ready for the boss.
-  * Melee dps will follow Al’ar from platform-to-platform. Ranged dps and healers will also follow Al’ar but from below.
-The second assist tank will pick up Embers of Al’ar, which will be prioritized by ranged DPS.
+  * Melee dps will follow Al’ar from platform-to-platform. Ranged dps and healers will also follow Al’ar but from below. The second assist tank will pick up Embers of Al’ar, which will be prioritized by ranged DPS.
   * When Al’ar starts the Flame Quills sequence, melee will jump down. The main tank will wait at the bottom of the West ramp, and the first assist tank will wait at the bottom of the East ramp, for Al’ar to land (which is random and can be either the West or East platform). Ranged will wait in the center of the room, and melee DPS will wait near the room’s entrance, until Al’ar picks a platform.
-  * When Al’ar dies, all bots will move to and wait near the center of the room for Al’ar to respawn.
+  * When Al’ar is at 5% HP, melee dps will jump down to avoid getting caught in the Rebirth explosion. When Al’ar dies, all bots will move to and wait near the center of the room for Al’ar to respawn.
 * Coded Strategies for Phase 2:
   * The main tank will pick up Al’ar, but when Melt Armor is applied, the first assist tank will take over. The tanks will swap back and forth throughout the phase as the debuff is applied.
   * The second assist tank and whichever of the main tank or first assist tank that is not tanking Al’ar will together pick up Embers of Al’ar for ranged DPS to focus down.
-  * Bots will avoid Flame Patches and also will spread out during the Dive Bomb sequence.
-* Tips & Tricks: 
+ * Bots will avoid Flame Patches and also will spread out during the Dive Bomb sequence.
+* Tips & Tricks:
   * Al’ar always starts the fight by landing on the West platform (right at the top of the ramp). The best way to pull is to have all ranged bots and your third tank stay below the West platform with “nc +stay” (NOT the “stay” command), and then pull at the West platform with melee DPS and your first two tanks following you.
   * It is best to use a Warrior or Druid for the main tank and first assist tank. This is because they can charge to get to Al’ar faster after Flame Quills to limit the stacking of Flame Buffet.
 
@@ -398,11 +403,8 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Ranged bots will stack at a distance from the boss.
-  * All bots will run away from players/bots when targeted with Wrath of the Astromancer.
-  * When the boss disappears, all bots will stack and wait for the Solarium Agents to spawn.
-  * When Solarian reappears, melee will split into two groups and each target one of the Solarium Priests.
-  * Priest bots will cast Fear Ward on the main tank in phase 2.
+  * All bots will run away from raid members when targeted with Wrath of the Astromancer.
+  * When Solarium Priests spawn, melee will split into two groups and each target one of them, and ranged will also prioritize them.
 * Tips & Tricks: 
   * None.
 
@@ -410,32 +412,34 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed, but moving to proper positions with bots between advisors and phases helps greatly (see Tips & Tricks below).
 * Coded Strategies for Phase 1:
-  * Thaladred: The fixated bot will attempt to “kite” Thaladred, but this is done by simply moving away from him in a straight line.
-  * Sanguinar: The main tank will tank Sanguinar and move him up against the West wall. Priest bots will cast Fear Ward on the tank. DPS will wait 12 seconds before attacking.
-  * Capernian: A Warlock tank will pick up the boss by spamming Searing Pain. The specific Warlock can be selected with the assistant flag. Ranged bots will spread in an arc at distance from Capernian, and ranged DPS will wait 12 seconds before attacking. The main tank will stand near Capernian to try to bait Conflagrations, but all other melee will stay far away and not engage.
-  * Telonicus: The first assist tank will tank Telonicus and move him up against the West wall near Sanguinar’s position. DPS will wait 12 seconds before attacking.
+  * For all advisors other than Thaladred (who is not tankable), DPS will wait a bit for the tank to get aggro before attacking.
+  * Thaladred: The fixated bot will run away from Thaladred.
+  * Sanguinar: The main tank will tank Sanguinar and move him up against the West wall.
+  * Capernian: A Warlock tank will pick up the boss by spamming Searing Pain. The specific Warlock can be selected with the assistant flag. Ranged bots will spread in an arc at distance from Capernian.
+  * Telonicus: The first assist tank will tank Telonicus and move him up against the West wall near Sanguinar’s position.
 * Coded Strategies for Phase 2:
   * The main tank will tank the Axe and keep it away from the group, and assist tanks will try to tank all of the other legendary weapons.
-  * Bots will generally use their default AoE attack strategies, but for single targeting, they will focus down the legendary weapons in the following order: Staff, Mace, Sword, Dagger, Axe (ranged only), Bow, Shield.
-  * Bots will loot and equip weapons based on spec—for specifics on which specs will equip which weapons, see the RaidTempestKeep.cpp file.
+  * Bots will generally use their default AoE attack strategies, but for single targeting, they will focus down the legendary weapons in the following order: Staff, Mace, Bow, Axe (ranged only), Dagger, and Shield. The current target is marked with a Skull, except the Axe is marked with a Cross. Melee will skip any target that is too close to the Axe. 
+  * Bots will loot and equip weapons based on spec. For specifics on which specs will equip which weapons, see the RaidTempestKeep.cpp file.
   * Hunters will use the Bow to create and equip the legendary Arrows, and wielders of the Staff will use it to activate its protective aura.
-  * From this point on, if bots die, they will lose equipped legendary weapons and will not automatically reequip. They can be made to reequip by commanding them to “equip weapon.” Otherwise, they automatically call “equip upgrade” when within 150 yards of Kael’thas to ensure that they are equipped for the encounter.
+  * From this point on, if bots die, they will lose equipped legendary weapons and will not automatically reequip their own gear. They can be made to reequip by commanding them to “equip upgrade.” Otherwise, they automatically call “equip upgrade” when entering Kael’thas’s room.
 * Coded Strategies for Phase 3:
-  * When the advisors respawn but before they reactivate, the main tank, first assist tank, and Warlock tank will move to designated positions to get ready to pick up their assigned targets. A healer will follow them. All other bots will follow the player until the advisors reactivate (assuming the player is not filling one of the above roles).
-  * Bots will first kill Thaladred. Then, melee and one Hunter will move to Sanguinar (Hunter to apply the debuff from the legendary Bow). Ranged will target Capernian instead and then help with Sanguinar before all bots finish Telonicus.
+  * When the advisors respawn, the main tank, first assist tank, and Warlock tank will move to designated positions to get ready to pick up their assigned targets. A healer will follow them.
+  * All bots will first kill Thaladred. Then, melee and one Hunter will move to Sanguinar (Hunter to apply the debuff from the legendary Bow). Ranged will target Capernian instead and then help with Sanguinar before all bots finish Telonicus.
 * Coded Strategies for Phase 4:
-  * The main tank will pick up Kael’thas and move him back to his starting position. Other tanks will pick up Phoenixes and try to keep them away from the raid.
-  * DPS will not attack Phoenixes but will attack Phoenix Eggs.
+  * The main tank will pick up Kael’thas and move him back to near his starting position. Other tanks will pick up Phoenixes and try to keep them away from the raid.
+  * DPS will not attack Phoenixes, but ranged DPS will attack Phoenix Eggs (melee cannot due to an AzerothCore bug that causes the Eggs to also pulse the Phoenix fire aura).
   * All bots will move out of Flame Strikes.
-  * When Kael’thas casts Mind Control, bots that have the legendary Dagger equipped (Rogues, Hunters, Enhancement Shamans, and Fury Warriors) will attack mind-controlled bots to break the MC.
+  * When Kael’thas casts Mind Control, bots that have the legendary Dagger equipped (Rogues, Hunters, Enhancement Shamans, and Fury Warriors) will attack mind-controlled raid members to break the MC.
   * When Kael’thas puts up Shock Barrier, all bots will focus DPS to break the barrier and interrupt the Pyroblast. The main tank will use the legendary Shield’s ability so that if the bots fail to break the barrier in time, the tank can survive the first Pyroblast.
 * Coded Strategies for Phase 5:
-  * Bots will spread out after Gravity Lapse is cast. Note that gravity mechanics do not work properly on bots. They will fall toward the ground immediately, and some of them will go back to standing, while others will remain floating but just above the ground. Unfortunately, bots that are floating are unable to attack or cast spells, which can be a problem if your healers end up floating. They may even be unable to return to the ground after Gravity Lapse ends. These are issues with bots generally and cannot be solved by this strategy.
+  * Bots will spread out in midair after Gravity Lapse is cast. A bug causes Nether Vapors not to be summoned, so once bots are sufficiently spread, they don’t need to move further.
+
 * Tips & Tricks: 
   * While the positions for Sanguinar and Telonicus are fixed, they are not for Capernian and Thaladred. It is best for Capernian to die in phase 1 near her starting position; to allow that, you will want the raid to be in front of her, about 30 yards away, when she activates. It is best for Thaladred to die far South in the room away from the other advisors. To allow this, have bots stay a distance away from him to the South when the fight starts and reactivate follow when he gets farther South. How far you want to wait depends on your raid’s DPS. If you do this, make sure to message “follow” to the raid again after he dies, or the last bot to get fixated will stay where it was when Thaladred died.
   * Before phase 3, if you are not tanking (in which case you’ll need to stay near Sanguinar/Telonicus before they reactivate), you can lead the bots to near Thaladred since he will be the first target (and preferably not North of him to avoid him immediately heading back toward the other advisors).
   * The best tank combination is Paladin or Warrior main tank (so they can equip the Shield to absorb Pyroblast if needed) and Druid first assist tank (so it can equip the Staff to protect itself and the main tank in phase 3).
-  * It is helpful for Shamans to have co +tremor enabled for at least phase 1 and 3 because Sanguinar fears.
+  * It is helpful for Shamans in a melee group to have co +tremor enabled for phase 1 and 3 because Sanguinar fears. There is no built-in Tremor Totem strategy for this boss because it is not needed for ranged bots.
 
 ### Zul'Aman
 *This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
@@ -449,8 +453,8 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * Tanks position the boss in the middle of the platform.
-  * Ranged spread 13 yards from raid members to avoid chaining Static Disruption.
-  * About 5 seconds before Electrical Storm is cast, the entire raid will collapse onto the main tank and wait for the storm to dissipate before spreading back out.
+  * Ranged spread from raid members to avoid chaining Static Disruption.
+  * Shortly before Electrical Storm is cast, the entire raid will collapse onto the main tank and wait for the storm to dissipate before spreading back out.
 * Tips & Tricks: 
   * If you are attempting a timed run for the bear mount from mod-individual-progression, Akil’zon should be killed first.
 
@@ -460,7 +464,8 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 * Coded Strategies: 
   * Tanks position the boss toward the back of the platform (down the stairs from Nalorakk’s starting position).
   * The main tank will tank the boss in troll form, and the first assist tank will tank the boss in bear form.
-  * Ranged spread 11 yards from raid members to avoid multiple bots getting caught in Surge.
+  * Ranged spread from raid members to avoid multiple bots getting caught in Surge.
+
 * Tips & Tricks: 
   * None.
 
@@ -469,14 +474,14 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed, though some manual marking and targeting of adds can be very helpful.
 * Coded Strategies: 
   * Tanks position the boss in the middle of the platform.
-  * Ranged spread in a circle around the boss, 15 yards away, to avoid clumping for the Flame Breath cone.
+  * Ranged spread in a circle around the boss to avoid clumping for the Flame Breath cone.
   * When Fire Bombs appear, bots will find a safe spot to wait out the explosion.
-  * When Hatchers spawn, bots will mark one with Skull and kill it. They will mark the other with Moon and ignore it (and also will not cc it). See Tips & Tricks below for more information regarding this strategy.
-  * Bots will save Bloodlust/Heroism until eggs hatch.
+  * When Hatchers spawn, bots will mark one with Skull and kill it. They will mark the other with Moon and ignore it. See Tips & Tricks below for more information regarding this strategy.
+  * Bots will save Bloodlust/Heroism until enough eggs have hatched.
+
 * Tips & Tricks: 
   * The Skull/Moon marking is to allow one Hatcher to hatch all of the eggs on one side. All unhatched eggs immediately hatch when the boss reaches 35% HP, which will overwhelm the raid, so it is necessary to allow some to hatch earlier.
   * After one side is hatched, the Moon-marked Hatcher will run to the other side. At that point, you can just let them hatch the other side as well, or you can override the Moon mark and kill the Hatcher if you are not ready for more eggs to hatch.
-  * The fight can get very hectic if eggs hatch during a Fire Bomb sequence. The assist tank is the most important role for this fight, so if you are tanking, you may wish to let the bot tank handle main tanking duties.
 
 **Halazzi**
 
@@ -493,10 +498,7 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * Malacrass comes with 4 adds from a list of 10 possible adds; bots have a fixed priority list for adds based on the recommended kill order and will mark the current target with Skull.
-  * If the boss siphons a Warrior soul and channels Whirlwind, bots (other than the tank) will run out.
-  * If the boss siphons a Warrior soul and puts up Spell Reflection, casters will stop attacking.
-  * If the boss siphons a Hunter soul and lays a Freezing Trap, bots will move away.
-  * If the boss siphons a Warlock soul and casts Unstable Affliction, bots will not dispel it.
+  * Bots will react to some of the more dangerous siphoned class abilities, such as moving away from Freezing Traps.
 * Tips & Tricks: 
   * Make sure to buff the party with Shadow Protection/Prayer of Shadow Protection or have Shadow Resistance Aura active.
 
@@ -505,39 +507,37 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * Tanks position the boss in the middle of the platform, except for during Phase 3 (Eagle) when the boss is rooted and Phase 5 (Dragonhawk) when it is best for tanks to have flexibility to move/turn the boss.
-  * Bots will avoid Whirlwind in Phase 1 (Troll) and Cyclones in Phase 3.
+  * Bots will avoid Whirlwind in Phase 1 (Troll).
+  * In Phase 2 (Bear), Priests will attempt to remove Creeping Paralysis with Mass Dispel.
+  * In Phase 3, ranged move to specific positions around the platform, which are intended to keep all bots in healing range while also moving them as far apart as possible to make Cyclones have to travel farther and keep them from hitting multiple ranged.
   * Bloodlust/Heroism will be saved until Phase 3.
-  * Ranged spread 6 yards from raid members in Phase 5 to avoid clumping due to the Flame Breath cone.
+  * Ranged spread from raid members in Phase 5 to avoid clumping due to the Flame Breath cone.
 * Tips & Tricks: 
-  * None.
+  * The Phase 3 healer positions are at the center of the platform, with one at the base of the top stairs and the other at the top of the bottom stairs. If you are playing a healer, you will want to stand in one of those spots in order to reach all ranged with heals.
 
 ### Hyjal Summit (The Battle for Mt. Hyjal)
 *This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
 
 **Trash Mobs**
 
-* Bloodlust and Heroism are disabled in the entire instance except during boss fights—this is because the composition of the trash waves would otherwise cause the abilities to be used on cooldown, making them unavailable for boss fights.
-* There are no strategies in place for handling Hyjal trash. The trash is easy to defeat, but at the Horde base, you will need to lead bots to (1) the back of the base during the Kaz’rogal trash waves when Gargoyles spawn there and (2) to Infernals throughout the base during Azgalor trash waves. It can also be helpful to have macros to control ranged and melee separately for waves where there is a mix of ground and flying enemies (“/p @melee attack” and “/p @rangeddps attack”).
+  * Bloodlust and Heroism are disabled in the entire instance except during boss fights—this is because the composition of the trash waves would otherwise cause the abilities to be used on cooldown, making them unavailable for boss fights.
+  * There are no strategies in place for handling Hyjal trash. The trash is easy to defeat, but at the Horde base, you will need to lead bots to (1) the back of the base during the Kaz’rogal trash waves when Gargoyles spawn there and (2) to Infernals throughout the base during Azgalor trash waves. It can also be helpful to have macros to control ranged and melee separately for waves where there is a mix of ground and flying enemies (“/p @melee do attack my target” and “/p @rangeddps do attack my target”).
 
 **Rage Winterchill**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Hunters will misdirect the boss to the main tank upon pull.
-  * The main tank will pull the boss a bit toward the base.
-  * Ranged initially spread in a circle around the boss.
-  * All bots will move out of Death and Decay; melee will not attempt to attack the boss if it is impossible to reach him without being in Death and Decay.
-* Tips & Tricks: 
-  * In days past, it was common to equip a PvP trinket for this fight due to how quickly Icebolt could kill a player. Since bots react much more quickly than human players, that is unnecessary (you will probably be healed before even using the trinket).
+  * Upon pull, the main tank will drag the boss toward the base, and ranged will spread out.
+  * All bots will move out of Death and Decay. Melee will attempt to find a safe position to attack from, but if it is not possible, they will wait out the Death and Decay instead of standing in it to attack.
+* Tips & Tricks: None.
 
 **Anetheron**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Hunters will misdirect the boss to the main tank upon pull and will misdirect Infernals to the first assist tank when they appear.
-  * The main tank will pull the boss a bit toward the base.
-  * Ranged initially spread in a circle around the boss.
-  * There are two Infernal tanking position, East and West of Anetheron’s tanking position. When a bot is targeted by the Inferno spell, it along with the first assist tank will run to the nearest position, and the first assist tank will pick up the Infernal. Nearby ranged DPS will prioritize killing the Infernal.
+  * Upon pull, the main tank will drag the boss toward the base, and ranged will spread out.
+  * When a bot is targeted by the Inferno spell, it will run to a designated Infernal tanking position, and the first assist tank will pick up the Infernal. Nearby ranged DPS will prioritize killing the Infernal.
+  * Bots will keep distance from any raid member targeted by Inferno as well as from Infernals.
 * Tips & Tricks: 
   * Anetheron heals when he attacks so make sure a healing debuff is applied (Mortal Strike, Aimed Shot, or Wound Poison).
 
@@ -545,12 +545,11 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Hunters will misdirect the boss to the main tank upon pull.
   * The main tank will tank the boss near the base entrance so the raid can start the DPS race as soon as possible.
   * Tanks will stack in front of the boss to split the cleave damage.
   * Ranged fans out in a tight arc in the direction of the base.
-  * Bots will attempt to manage the Marks of Kaz’rogal in multiple ways: (1) Hunters will switch to Aspect of the Viper earlier than usual, (2) Warlocks will use Life Tap earlier than usual, and (3) Mages and Paladins will use Ice Block/Divine Shield if in danger of dying due to mana loss. Otherwise, bots that get low on mana will move away from the group; they will return if they restore a sufficient amount of mana.
-  * Warlocks will cast Shadow Ward on themselves, and Paladins will apply Shadow Resistance Aura unless a Priest’s Shadow Resistance buff is in effect.
+  * Bots that get low on mana will move away from the group to avoid blowing up the raid if they get fully drained by Marks of Kaz’rogal; they will return if they restore a sufficient amount of mana.
+  * Some classes have specific ways of trying to manage mana: (1) Hunters will switch to Aspect of the Viper earlier than usual, (2) Warlocks will use Life Tap earlier than usual and cast Shadow Ward, and (3) Mages and Paladins will use Ice Block/Divine Shield if in danger of dying due to mana loss.
 * Tips & Tricks: 
   * Due to the Mark of Kaz’rogal mechanic, using a Paladin to tank the boss is not recommended.
 
@@ -558,30 +557,24 @@ The second assist tank will pick up Embers of Al’ar, which will be prioritized
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Hunters will Misdirect the boss to the main tank upon pull.
-  * The main tank will move the boss back toward the base before turning to face the boss toward the entrance.
-  * While the main tank is positioning the boss, melee bots will wait back near the base until the boss is in position to avoid getting cleaved.
-  * All bots will avoid Rain of Fire; melee will do so by moving away from Azgalor to avoid getting in front of him and getting cleaved.
-  * When a bot has Doom cast on them, they will run to a position between the paths leading from Thrall’s keep. The first assist tank will go there as well to pick up the Doomguard that spawns once the bot with Doom dies.
-  * Nearby ranged DPS will prioritize killing the Doomguard (unless Azgalor is under 10%, in which case they will just burn the boss). Melee will also help attack the Doomguard if they are currently unable to reach Azgalor due to Rain of Fire.
+  * The main tank will move the boss back toward the base past the path leading to Thrall’s keep.
+  * When a bot has Doom cast on them, they will run to Thrall’s starting position. The first assist tank will go there as well to pick up the Doomguard that spawns once the bot with Doom dies. Nearby ranged DPS will prioritize killing the Doomguard.
+  * Ranged and melee DPS will avoid Rain of Fire. Melee will attempt to find a safe position to attack that is outside of Rain of Fire and Azgalor’s front cleave range, but if there is not a safe position, they will just wait out of range until they can get back in.
 * Tips & Tricks: 
-  * Melee will not wait before engaging if the main tank is a human—this is because it cannot be guaranteed that a human tank would know the exact position to bring Azgalor to in order to activate melee. Thus, if you are tanking Azgalor, be careful when positioning him not to get melee cleaved.
+  * Make sure to generally follow the described positions for Azgalor and the Doomguard tank if you are tanking, as positioning is really the key to this fight.
 
 **Archimonde**
 
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Hunters will misdirect the boss to the main tank upon pull.
   * At the beginning of the fight, the main tank will pull Archimonde a bit up the hill away from the World Tree.
+  * Ranged will generally attempt to maintain a spread.
   * If the main tank is near the Air Burst target, or the Air Burst target is the main tank, nearby bots will try to move away from the Air Burst target during its cast.
-  * Bots will avoid Doomfires.
+  * Bots will avoid Doomfires. They will try to get around the Doomfires to some degree, but it is inevitable that sometimes they will be stuck behind Doomfires and unable to circle around despite there being an obvious path that a human player would take.
   * If a Rogue, Paladin, or Mage is low on HP and afflicted by Doomfire, it will attempt to remove the Doomfire with Cloak of Shadows, Divine Shield, or Ice Block, respectively.
-  * Priests will cast Fear Ward on the main tank.
   * Shaman bots will activate the co +tremor strategy to drop Tremor Totems.
 * Tips & Tricks: 
-  * Note that bots are generally immune to fall damage, including from Air Burst. You are not, so don’t forget your Tears of the Goddess from Tyrande.
-  * Bots are coded to “remember” each Doomfire trail for its maximum duration. Sometimes, Doomfires will expire early (unclear why); bots will however continue to stay away from the Doomfire trail’s prior path until the expiration time is reached, even if no Doomfire in fact remains. This issue is unavoidable because there is no available method from Azerothcore that can be used for bots to actively observe the entire Doomfire trail.
-  * The main hazard of the fight is getting feared into Doomfires. If you are having trouble, try bringing a Shaman in every group.\
+  * Bots are immune to fall damage, including from Air Burst. You are not, so don’t forget your Tears of the Goddess from Tyrande.
 
 ### Black Temple
 *This raid is completable with suggested IP nerfs. Strategies were written/tested with (1) bot damage and healing each reduced to 50% of normal strength, and (2) HP of all raid mobs restored to Patch 2.4.3 levels (i.e., reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
