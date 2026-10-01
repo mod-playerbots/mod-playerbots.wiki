@@ -14,7 +14,7 @@
 [Mod Ollama Chat](https://github.com/DustinHendrickson/mod-ollama-chat) (by DustinHendrickson)  
 * Playerbot-LLM chat integration (warning: very cpu/gpu intensive)
 
-[Mod Dungeon Clear](https://github.com/jrad7/mod-dungeon-clear) (by jrad7) **WORK IN PROGRESS**
+[Mod Dungeon Clear](https://github.com/jrad7/mod-dungeon-clear) (by jrad7)
 * Enables autonomous dungeon-clearing mode with a tank bot handling a run from beginning to end.
 
 [Mod Junk To Gold](https://github.com/noisiver/mod-junk-to-gold)  (by Revision)  
