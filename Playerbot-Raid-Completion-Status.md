@@ -1,8 +1,6 @@
 ## Raid Completion Status
 This page maintains a brief overview of raids that are currently possible to complete with playerbots and note which raids and bosses have active strategies implemented. A more detailed list of implemented strategies can be found here: https://github.com/mod-playerbots/mod-playerbots/wiki/Playerbot-Raid-Strategy-Guide
 
-"Unknown" denotes raids that have not been thoroughly tested and verified.
-
 ## Vanilla
 
 Raid | Completion Status | Notes
@@ -11,8 +9,8 @@ Raid | Completion Status | Notes
 ``Blackwing Lair`` | Completable | Raid strategies implemented for: added automatic Onyxia Scale Cloak buff to playerbots, bots automatically disable suppression devices, and bots automatically clear Brood Affliction: Bronze on Chromaggus. Otherwise every boss is defeatable with moderate knowledge and planning. 
 ``Zul'Gurub`` | Completable | No raid strategies implemented. Every boss is defeatable with moderate knowledge and planning. 
 ``Ruins of Ahn'Qiraj`` | Completable | Raid strategy implemented for: Ossirian. Otherwise every boss is defeatable with some knowledge and planning. 
-``Ahn'Qiraj`` | WIP | Needs strategies. No strategies implemented at this time. Every boss up to Twin Emperors and C’thun is completable
-``Naxxramas`` | Not supported | 
+``Ahn'Qiraj`` | Completable | Raid strategies have been implemented for all bosses. 
+``Naxxramas`` | Not supported | See Individual Progression module for AQ40 playerbot strat information
 
 ## Burning Crusade
 
@@ -45,7 +43,9 @@ Raid | Completion Status | Notes
 ## Special Thanks
 Special thanks to all of the contributors who designed these raid strategies:
 
-Bobblybook: Obsidian Sanctum, Eye of Eternity  
+Bobblybook: Obsidian Sanctum, Eye of Eternity 
+Celandrial: Temple of Ahn'Qiraj
+CodaBottle: Temple of Ahn'Qiraj
 Crow: Karazhan, Gruul's Lair, Magtheridon's Lair, Serpentshrine Cavern, Tempest Keep, Zul'Aman, Mount Hyjal, Black Temple  
 Gromleq: Vault of Archavon, Ulduar  
 Liyunfan: Naxxramas  
