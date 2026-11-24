@@ -146,7 +146,7 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 **Battleguard Sartura**
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Her guards die first.
+  * Bots keep Skull on one guard at a time to focus target; guards are prioritized before Sartura
   * While she or a guard is whirlwinding, bots stop attacking it and keep 18 yd away.
 * Tips & Tricks: 
   * None.
@@ -164,7 +164,9 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 * Coded Strategies: 
   * Casters freeze him with frost spells (rank 1 Frostbolt for the most hits, Frost Shock, Icy Touch, Ice Lance).
   * Once he's frozen, melee move in to shatter him. Globs die first.
-  * Everyone avoids the Toxin clouds. Ranged and healers keep a ring around him, off the entrance ramp.
+  * The tank drags him clear of Toxin, and all bots avoid the Toxin clouds. Ranged and healers keep a ring around him, off the entrance ramp.
+  * Melee without a frost weapon proc wait on the ring until he's frozen 
+  * Shamans keep a Cleansing Totem down.
 * Tips & Tricks: 
   * None.
 
@@ -206,7 +208,9 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 **Ouro**
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Everyone avoids his frontal cone and the dirt mounds. Scarabs die first.
+  * Everyone avoids his frontal cone and the dirt mounds. Scarabs are focused down first.
+  * Whoever a dirt mound chases leads it away from the raid.
+  * Melee leave scarabs next to a mound to the ranged.
   * After Sand Blast wipes a tank's threat, the next tank takes him over, and backup tanks keep building threat.
 * Tips & Tricks: 
   * None.
