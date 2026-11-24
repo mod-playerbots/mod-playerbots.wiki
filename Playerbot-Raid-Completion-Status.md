@@ -43,9 +43,9 @@ Raid | Completion Status | Notes
 ## Special Thanks
 Special thanks to all of the contributors who designed these raid strategies:
 
-Bobblybook: Obsidian Sanctum, Eye of Eternity 
-Celandrial: Temple of Ahn'Qiraj
-CodaBottle: Temple of Ahn'Qiraj
+Bobblybook: Obsidian Sanctum, Eye of Eternity  
+Celandrial: Temple of Ahn'Qiraj  
+CodaBottle: Temple of Ahn'Qiraj  
 Crow: Karazhan, Gruul's Lair, Magtheridon's Lair, Serpentshrine Cavern, Tempest Keep, Zul'Aman, Mount Hyjal, Black Temple  
 Gromleq: Vault of Archavon, Ulduar  
 Liyunfan: Naxxramas  
