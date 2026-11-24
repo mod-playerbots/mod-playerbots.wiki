@@ -118,6 +118,138 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 * Coded Strategies: None
 * Tips & Tricks: In Phase 2, use RTSC to place main tank for Nefarian by the stairs facing away from the raid. Use the "co +tremor" strategy for shamans to use tremor totem, and remove tank assist ("co -tank assist") from main tank to avoid him moving Nefarian around when the skeleton adds spawn in Phase 3.
 
+### Temple of Ahn'Qiraj
+*This raid is not confirmed to be completable with IP module nerfs. Note that the following raid marks are required prior to engagement: Moon/Square on the Twin Emperors warlocks, Moon on the C'Thun tank bot.
+
+**Trash Mobs**
+* Anubisath Defenders: Each Defender reflects two spell schools for its whole fight (Shadow + Frost or Fire + Arcane). Casters will not cast those schools at it.
+
+**The Prophet Skeram**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Each tank takes one of the three platforms. When Skeram splits, each image is tanked on its own platform.
+  * The raid is split across the platforms by role, so every platform gets healers, mages and rogues for interrupts.
+  * Arcane Explosion is interrupted.
+  * Mind-controlled raid members are crowd-controlled (Polymorph, Hammer of Justice or Cyclone) instead of attacked.
+  * Non-tanks don't use area damage.
+* Tips & Tricks: 
+  * None.
+
+**Bug Trio**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Kill order is Yauj's brood adds, then Kri, Yauj, Vem. Put **Skull** on a bug to kill it next instead if you want a different order.
+  * Tanks keep the three bugs at least 18 yd apart without dragging them away from their healers.
+* Tips & Tricks: 
+  * None.
+
+**Battleguard Sartura**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Her guards die first.
+  * While she or a guard is whirlwinding, bots stop attacking it and keep 18 yd away.
+* Tips & Tricks: 
+  * None.
+
+**Fankriss the Unyielding**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * His spawned worms die first.
+  * Tanks swap at 3 Mortal Wound stacks.
+* Tips & Tricks: 
+  * None.
+
+**Viscidus**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Casters freeze him with frost spells (rank 1 Frostbolt for the most hits, Frost Shock, Icy Touch, Ice Lance).
+  * Once he's frozen, melee move in to shatter him. Globs die first.
+  * Everyone avoids the Toxin clouds. Ranged and healers keep a ring around him, off the entrance ramp.
+* Tips & Tricks: 
+  * None.
+
+**Princess Huhuran**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Tanks swap at 5 Acid Spit stacks.
+  * Hunters use Tranquilizing Shot on Frenzy.
+  * Wyvern Sting is cleansed from tanks while they're above 4,500 health (the dispel deals 3,000).
+  * Enough raid members stand close to soak each Poison Bolt Volley.
+  * Damage cooldowns are saved for the last 30%.
+* Tips & Tricks: 
+  * None.
+
+**The Twin Emperors**
+* Defeatable Solo with Bots: Yes, no manual control required except for marking the warlock tank with Moon/Square.
+* Setup Before the Pull: 
+  * Bring two warlocks with Voidwalkers. Mark one **Moon** and the other **Square**.
+  * Have priests keep Shadow Protection up using `@priest nc +rshadow`.
+  * Keep the bots on normal `follow`. Don't use `stay`; it breaks their positioning in the fight.
+  * Out of combat, the Moon warlock walks to about 31 yd from Vek'lor's pedestal (just outside his aggro reach, inside Searing Pain range), and the Square warlock walks to the south waiting spot. Wait until both are in place.
+  * The pull: a tank pulls Vek'nilash (melee emperor). The Moon warlock opens on Vek'lor (caster emperor) with Searing Pain at the same moment.
+* Coded Strategies: 
+  * Floor spots: both emperors are brought down off their pedestals to two floor spots about 118 yd apart (south -9016, 1262 and north -8900, 1284). Keeping them over 60 yd apart is what stops them healing each other.
+  * Vek'lor is tanked by the warlock on his side (Moon north, Square south). Warriors only hold him for the few seconds after a teleport. The waiting warlock stands at his side's spot, using Life Tap, and Shadow Ward before the teleport window.
+  * Vek'nilash: warriors always bring him to their side's floor spot. Spare tanks stay second on threat and take over if his tank dies.
+  * Teleports (every 30-40 s): melee leave the landing spots for the middle of the path just before each teleport. After a teleport, the emperors attack the nearest player, so tanks are positioned to be nearest.
+  * Arcane Burst: everyone except Vek'lor's tank keeps clear of Vek'lor.
+  * Blizzard: bots step out of it in one move and fan out, so they don't stack up along one escape line.
+  * Healers stand between their tank and their side's warlock.
+* Tips & Tricks: 
+  * For a human player: stay out of melee range of Vek'lor (Arcane Burst hits within about 5 yd and knocks you far back).
+  * If an emperor targets you, drop threat (Fade, Feign Death, Vanish, Ice Block).
+  * Don't pull an emperor toward the middle: if they get within about 60 yd of each other, they heal each other.
+* Known Limitations: 
+  * After a teleport, the warrior Vek'lor lands next to can potentially keep him, and Arcane Burst knockbacks can walk Vek'lor toward the middle. 
+  * An emperor that can't reach his target (for example, a tank who fell off the room) regenerates quickly unless `NpcRegenHPIfTargetIsUnreachable = 0` in `worldserver.conf`. Tanking on the floor spots avoids this.
+
+**Ouro**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Everyone avoids his frontal cone and the dirt mounds. Scarabs die first.
+  * After Sand Blast wipes a tank's threat, the next tank takes him over, and backup tanks keep building threat.
+* Tips & Tricks: 
+  * None.
+
+**C'Thun**
+* Defeatable Solo with Bots: Yes, no manual control required except the main tank must be marked with Moon prior to engaging with boss.
+* Setup Before the Pull: 
+  * The Twin Emperors must be dead this lockout. C'Thun can't be engaged before that.
+  * Stop the raid at the top of the south-southeast entrance ramp (the only slope down to the floor), about 80-105 yd from the Eye. Keep the bots on normal `follow`; don't use `stay`.
+  * Put the **Moon** mark on the tank bot. Moon only works on a tank, within about 140 yd of C'Thun and on the room level.
+  * The pull: the Moon tank walks alone to a spot at the room's west edge. The Eye sees him and engages about 6s after the mark. The first three Eye Beams always hit him, and he is far from everyone else.
+  * While he walks in, the other bots follow him down the slope about 22 yd behind, never nearer the Eye than he is, so they reach their spots sooner. If he stops, they stop. Human players should wait until the Eye is fighting him.
+  * Once the fight starts, bots stop following and run to their own spots. Follow is ignored for the whole fight.
+* Coded Strategies for Phase 1 (Eye of C'Thun): 
+  * Spread: every raid member gets a spot on three rings around the Eye, at least 13 yd apart, because Eye Beam jumps to anyone within about 13 yd and grows 50% per jump.
+    * Four melee stand on the Eye (north, east, south, west, about 23 yd apart).
+    * Ranged and the remaining melee take the middle ring (30-42 yd). Spare melee only attack tentacles that come up near their spot.
+    * Healers take the outer ring.
+  * Dark Glare: bots dodge the sweeping beam, then re-sort onto the nearest free spot of their kind. Where the floor ends (48-64 yd from the Eye in places, over a 17 yd drop), a dodge steps closer to the Eye instead.
+  * Targets: Eye Tentacles first, then Claw Tentacles, then the Eye.
+  * Pets are kept; they don't carry Eye Beam.
+* Coded Strategies for Phase 2 (C'Thun): 
+  * The stack: everyone gathers about 14 yd due south of C'Thun (-8592.8, 1986.2), a tight group about 5 yd across, outside his 7 yd center circle.
+  * Giant Eye Tentacle (highest priority): interrupted or stunned the moment it starts casting, by whoever has a kick, pummel, shield bash, wind shear, counterspell, mind freeze, silencing shot, hammer of justice, concussion blow, bash, war stomp, kidney shot or gouge ready. If one spawns more than 20 yd from the stack, the whole stack moves next to it and kills it there.
+  * Eye Tentacles: two ranged bots (hunters first, then mages, then other ranged) take the Eye Tentacles more than 30 yd from the stack, out of reach for casters standing in it, even during Weakened windows. They step out just far enough to reach each one and return when it dies; everyone else handles the near ones from the stack.
+  * Giant Claw Tentacle: tanks take claws near the raid. Nobody chases a claw more than 20 yd from the stack; with nobody near it, it burrows and comes back up under someone anyway.
+  * The stomach: C'Thun swallows a random player about every 14 s.
+    * Swallowed bots kill the Flesh Tentacles. Swallowed healers attack them too (druids leave Tree of Life to do it).
+    * Bots leave at 6 Digestive Acid stacks (9 if a healer is inside with them), below 55% health, or once both Flesh Tentacles are dead. Swallowed tanks leave at once, because Giant Claws need them.
+    * The exit pad is at the north end of the stomach, about 33 yd north of the point under C'Thun. Standing on it for 3 s throws you up onto C'Thun, and his center circle knocks you back out.
+  * Weakened window: when both Flesh Tentacles die, C'Thun is Weakened for 45 s (raid emote "C'Thun is weakened!" and a buff on him). Only now does he take damage.
+    * Everyone burns him: ranged from the stack; melee move to about 8 yd from his center and strike only from within 10 yd.
+    * A Giant Eye Tentacle still dies first. A Giant Claw Tentacle that a tank is holding is left to that tank; one that nobody holds is killed first.
+    * With the raid mostly alive, each window takes 35-40% of his health, so about three windows kill him.
+* Tips & Tricks: 
+  * For a human player, Phase 1: find a gap about 40 yd from the Eye, at least 13 yd from anyone, and step out of the red Dark Glare beam.
+  * Phase 2: join the stack south of C'Thun. Save interrupts for Giant Eye Tentacles. Burn C'Thun during Weakened windows and save cooldowns for them.
+  * If swallowed: kill the Flesh Tentacles, leave at about 6 stacks, then run straight back to the stack.
+* Known Limitations: 
+  * A Giant Eye Tentacle that spawns inside the stack and gets its first beam off can kill most of the raid at once.
+  * During a Weakened window C'Thun outranks Giant Claws, so a claw in the stack goes unanswered if no tank picks it up.
+  * The stomach clears one Flesh Tentacle at a time, so Weakened windows come 2-4 minutes apart.
+
 ## Burning Crusade
 
 ### Karazhan
