@@ -24,7 +24,7 @@ Raid | Completion Status | Notes
 ``Hyjal Summit`` | Completable | Raid strategies have been implemented for all bosses.
 ``Black Temple`` | Completable | Raid strategies have been implemented for all bosses.
 ``Zul’Aman`` | Completable | Raid strategies have been implemented for all bosses.
-``Sunwell Plateau`` | WIP | Cannot pass first boss without strategies.
+``Sunwell Plateau`` | Completable | Raid strategies have been implemented for all bosses.
 
 ## Wrath of the Lich King
 
