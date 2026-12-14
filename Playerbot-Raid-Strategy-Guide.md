@@ -258,104 +258,111 @@ This guide works alongside https://github.com/mod-playerbots/mod-playerbots/wiki
 
 ### Karazhan
 *This raid is completable with suggested IP nerfs. Strategies were written and tested with 1) bot damage and healing each reduced to 50% of normal strength, and 2) HP of all raid mobs restored to Patch 2.4.3 levels (reverting the global 30% nerf to HP of TBC raid mobs from Patch 3.0.2).
-
+ 
+**Trash Mobs**
+* Mana Warp: Mana Warps cast Warp Breach, which hits the raid for heavy arcane damage, before they die. Bots with a stun (e.g., Hammer of Justice, Kidney Shot, Shadowfury, War Stomp) will stun Mana Warps from 20% health to stop Warp Breach. Bots save their stuns while near the Mana Warps and take turns so they do not waste stuns on the same Mana Warp.
+ 
 **Attumen the Huntsman & Midnight**
-
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * The main tank will tank Midnight, and bots will focus DPS on Midnight.
   * When Attumen spawns, the assist tank will pick him up and move him away from the raid because he cleaves.
-  * When Midnight reaches 25% health and Attumen mounts Midnight, starting phase 2, the main tank will pick up Attumen and drag him to the middle of the stable, and other bots will briefly pause DPS.
+  * When Midnight reaches 25% health and Attumen mounts Midnight, starting phase 2, the main tank will pick up Attumen and drag him to the middle of the stable (if in LoS), and other bots will briefly pause DPS.
   * In phase 2, all bots other than the tank will stack up behind Attumen, inside the minimum range of his Berserker Charge.
-* Tips & Tricks: Since bots are not aware of their surroundings, you may want to clear the trash past Midnight (by Koren) before pulling.
-
+* Tips & Tricks: 
+  * Since bots are not aware of their surroundings, you may want to clear the trash past Midnight (by Koren) before pulling.
+ 
 **Moroes**
-
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * Bots will mark adds with the skull icon and prioritize accordingly based on the standard kill order (Millstipe first, Von’indi second, etc.), taking into account which four adds were randomly chosen. But in practice, the adds will likely be grouped up, and bots will AoE them down.
-
+ 
 **Maiden of Virtue**
-
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * The main tank will position Maiden in the middle of the room, and ranged bots will fan out around the center, between the pillars.
   * When Maiden casts Repentance, the tank will move her to a healer to use the Holy Ground to break the healer’s stun.
   * Shamans use Grounding Totem to absorb Holy Wrath.
-
+ 
 **Opera Event**
-
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies: 
-  * Bots will switch the skull icon back and forth between Romulo and Julianne as needed to try to kill them at about the same time. 
-  * Bots will mark the Wizard of Oz bosses with the skull icon and prioritize accordingly based on the standard kill order (Dorothee, Tito, Roar, Strawman, Tinhead, Crone). Mage bots will spam Scorch on Strawman to disorient him. 
-  * The main tank will position the Big Bad Wolf in the front left corner of the stage (from the perspective of facing the stage). Bots that are transformed into Little Red Riding Hood will attempt to run around the stage to get away from the Big Bad Wolf.
-* Tips & Tricks: To speed up your clear, you can talk to Barnes and initiate the Opera Event while letting bots clear the final trash mobs. You will likely still have plenty of time to prepare to engage the boss due to the long intro to the event.
-
+* Coded Strategies (Romulo & Julianne): 
+  * Bots will switch the skull icon back and forth between Romulo and Julianne as needed to try to kill them at about the same time.
+* Coded Strategies (Wizard of Oz): 
+  * Bots will mark the Wizard of Oz bosses with the skull icon and prioritize accordingly based on the standard kill order (Dorothee, Tito, Roar, Strawman, Tinhead, Crone). Mage bots will spam Scorch on Strawman to disorient him.
+* Coded Strategies (Big Bad Wolf): 
+  * The main tank will position the Big Bad Wolf in the front left corner of the stage (from the perspective of the audience facing the stage).
+  * A bot that is transformed into Little Red Riding Hood will run a route around the edge of the stage in whichever direction keeps it farthest from the Big Bad Wolf. Hunters will use Feign Death instead if it is available. Priests will shield, and Warriors will Intervene, whoever is transformed.
+  * The Big Bad Wolf cannot be outrun in AzerothCore at Little Red Riding Hood’s normal 50% speed increase, so bots get a 70% speed increase instead. Players cannot get this increase, so Paladins will cast Hand of Protection on a player being hit by the boss while transformed.
+* Tips & Tricks: 
+  * To speed up your clear, you can talk to Barnes and initiate the Opera Event while letting bots clear the final trash mobs. You will likely still have plenty of time to prepare to engage the boss due to the long intro to the event.
+ 
 **The Curator**
-
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
   * The main tank will position Curator in a designated spot in the center of the hallway near the entrance to the Guardian’s Library.
-  * Ranged bots will spread out, and all bots will mark and prioritize destroying Astral Flares. 
+  * Ranged bots will spread out, and all bots will mark and prioritize destroying Astral Flares.
   * The assist tank will stay on Curator (instead of picking up Flares) to try to stay second on aggro to absorb Hateful Bolts.
   * Bots will save Bloodlust/Heroism until Curator uses Evocation and is vulnerable to double damage.
-
+ 
 **Terestian Illhoof**
-
-* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies: Bots will mark and prioritize targets with the skull icon in the following order: (1) Demon Chains, (2) Kil’rek, and (3) Terestian Illhoof.
-
-**Shade of Aran**
-
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
 * Coded Strategies: 
-  * Ranged bots will attempt to maintain spread positions outside of Aran’s Counterspell range.
-  * When Aran casts Massive Magnetic Pull, bots will run to the edge of the room to escape the Arcane Explosion. 
-  * When Aran casts Flame Wreath, and for the duration of the Flame Wreath aura being active, bots will stop moving.
-  * When Aran summons Conjured Elementals, bots will mark and prioritize them with the skull icon.
-* Tips & Tricks: 
-  * Coded strategies do not persist after Aran dies so if Flame Wreath is active when he dies, make sure to manually command bots to stay or they will blow up the raid. 
-
-
-**Netherspite**
-
+  * Bots will mark and prioritize targets with the skull icon in the following order: (1) Demon Chains, (2) Kil’rek, and (3) Terestian Illhoof.
+ 
+**Shade of Aran**
 * Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies: Bots are assigned to block beams during the Portal Phase, and proper raid composition is important to ensure sufficient beam coverage. 
-  * Tank bots are assigned to block the red beam. Each tank will block the red beam for an entire Portal Phase and will dance in and out of the beam to avoid taking too many stacks of the debuff.
-  * Mana-user DPS bots are assigned to block the blue beam. They will transition at 25 stacks of the debuff, and therefore two such bots are required for each Portal Phase.
-  * Healer and non-mana-user DPS bots are assigned to block the green beam. Non-mana-user DPS will be prioritized, and if they are assigned, they will remain in the beam for the duration of the Portal Phase (since there is no disadvantage to them from the debuff). Only if there are not enough eligible non-mana-user DPS bots will healers block the green beam, and they will transition at 25 stacks of the debuff.
+* Coded Strategies: 
+  * Ranged bots will stay 10 to 13 yards from Aran, just outside the range of his Counterspell. While Conjured Elementals are up, ranged bots may leave this range to attack them.
+  * Blizzard circles around the room. A ranged bot caught in Blizzard will move behind it, to a spot the Blizzard has already passed, so the Blizzard will be gone before it comes back around. Melee bots stand close enough to Aran that Blizzard does not reach them.
+  * When Aran casts Massive Magnetic Pull, bots will spread out in different directions to run out of range of the Arcane Explosion.
+  * When Aran casts Flame Wreath, bots will stop moving just before the cast finishes and stay still for as long as the rings are up. The exception is a bot outside a ring after the cast finishes; it may move into range to attack or heal a target, but only if the path is well clear of every ring.
+  * When Aran summons Conjured Elementals, bots will mark and prioritize them with the skull icon.
+  * Bots will interrupt Fireball and Frostbolt only near the end of the cast and will not interrupt Arcane Missiles.
+* Tips & Tricks: 
+  * The strategies do not persist after Aran dies so if Flame Wreath is active when he dies, make sure to manually command bots to stay or they will blow up the raid.
+ 
+**Netherspite**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Bots are assigned to block beams during the Portal Phase, and proper raid composition is important to ensure sufficient beam coverage.
+    * Tank bots are assigned to block the red beam. Each tank will block the red beam for an entire Portal Phase and will dance in and out of the beam to avoid taking too many stacks of the debuff.
+    * Mana-user DPS bots are assigned to block the blue beam (if none are available, non-mana-user DPS bots will fill in). Blue beam blockers swap out at 25 stacks of the debuff, and therefore two such bots are required for each Portal Phase.
+    * Non-mana-user DPS bots are assigned to block the green beam, and they will remain in the beam for the duration of the Portal Phase (since there is no disadvantage to them from the debuff). Only if there are not enough eligible non-mana-user DPS bots will healers (and then mana-user DPS bots) block the green beam, and they will swap out at 25 stacks of the debuff.
+  * The bot that is next in line to block a blue or green beam waits a few yards to the side of the beam, near where it will block. When the current blocker reaches 24 stacks, the next bot steps into the beam, and the current blocker steps out once the next bot has taken over, to prevent the beam from going unblocked during a transition.
+  * All other bots stand in the space between the blue and green beams. In that space, melee bots stand behind Netherspite, and healers stay within range of the red beam tank. Bots keep clear of the beams and Void Zones and will not walk across a beam.
+  * During the Banish Phase, DPS continues, but bots spread out evenly around Netherspite so that each Netherbreath hits only one bot. Bots that are knocked back by Netherbreath return to their positions.
   * Bots will briefly pause DPS when Netherspite is pulled and again upon each transition into the Portal Phase.
 * Tips & Tricks: 
-  * Netherspite is bugged in AzerothCore in that the beams cannot be blocked inside of Netherspite’s hitbox, even though they visually continue to his center (and were blockable inside his hitbox in retail). The bots will account for this, but the player should also be aware in the event that the player needs to block a beam. Additionally, this makes it important to pull the boss in the middle of the room since if the boss is too close to a portal, it will be impossible to block the beam.
-  * The player’s primary role during the Portal Phase (other than filling in for a bot that dies without replacement) should be to back up the bots on beams. Bots may not transition blocking duties as quickly as competent players. In particular, any gap in blocking of the Green Beam can be disastrous. Accordingly, if a healer bot is blocking the Green Beam, players should be prepared to step in temporarily when the transition occurs.
-  * During the Banish Phase, it is your choice whether to continue to DPS the boss or to bring the raid out of range of Netherbreath and wait for the next Portal Phase to reengage.
-
+  * Netherspite is bugged in AzerothCore in that the beams cannot be blocked inside of his hitbox, even though they visually continue to his center (and were blockable inside his hitbox in retail). This makes it important to pull the boss in the middle of the room since if the boss is too close to a portal, it will be impossible to block the beam.
+ 
 **Chess Event**
-
 * Defeatable Solo with Bots: Yes, no bot involvement needed.
-* Coded Strategies: None.
-* Tips & Tricks: From White’s point of view, use your first three turns to move pawns forward to b3, d3, and g3. Use your next two turns to move rooks to a2 and g2. If Medivh sets a fire under your king or queen, stop what you are doing and immediately move them out of the fire. Thereafter, generally focus on controlling the queen and using Fireball (Horde) or Elemental Blast (Alliance) to target the opposing king. This method is effective but not guaranteed, as success is dependent on RNG (including where Medivh moves the king and what cheats he uses and when). Depending on the situation, it may be helpful to capture other pieces before the king (in particular, the opposing bishops and/or queen).
-
-**Prince Malchezaar**
-
-* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
-* Coded Strategies:
-  * Bots that are Enfeebled will run out of Shadow Nova range and should select escape vectors that do not come in range of any Netherspite Infernal’s Hellfire.
-  * All bots will attempt to avoid Infernals. The tank will attempt to stay a bit further from the Infernals than other bots to try to give players and other bots (particularly melee DPS) some room to maneuver.
-  * Bots will save Bloodlust/Heroism until phase 3 (Malchezaar at 30% HP), when the Infernal spawn rate increases drastically.
-
-**Nightbane**
-
-* Defeatable Solo with Bots: Yes. During phase changes, the player will be responsible for leading bots to the correct positions in anticipation of combat (discussed below). No RTSC is needed; just make sure to run to the general area called for by the strategies at the right time.
 * Coded Strategies: 
+  * None.
+* Tips & Tricks: 
+  * From White’s point of view, use your first three turns to move pawns forward to b3, d3, and g3. Use your next two turns to move rooks to a2 and g2. If Medivh sets a fire under your king or queen, stop what you are doing and immediately move them out of the fire. Thereafter, generally focus on controlling the queen and using Fireball (Horde) or Elemental Blast (Alliance) to target the opposing king. This method is effective but not guaranteed, as success is dependent on RNG (including where Medivh moves the king and what cheats he uses and when). Depending on the situation, it may be helpful to capture other pieces before the king (in particular, the opposing bishops and/or queen).
+ 
+**Prince Malchezaar**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies: 
+  * Bots that are Enfeebled will run out of Shadow Nova range in directions that do not come in range of any Netherspite Infernal’s Hellfire.
+  * Ranged bots will stay outside of Shadow Nova range at all times, not just when Enfeebled.
+  * All bots will attempt to avoid Infernals. The tank will attempt to stay a bit further from the Infernals than other bots to try to give players and other bots (particularly melee DPS) some room to maneuver.
+  * Bots will save Bloodlust/Heroism until phase 3 (30% HP), when the Infernal spawn rate increases drastically.
+ 
+**Nightbane**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies (Ground Phase): 
   * The tank will pick up Nightbane during each ground phase and back up against the balcony so that Nightbane is positioned perpendicularly from the raid. AoE avoidance is intentionally disabled for the tank. This is necessary to prevent the tank from spinning Nightbane and causing him to face the raid.
   * Priest bots will cast Fear Ward on the tank, and Shaman bots will drop Tremor Totems.
-  * Ranged bots will move in a single coordinated stack to avoid Charred Earths. Melee bots rely on the standard bot “avoid aoe” strategy.
-  * When the flight phase starts, bots will mark Nightbane with a moon and stop attacking. They will stack at a position near Nightbane’s flight phase position so he does not use Fireball Barrage. When Rain of Bones is cast and Restless Skeletons spawn, all bots will move away and stack in a new position that is outside of Rain of Bones before killing the Skeletons.
-  * Hunter and Warlock pets are set to passive during the flight phase. Players should make sure to do this as well. The maps on the Master’s Terrace are extremely buggy, and pets will chase Nightbane into midair and may even run out of the tower grounds, which can cause Restless Skeletons to spawn in odd places and even aggro mobs from other parts of the instance. Because of this, bots are disabled from using any temporary pets (e.g., Spirit Wolves, Water Elementals, Treants) during the encounter.
-  * The flight phase lasts for 45 seconds, but Nightbane is not aggressive during the final 10 seconds (when he is preparing to land). Nightbane will yell that he is landing, and at that point bots will follow the player as usual so feel free to position however you would like before Nightbane lands.
-  * Bots will pause DPS after the pull and after each transition into the ground phase to allow the tank to get aggro.
+  * Melee bots attack from one of Nightbane’s flanks, out of the way of his Cleave, Smoldering Breath, and Tail Sweep. A Charred Earth on the tank should not reach melee on either flank. When a Charred Earth lands on a flank, melee move to the other flank, and if both flanks are covered, they wait a short distance away, outside of melee range, until one is clear.
+  * Ranged bots stand in a single coordinated stack on Nightbane’s right side. They start each ground phase against the balcony and, whenever a Charred Earth lands on the stack, move to the nearest clear spot that keeps line of sight to Nightbane. The stack is far enough from melee that a Charred Earth on ranged does not reach melee, but close enough for healers to reach melee on Nightbane’s far flank.
+  * Bots will pause DPS after the pull and after each transition from a flight phase into a ground phase to allow the tank to get aggro.
+* Coded Strategies (Flight Phase): 
+  * When the flight phase starts, bots will stop attacking Nightbane (he is not attackable in flight in AC). They will stack at a position near Nightbane’s flight phase position so he does not use Fireball Barrage. When Rain of Bones is cast and Restless Skeletons spawn, all bots will move away and stack in a new position that is outside of Rain of Bones before killing the Skeletons.
+  * Bot pets, including temporary pets (e.g., Spirit Wolves, Water Elementals, Treants, Shadowfiends), are set to passive during the flight phase. Players should make sure to do this as well. The maps on the Master’s Terrace are extremely buggy, and pets may chase Nightbane into midair and may even run out of the tower grounds, which can cause Restless Skeletons to spawn in odd places and even aggro mobs from other parts of the instance.
+  * The flight phase lasts for 45 seconds, but Nightbane is not aggressive during the final 10 seconds (when he is preparing to land). Nightbane will yell that he is landing, and at that point bots will follow the player as usual so feel free to position however you would like before he lands.
 * Tips & Tricks: 
   * There is a tendency for mobs to pull through the floor of the Master’s Terrace, and it is suggested that prior to the encounter, you clear all mobs from the Livery Stables, including the upper level, and the Scullery.
 
@@ -822,6 +829,136 @@ Note: On almost all bosses, Misdirection is used to assist with the pull and pha
   * Bots will clear residual hazards between Phases (Flame Crashes, Blazes, Demon Fires). This is not gated behind the cheat config option; the strategy simply cannot work without this being done.
   * Bots will autokill residual Shadowfiends in Phase 2. It is otherwise extremely difficult for bots to prevent Shadowfiends from spreading during Phase 2 while they are stacked. This is gated behind the cheat config (AiPlayerbot.BotCheats = “raid”).
   * Shadow Demons will have their HP nerfed to 25% of max in Phase 4. It is otherwise extremely difficult for bots to kill Shadow Demons in time due to a lack of a coordinated preemptive AoE strategy. This is gated behind the cheat config.
+
+### Sunwell Plateau
+*This raid is completable with suggested IP nerfs. Final tests were done with expansion BiS gear and IP damage/healing nerfs of 40/40 on Kalecgos and Brutallus, 45/45 on Felmyst and the Eredar Twins, and 50/50 on M’uru and Kil’jaeden. A raid that’s just stepping into Sunwell Plateau will probably find those numbers challenging.
+ 
+**Trash Mobs**
+* Volatile Fiend: 
+  * The ones in the gauntlet before the Eredar Twins blow up for 6K damage per nearby enemy, so if one runs into you while you’re fighting a pack, your melee are dead. Non-tanks run from them when they get close, and the first assist tank (or the main tank, if there isn’t one) intercepts incoming fiends.
+  * Non-gauntlet Volatile Fiends blow up only when killed, and they deal about 2K AoE damage. They’re still dangerous, so non-tank bots also keep distance from them.
+* Apocalypse Guard: 
+  * At 20% they become immune to all damage but holy. All paladins cast Exorcism and all priests spam Smite (shadow priests drop Shadowform to do it).
+ 
+**Kalecgos**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies (Surface Realm): 
+  * The main tank picks up Kalecgos and holds him at a fixed position up against the invisible wall blocking the path to Brutallus.
+  * Ranged spread out at least 15 yards from Kalecgos and 6 yards from each other. Spectral Blast actually hits everyone within 10 yards of its target, but there isn’t enough room for the whole raid to spread that far apart.
+  * At 8 stacks of Arcane Buffet, rogues, mages, and non-tank paladins clear it with Cloak of Shadows, Ice Block, or Divine Shield.
+* Coded Strategies (Spectral Realm): 
+  * Tanks taunt Sathrovarr off of humanoid Kalecgos.
+  * Bots will use Bloodlust and other DPS cooldowns (they are held on the Surface Realm unless the fight is almost over, because Sathrovarr usually takes longer to kill).
+* Coded Strategies (Portals): 
+  * At the start, non-tank bots are sorted into four groups. Decursers (mages, resto shamans, and ranged druids) are spread out first, one per group where possible, then healers, then everyone else, so every group can heal itself and remove curses.
+  * When Spectral Blast hits a player, that player’s group follows them in. If the blasted player has no group (a tank or a human non-tank), or nobody in their group can make it (dead, already in the realm, or their Spectral Exhaustion won’t wear off before the portal closes), the group that went down longest ago and can make it goes instead, with groups that haven’t been down yet first. Bots still exhausted wait and go in as soon as it wears off, if that’s before the portal closes.
+  * Up to four tanks take part in a rotation. The main tank starts on Kalecgos and, the first time through, is the last to go down. After that, whichever tank has been on the surface longest goes next. Tanks on the surface that are part of the rotation will move in front of Kalecgos so that when it is their turn to take over, they can taunt Kalecgos without turning him toward the raid.
+  * When a non-tank is blasted and more than one tank is on the surface, the next tank in the rotation goes down with the group. If that’s the tank on Kalecgos, it doesn’t leave until the next tank has taunted him.
+  * A bot announces in raid chat which tank is going down and which tank now has Kalecgos.
+  * Once Sathrovarr is banished, only healers keep going through portals (to heal the blasted player) since he cannot be attacked further.
+* Coded Strategies (General): 
+  * Curse of Boundless Agony bounces when removed and ramps up damage over time, so it isn’t removed until 15 seconds are left on it.
+  * When one boss hits 15%, bots announce it along with the other boss’s health. If the other boss is still above 20%, bots stop attacking the lower health one until the other reaches 15%.
+  * Kalecgos is banished at 1%, which ends his Spectral Blasts, so if he gets there before Sathrovarr, nobody else can get into the realm. Therefore, when Kalecgos drops under 5%, bots announce it and stop attacking him until Sathrovarr is banished, then announce that it’s time to finish him.
+* Tips & Tricks: 
+  * Human non-tanks aren’t assigned to a portal group, so go down with whichever group you like. Human tanks are part of the tank rotation, and a bot will announce in raid chat when it’s your turn to go down or to take Kalecgos.
+ 
+**Brutallus**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies (Positioning): 
+  * The raid forms a rough Y shape for Meteor Slash. The main tank and first assist tank stand 120 degrees apart, each with ranged spread out in a cone behind them to soak.
+  * The main tank starts on Brutallus. After 3 Meteor Slash stacks, the first assist tank taunts and holds him for 3 stacks before the main tank taunts back, and so on for the whole fight.
+  * Melee DPS and tanks beyond the first two fan out behind Brutallus in spots they never have to leave. Every melee spot counts as behind him no matter which tank he faces, and they’re far enough apart that Burn on a melee bot doesn’t spread.
+* Coded Strategies (Burn): 
+  * Burn spreads to anyone within 2 yards of the burning player. The raid’s layout is built so a burning bot never comes within 2 yards of a bot without Burn, whether standing in position or on the move.
+  * Melee positions are at least 3 yards apart, and ranged positions about 4.4 yards apart, so a bot that gets Burn in position doesn’t spread it. Melee with Burn just stay where they are.
+  * Ranged with Burn leave their position and move behind Brutallus so they don’t get hit by Meteor Slash. Once Burn ends, they go back to their original positions.
+  * Bots that can remove Burn themselves (Cloak of Shadows, Ice Block, Divine Shield) do.
+  * Burn is removed from bots in the Dead Scar after the encounter ends. It’s Blizzlike for it to tick out, but bots will come back together with follow outside of combat and spread it onto the whole raid, and making bots stand apart for a minute after every kill would be tedious, so the strategy simply clears it.
+* Tips & Tricks: 
+  * A bot main tank has a fixed position, but you can play as the tank without going to that spot. The entire raid will position based on where the main tank is, so just make sure to leave plenty of room around Brutallus in all directions, wherever you hold him.
+ 
+**Felmyst**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies (Ground Phase): 
+  * Felmyst is tanked at whichever of three fixed positions is nearest to where she lands.
+  * Ranged DPS split into two groups, one on each side of Felmyst. Melee stack behind her. Healers are distributed between the two ranged DPS groups and behind Felmyst. The three groups are designed to be out of Encapsulate range of each other.
+  * Encapsulate: Other bots in the targeted player’s group run to another group. Mages and paladins with Encapsulate clear it with Ice Block or Divine Shield (paladin tanks only if they aren’t tanking her).
+  * Gas Nova: Priests Mass Dispel it.
+* Coded Strategies (Air Phase): 
+  * When Felmyst takes off, the end of the Dead Scar that is closer to her is picked by bots as the end for the whole air phase. The raid gathers at that end and moves 15 yards toward the middle each time a Demonic Vapor is summoned.
+  * Demonic Vapor: The bot the beam chases will kite it in a loop that takes it away from other bots. The second targeted bot will do the same but will loop on the other side of the raid. As a player, try to stay with the raid. If you are targeted by the beam, run either north or south before looping back. If you run straight east or west, it can cause problems.
+  * Fog of Corruption: bots read which lane she’s about to breathe down from where she’s flying and get out of it before she starts. Mages Frost Nova and hunters Frost Trap Unyielding Dead that are close to them.
+  * DPS kill players who get charmed by the Fog.
+  * After the third breath, bots move toward where she’ll land.
+* Tips & Tricks: 
+  * Try to pull her near the middle of the Dead Scar. Bots will hold DPS during each landing; make sure to do the same as it is very important on this fight for the tank to get aggro right away and never lose it.
+  * If you are tanking her, make sure you leave space behind her and on both sides for bots to position, and make sure there are clear paths between stacks for Encapsulate.
+ 
+**Eredar Twins**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed, but the pull takes some setup (see Tips & Tricks below).
+* Coded Strategies (Phase 1 – Both Alive): 
+  * A protection paladin is picked as Alythess’s tank (raid assistants first, then by gear score) and announced in raid chat as the raid approaches. If there isn’t one, the main tank takes Alythess. Every other tank goes on Sacrolash.
+  * Alythess’s tank holds her from one of five positions, all in melee range of her and in range of Sacrolash’s Shadow Blades so the tank’s Flame Touched stacks get cleared. When a Blaze lands near the tank, it moves to the next safe position.
+  * Sacrolash’s tanks take her far enough from Alythess that melee AoE behind Sacrolash doesn’t hit Alythess.
+  * Ranged stack at the edge of the balcony, where they can see both bosses. Melee DPS jump down. All DPS kill Sacrolash first.
+  * Conflagration: the target moves away from the group (to a spot on the balcony or the floor, depending on where it is), and rogues Vanish if they can. If a Conflagration target is stunned by Shadowfury, paladins and priests dispel it so it can get away.
+  * Rogues, mages, and non-tank paladins use Cloak of Shadows, Ice Block, or Divine Shield when they have Flame Sear and 5 or more stacks of Flame Touched.
+  * If Alythess attacks anyone but her tank, that bot steps out of its group so her Blazes don’t land on everyone else. If a bot on the balcony pulls aggro on Sacrolash, it will jump off so Sacrolash doesn’t run up the ramp.
+* Coded Strategies (Phase 2 – Alythess Alone): 
+  * Ranged jump down, and everyone stacks right behind Alythess, on the far side from where Sacrolash was. Hunters stand just behind the stack, outside their minimum range.
+  * Alythess’s tank keeps moving between its positions to stay out of Blazes.
+* Tips & Tricks: 
+  * There are two easy ways to do the pull: (1) move until the Alythess tank is at the edge of the balcony (such as with the arrow formation) and whisper them to hit Alythess with a ranged spell (e.g., Avenger’s Shield), or (2) hit Alythess yourself from the balcony edge and immediately jump off and run to her right side (as you face her from the balcony), since the first Blaze will be cast on you. After that, you can run back up the ramp if you are ranged, as the Alythess tank should have grabbed her.
+  * You should be fine without a protection paladin. Traditionally, a paladin was used due to their ability to tank at range, and it would be very hard for a human to stay in melee range on Alythess the whole time, but a bot tank can do it. It is not recommended for a human tank to tank Alythess because the kiting path for her tank dictates positioning for other bots.
+  * Because of Confounding Blow on Sacrolash’s tanks, watch your threat in phase 1 if you are playing DPS.
+ 
+**M’uru**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed.
+* Coded Strategies (Phase 1 – M’uru): 
+  * Ranged and healers stack at a fixed spot between the entrance and M’uru. The second assist tank guards the entrance next to the stack, where the Shadowsword adds come in, and never attacks M’uru in this phase. The first assist tank picks up Void Sentinels and moves each to one of two positions away from the stack and out of Darkness, where ranged can attack it. The main tank’s primary role is to pick up Entropius in phase 2, so in phase 1 it helps pick up any loose adds.
+  * Each role has its own target priority. Shadow priests mostly stay on M’uru, then Sentinels, Fury Mages, and Berserkers. Other ranged attack Sentinels, Void Spawns, Fury Mages, Berserkers, then M’uru. Melee stay on M’uru and attack Fury Mages and Berserkers only during Darkness, and only those not near a Sentinel’s Shadow Pulse.
+  * Darkness: Melee DPS leave M’uru and go to the ranged stack, attacking any adds near there.
+  * Dark Fiends can only be killed by dispels. When they spawn, priests cast Mass Dispel on M’uru to take them all out at once. Mass Dispel can miss, so shamans back up with Purge (and priests also with Dispel Magic).
+  * Shadowsword Berserkers are stunned when they get Flurry and are disarmed by rogues and warriors. Fury Mages’ Fel Fireballs are interrupted, and mages Spellsteal Spell Fury.
+  * Warlocks enslave a Void Spawn and use its Shadow Bolt Volley on the adds and M’uru. An enslaved Void Spawn doesn’t get the damage reduction player pets have against creature AoE, so during Darkness it skips targets inside Darkness and is called back if it’s attacking one.
+  * At 5%, DPS on M’uru stops if a Void Sentinel is alive or if Darkness is active with more than 10 seconds remaining, to keep Entropius from spawning with an active Sentinel or Darkness.
+* Coded Strategies (Phase 2 – Entropius): 
+  * The main tank picks up Entropius as soon as it appears. Bloodlust is saved for this phase, and it is used, along with any other available DPS cooldowns, once Entropius is under 95%.
+  * Ranged first finish off any remaining adds. Then they initially spread out around the room. After that, they’re free to move (while avoiding hazards), only keeping a few yards from each other.
+  * Everyone moves out of void zones and away from Dark Fiends, and priests and shamans continue to kill them by dispelling.
+  * Bots run from singularities, with Entropius’s tank keeping a wider margin to let melee stay on Entropius.
+* Tips & Tricks: 
+  * If you are a rogue, Distract M’uru before the pull so it faces away from the entrance. M’uru never turns so it will then face away from the stack for the whole fight, allowing melee the shortest run in/out of Darkness between M’uru’s back and the stacked raid.
+ 
+**Kil’jaeden**
+* Defeatable Solo with Bots: Yes, no manual control or command of bots needed, as long as at least one bot is a raid assistant (otherwise, a player has to control the dragons).
+* Coded Strategies (Phase 1 – Hands of the Deceiver): 
+  * The Hands become immune to stuns and silences at 20%, so they’re killed one at a time while the other two are controlled. The kill order is center, then west (left coming from the entrance), then east, and the kill target is marked with skull.
+  * Bots with a ranged stun or silence (hunters with Silencing Shot, priests with Silence, warlocks with Shadowfury, death knights with Strangulate) and holy paladins are split between the two side Hands. Melee DPS use their stuns on the skull Hand. Bots space out their stuns and silences on each Hand, skip stuns that diminishing returns would cut too short, and use Kidney Shot and Maim only with 4 or more combo points. Holy paladins stay in Hammer of Justice range of their Hand.
+  * With three tanks, each is assigned to a Hand: the first assist tank takes the center Hand, the second assist tank the west Hand, and the main tank the east Hand, since that one dies last and the main tank picks up Kil’jaeden after (the intent is to try to have some rage remaining). With fewer than three tanks, tanks use standard targeting.
+* Coded Strategies (Phase 2 – 100% to 85%): 
+  * The main tank picks up Kil’jaeden when he becomes attackable, and everyone else holds DPS on him for 5 seconds. Ranged can still finish off any leftover Volatile Felfire Fiends during that time.
+  * Every bot has a fixed position. The tank position is across Kil’jaeden from the entrance. Melee split into two groups behind Kil’jaeden. Ranged and healers position 11.5 yards apart in the area behind the tanks, with healers prioritized for the center positions closest to the tank. There are 19 set positions, and if you somehow have more than 19 ranged bots, the extras share positions. The spread keeps each position safe from Fire Bloom, Armageddon, and Shadow Spike from neighboring positions.
+  * Bots never move through Kil’jaeden’s Knockback. They go around him instead. Charges that would cross it are blocked, and Killing Spree, Disengage, and Blink are blocked for the whole fight after the Hands are dead.
+  * Melee with Fire Bloom move to a spot between and behind the two melee group positions to reduce splashing. Rogues clear Fire Bloom with Cloak of Shadows.
+  * Ranged attack Shield Orbs, but only if they can reach them from their positions. Melee ignore the orbs.
+* Coded Strategies (Phase 3 – 85% to 55%): 
+  * Sinister Reflections: tanks other than the main tank pick up the Reflections while they’re still passive for their first 3 seconds, using charges, Avenger’s Shield, AoE taunts, or Death and Decay. Non-tanks attack only Reflections they can reach from their positions, except Demonology warlocks in Metamorphosis, who leave their positions to AoE them.
+  * The first raid assistant bot is assigned to control the dragons. That bot is announced before the encounter. If no bot is an assistant, a player needs to control the dragons.
+  * When an orb is ready, the orb user moves to it and uses it. While controlling the dragon, it breathes Haste and Revitalize on clusters of raid members.
+  * Darkness of a Thousand Souls: Everybody immediately moves to stack at the tank position. The dragon breathes on the stack, then moves onto it and casts Shield of the Blue. Bots with Fire Bloom wait 15 yards from the stack and move in only when the Shield is about to go up, to limit the splash damage.
+  * Any dragon that is being controlled by a bot at the end of a phase is dropped, so the timing starts over each phase.
+  * DPS cooldowns other than Bloodlust are used from 85% on.
+* Coded Strategies (Phase 4 – 55% to 25%): 
+  * Armageddon: bots track where each meteor will land. Ranged whose positions will be hit move to the nearest open position (at most two bots per position) and go back once it lands. Melee switch to the other melee group’s position, or the Fire Bloom spot if both are targeted.
+  * Bloodlust is used at 55%, since phase 4 is the tightest DPS race of the fight.
+  * Mages and paladins start clearing Fire Bloom with Ice Block and Divine Shield in this phase.
+* Coded Strategies (Phase 5 – 25% to Dead): 
+  * Everything from the earlier phases continues. All four orbs are ready at once, and the orb user goes to another orb each time its dragon dies. Human raids sometimes have two orb users during this phase, but the strategy keeps just one because that works best for bots.
+  * Like Burn, Fire Bloom is Blizzlike to persist after the kill but very annoying since bots will blow the raid up with follow, so it’s cleared from bots once the encounter ends.
+* Tips & Tricks: 
+  * Consider making your third tank bot the raid assistant that controls the dragons, since tanks are pretty useless for most of the fight. It is still good to have three for the Hands, and that leaves you one for Kil’jaeden and two for the Reflections (your second tank should be able to handle them by the time orbs are up, but it’s nice to have two for the initial pickup since the Reflections can otherwise kill healers very quickly).
 
 ## Wrath of the Lich King
 
