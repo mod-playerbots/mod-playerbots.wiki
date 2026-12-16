@@ -22,3 +22,6 @@
 
 [Mod Token Turn-in](https://github.com/Zerathane/mod-token-turnin) (by Zerathane)
 * Module that automatically converts tier tokens into gear for easier bot management
+
+[Mod Quest Loot Party](https://github.com/pangolp/mod-quest-loot-party) (by pangolp)
+* Module that allows all members of the party to loot the same quest item when dropped
